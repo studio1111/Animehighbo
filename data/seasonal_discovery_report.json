@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 240,
+    "seasonal_titles": 241,
     "matched_in_manifest": 32,
-    "review_required": 208
+    "review_required": 209
   },
   "titles": [
     {
@@ -3269,6 +3269,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/217330",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 171952,
+      "title_english": "The Eminence in Shadow: Lost Echoes",
+      "title_romaji": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+      "title_native": "劇場版 陰の実力者になりたくて！ 残響編",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/171952",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
