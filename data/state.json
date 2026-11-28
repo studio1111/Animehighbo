@@ -23090,6 +23090,62 @@
       "source_quality": "1080p",
       "published_at": 1795892734,
       "release_date": "2026-11-28"
+    },
+    "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:1080p": {
+      "title": "Kyoufu Collector",
+      "episode": "08",
+      "group_id": "2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "poster_identity": "archive:2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "release_date": "2026-11-28",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "389ee519dc948b3089e73ee3d01d6830885065d71c90651a414f011b3025e93c",
+      "message_id": "2650",
+      "published_at": 1795893050,
+      "bilingual_subtitles": true
+    },
+    "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:720p": {
+      "title": "Kyoufu Collector",
+      "episode": "08",
+      "group_id": "2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "poster_identity": "archive:2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "release_date": "2026-11-28",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "367af84ed10e01bbb4782edd0740045157c2d1c3c52e22c8b1d6729f502f684c",
+      "message_id": "2651",
+      "published_at": 1795893056,
+      "bilingual_subtitles": true
+    },
+    "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:480p": {
+      "title": "Kyoufu Collector",
+      "episode": "08",
+      "group_id": "2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "poster_identity": "archive:2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "release_date": "2026-11-28",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6de11a97eb871e4d816a0af12d9942c8ccca4b963b5ad47a2ca148bea50f4848",
+      "message_id": "2652",
+      "published_at": 1795893060,
+      "bilingual_subtitles": true
+    },
+    "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e": {
+      "title": "Kyoufu Collector",
+      "episode": "08",
+      "group_id": "2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "poster_identity": "archive:2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1795893060,
+      "release_date": "2026-11-28"
     }
   },
   "seen": {
@@ -25000,7 +25056,10 @@
     "68b6d8ce0f8f96a0e458edeae7accc794df6c70432b20dfd9e65a68154bedbee": "9243f34d24c4407cd7f4876b1ddd1b184323e96f6394f8f0e58f108f2282c2de:480p",
     "bddc93e66bee42bc990e47154853b16528c5574fabc35108004e1746f4a30b36": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:1080p",
     "9806f0a2e8d72032a78d5d912b703822b1415b4852b73dc292cc2e6d58c0b9a4": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:720p",
-    "990d36e0c1f8ccd3c4b10e7b5d50b9f71ffff20d0d79b2132d910d5bf96add60": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:480p"
+    "990d36e0c1f8ccd3c4b10e7b5d50b9f71ffff20d0d79b2132d910d5bf96add60": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:480p",
+    "389ee519dc948b3089e73ee3d01d6830885065d71c90651a414f011b3025e93c": "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:1080p",
+    "367af84ed10e01bbb4782edd0740045157c2d1c3c52e22c8b1d6729f502f684c": "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:720p",
+    "6de11a97eb871e4d816a0af12d9942c8ccca4b963b5ad47a2ca148bea50f4848": "f1176c833d2e70ea954a6b770196455edebe8f73d52a7bcca512cba58a95915e:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -27765,6 +27824,12 @@
       "episode": "179",
       "message_id": "2645",
       "published_at": 1795892706
+    },
+    "archive:2e5228b3fd3e8528fc0b4a2bd9ead28bc8b4a93fb1eb5d4ce4dc14713d81bce7": {
+      "title": "Kyoufu Collector",
+      "episode": "08",
+      "message_id": "2649",
+      "published_at": 1795893042
     }
   }
 }
