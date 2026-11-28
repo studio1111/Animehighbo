@@ -23034,6 +23034,62 @@
       "source_quality": "1080p",
       "published_at": 1795892180,
       "release_date": "2026-11-28"
+    },
+    "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:1080p": {
+      "title": "Black Clover",
+      "episode": "179",
+      "group_id": "a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "poster_identity": "archive:a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "release_date": "2026-11-28",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "bddc93e66bee42bc990e47154853b16528c5574fabc35108004e1746f4a30b36",
+      "message_id": "2646",
+      "published_at": 1795892720,
+      "bilingual_subtitles": true
+    },
+    "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:720p": {
+      "title": "Black Clover",
+      "episode": "179",
+      "group_id": "a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "poster_identity": "archive:a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "release_date": "2026-11-28",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9806f0a2e8d72032a78d5d912b703822b1415b4852b73dc292cc2e6d58c0b9a4",
+      "message_id": "2647",
+      "published_at": 1795892728,
+      "bilingual_subtitles": true
+    },
+    "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:480p": {
+      "title": "Black Clover",
+      "episode": "179",
+      "group_id": "a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "poster_identity": "archive:a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "release_date": "2026-11-28",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "990d36e0c1f8ccd3c4b10e7b5d50b9f71ffff20d0d79b2132d910d5bf96add60",
+      "message_id": "2648",
+      "published_at": 1795892734,
+      "bilingual_subtitles": true
+    },
+    "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde": {
+      "title": "Black Clover",
+      "episode": "179",
+      "group_id": "a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "poster_identity": "archive:a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1795892734,
+      "release_date": "2026-11-28"
     }
   },
   "seen": {
@@ -24941,7 +24997,10 @@
     "0286d4d99aeef3e486b6dbfb66caf95c2b953979e027be678c4571b6595e3ea3": "264bf9263e3ee2d81043b23de10a859d81dc559d750d3040468bbc8951ff0fcc:480p",
     "9f89e42df73bda3136a46fda8be2fcdb93adeeb312dfb7302cb7ff9610119a13": "9243f34d24c4407cd7f4876b1ddd1b184323e96f6394f8f0e58f108f2282c2de:1080p",
     "8c3fd3287f94a839baa92a0ce5b0160b65f8e06ea9c0e4f3bc87dae3ca9bf6e7": "9243f34d24c4407cd7f4876b1ddd1b184323e96f6394f8f0e58f108f2282c2de:720p",
-    "68b6d8ce0f8f96a0e458edeae7accc794df6c70432b20dfd9e65a68154bedbee": "9243f34d24c4407cd7f4876b1ddd1b184323e96f6394f8f0e58f108f2282c2de:480p"
+    "68b6d8ce0f8f96a0e458edeae7accc794df6c70432b20dfd9e65a68154bedbee": "9243f34d24c4407cd7f4876b1ddd1b184323e96f6394f8f0e58f108f2282c2de:480p",
+    "bddc93e66bee42bc990e47154853b16528c5574fabc35108004e1746f4a30b36": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:1080p",
+    "9806f0a2e8d72032a78d5d912b703822b1415b4852b73dc292cc2e6d58c0b9a4": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:720p",
+    "990d36e0c1f8ccd3c4b10e7b5d50b9f71ffff20d0d79b2132d910d5bf96add60": "62e24cd5daf6ec7b68ab81f9222492969d8b788aac647ced56c10e9de58afcde:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -27700,6 +27759,12 @@
       "episode": "09",
       "message_id": "2641",
       "published_at": 1795892160
+    },
+    "archive:a929b7bcdcec4dab6a39a5364e52c638562749ba76883588f3819eecaaf8d170": {
+      "title": "Black Clover",
+      "episode": "179",
+      "message_id": "2645",
+      "published_at": 1795892706
     }
   }
 }
