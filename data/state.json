@@ -23426,6 +23426,62 @@
       "source_quality": "1080p",
       "published_at": 1795910318,
       "release_date": "2026-11-28"
+    },
+    "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:1080p": {
+      "title": "Meitantei Precure!",
+      "episode": "43",
+      "group_id": "9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "poster_identity": "archive:9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "release_date": "2026-11-28",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e53373c3397c1f8b1506b88f902b4b9d48153e4d02b3404d78d20010defa50cd",
+      "message_id": "2674",
+      "published_at": 1795938886,
+      "bilingual_subtitles": true
+    },
+    "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:720p": {
+      "title": "Meitantei Precure!",
+      "episode": "43",
+      "group_id": "9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "poster_identity": "archive:9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "release_date": "2026-11-28",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c34ce7bcaa793570f4e45e3582ed5cf25716d2128bf72b0ac2ca6a7ad1a2339e",
+      "message_id": "2675",
+      "published_at": 1795938893,
+      "bilingual_subtitles": true
+    },
+    "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:480p": {
+      "title": "Meitantei Precure!",
+      "episode": "43",
+      "group_id": "9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "poster_identity": "archive:9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "release_date": "2026-11-28",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7e11f58c3970312845f8d79a942cf5af431415978e660b60f6866b356d526cef",
+      "message_id": "2676",
+      "published_at": 1795938897,
+      "bilingual_subtitles": true
+    },
+    "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c": {
+      "title": "Meitantei Precure!",
+      "episode": "43",
+      "group_id": "9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "poster_identity": "archive:9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1795938897,
+      "release_date": "2026-11-28"
     }
   },
   "seen": {
@@ -25354,7 +25410,10 @@
     "91e37df5430ec0abc1dcfcb1a9abf79809219b8d67892f2f8f63c9c605d798b5": "f51cc7b7941bc4e5e03aa3c49a67bb69d5f1ac25be8c912313044f1141d8594b:480p",
     "e7a446c7178020d2c6a1591e4d77ae5051e03cc3198b94a1e3503ccff7f4db95": "c4430325096bca5a85174f21468a091338c539423230cc6b7bad6b9cc208d4af:1080p",
     "0d5be8227e46f4ddead3a767082ccf13a5a195d01b3a5d972e2aa716fa57fa49": "c4430325096bca5a85174f21468a091338c539423230cc6b7bad6b9cc208d4af:720p",
-    "d9c3d4e0e1a2b7b792b882e99966f8c57484734d0fcd9f9275ca747ab556656b": "c4430325096bca5a85174f21468a091338c539423230cc6b7bad6b9cc208d4af:480p"
+    "d9c3d4e0e1a2b7b792b882e99966f8c57484734d0fcd9f9275ca747ab556656b": "c4430325096bca5a85174f21468a091338c539423230cc6b7bad6b9cc208d4af:480p",
+    "e53373c3397c1f8b1506b88f902b4b9d48153e4d02b3404d78d20010defa50cd": "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:1080p",
+    "c34ce7bcaa793570f4e45e3582ed5cf25716d2128bf72b0ac2ca6a7ad1a2339e": "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:720p",
+    "7e11f58c3970312845f8d79a942cf5af431415978e660b60f6866b356d526cef": "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -28155,6 +28214,12 @@
       "episode": "08",
       "message_id": "2669",
       "published_at": 1795910297
+    },
+    "archive:9d4ea394a5a43ea679ac4c96d461d97ca1eefc134cc443fd45fd7ce697359140": {
+      "title": "Meitantei Precure!",
+      "episode": "43",
+      "message_id": "2673",
+      "published_at": 1795938875
     }
   }
 }
