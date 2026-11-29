@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 241,
+    "seasonal_titles": 244,
     "matched_in_manifest": 32,
-    "review_required": 209
+    "review_required": 212
   },
   "titles": [
     {
@@ -1650,6 +1650,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 206215,
+      "title_english": null,
+      "title_romaji": "Wu Dong Qiankun 7",
+      "title_native": "武动乾坤 第7季",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/206215",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 214593,
       "title_english": "YU-SANCHi! from YU-HACHi",
       "title_romaji": "Yuusanchi! from Yuuhachi",
@@ -2462,6 +2476,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 220422,
+      "title_english": null,
+      "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "title_native": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220422",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 183692,
       "title_english": "Mobile Suit Gundam SEED FREEDOM ZERO",
       "title_romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
@@ -2975,6 +3003,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/216312",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 184141,
+      "title_english": null,
+      "title_romaji": "Boukyaku Battery (TV) 2nd Season",
+      "title_native": "忘却バッテリー (TV) 第2期",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/184141",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
