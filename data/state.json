@@ -23538,6 +23538,62 @@
       "source_quality": "1080p",
       "published_at": 1795948106,
       "release_date": "2026-11-28"
+    },
+    "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:1080p": {
+      "title": "Ace of Diamond Act II S2",
+      "episode": "21",
+      "group_id": "d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "poster_identity": "archive:d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "release_date": "2026-11-29",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "20cfbf3b4a341c20052c114743e243c1c620a2d90da8e5a9b1b34fd3d1fa2c3a",
+      "message_id": "2682",
+      "published_at": 1795967565,
+      "bilingual_subtitles": true
+    },
+    "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:720p": {
+      "title": "Ace of Diamond Act II S2",
+      "episode": "21",
+      "group_id": "d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "poster_identity": "archive:d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "release_date": "2026-11-29",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "3f9aa734974d87d2b3b07cd81498d4d6459ce092e6d65ef3183fa10011848cfe",
+      "message_id": "2683",
+      "published_at": 1795967570,
+      "bilingual_subtitles": true
+    },
+    "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:480p": {
+      "title": "Ace of Diamond Act II S2",
+      "episode": "21",
+      "group_id": "d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "poster_identity": "archive:d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "release_date": "2026-11-29",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "13b40ca467efe07c95ed1567fb20400265e5b26f5afe958f7534f4fbcf497848",
+      "message_id": "2684",
+      "published_at": 1795967576,
+      "bilingual_subtitles": true
+    },
+    "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67": {
+      "title": "Ace of Diamond Act II S2",
+      "episode": "21",
+      "group_id": "d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "poster_identity": "archive:d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1795967576,
+      "release_date": "2026-11-29"
     }
   },
   "seen": {
@@ -25472,7 +25528,10 @@
     "7e11f58c3970312845f8d79a942cf5af431415978e660b60f6866b356d526cef": "e515f6050c504a4e5bfbc3f69c1e149c9285ae74465a0a282acff911cdd4336c:480p",
     "1fa9f31b3fa40661049b74c9636b50f2716b5f1602da84c0391cd8557cbdf1ec": "e26d6fba2a31b219fcfcd69f6218035d06a182dfc98806e53a5644850d31f32e:1080p",
     "ffc1b057834a80c0687c4908fbbf90ae928f8b559234a7373c1bf1d114925578": "e26d6fba2a31b219fcfcd69f6218035d06a182dfc98806e53a5644850d31f32e:720p",
-    "f4af8b04397a73023543fba51f26d5aec7980fb1555a827d1af8ed921dc13005": "e26d6fba2a31b219fcfcd69f6218035d06a182dfc98806e53a5644850d31f32e:480p"
+    "f4af8b04397a73023543fba51f26d5aec7980fb1555a827d1af8ed921dc13005": "e26d6fba2a31b219fcfcd69f6218035d06a182dfc98806e53a5644850d31f32e:480p",
+    "20cfbf3b4a341c20052c114743e243c1c620a2d90da8e5a9b1b34fd3d1fa2c3a": "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:1080p",
+    "3f9aa734974d87d2b3b07cd81498d4d6459ce092e6d65ef3183fa10011848cfe": "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:720p",
+    "13b40ca467efe07c95ed1567fb20400265e5b26f5afe958f7534f4fbcf497848": "ae9e16114203f9e06c108bc611ea820557aa7fdfabdbdd3ad688ba47dd89db67:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -28285,6 +28344,12 @@
       "episode": "22",
       "message_id": "2677",
       "published_at": 1795948085
+    },
+    "archive:d1952bc222da417aeca18e07fbc290c3e1f38356520338d36b25d62978fa6171": {
+      "title": "Ace of Diamond Act II S2",
+      "episode": "21",
+      "message_id": "2681",
+      "published_at": 1795967555
     }
   }
 }
