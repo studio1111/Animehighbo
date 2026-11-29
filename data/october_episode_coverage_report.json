@@ -1,7 +1,7 @@
 {
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "cutoff_date": "2026-10-01",
-  "through_date": "2026-11-28",
+  "through_date": "2026-11-29",
   "sources": {
     "seasonal_titles": "AniList seasonal discovery report",
     "manifest": "archive_manifest.json",
@@ -1267,14 +1267,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 7,
-              "release_date": "2026-11-22",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -3595,32 +3589,32 @@
           "episodes": [
             {
               "episode": 1,
-              "release_date": "2026-10-09",
+              "release_date": "2026-10-08",
               "quality": "1080p"
             },
             {
               "episode": 2,
-              "release_date": "2026-10-16",
+              "release_date": "2026-10-15",
               "quality": "1080p"
             },
             {
               "episode": 3,
-              "release_date": "2026-10-23",
+              "release_date": "2026-10-22",
               "quality": "1080p"
             },
             {
               "episode": 4,
-              "release_date": "2026-10-30",
+              "release_date": "2026-10-29",
               "quality": "1080p"
             },
             {
               "episode": 5,
-              "release_date": "2026-11-06",
+              "release_date": "2026-11-05",
               "quality": "1080p"
             },
             {
               "episode": 6,
-              "release_date": "2026-11-13",
+              "release_date": "2026-11-12",
               "quality": "1080p"
             },
             {
@@ -5046,17 +5040,17 @@
           "episodes": [
             {
               "episode": 14,
-              "release_date": "2026-10-14",
+              "release_date": "2026-10-13",
               "quality": "1080p"
             },
             {
               "episode": 15,
-              "release_date": "2026-10-21",
+              "release_date": "2026-10-20",
               "quality": "1080p"
             },
             {
               "episode": 16,
-              "release_date": "2026-10-28",
+              "release_date": "2026-10-27",
               "quality": "1080p"
             },
             {
@@ -5699,41 +5693,46 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 7,
+          "distinct_episodes": 8,
           "episodes": [
             {
               "episode": 36,
-              "release_date": "2026-10-03",
+              "release_date": "2026-10-04",
               "quality": "1080p"
             },
             {
               "episode": 37,
-              "release_date": "2026-10-10",
+              "release_date": "2026-10-11",
               "quality": "1080p"
             },
             {
               "episode": 38,
-              "release_date": "2026-10-17",
+              "release_date": "2026-10-18",
               "quality": "1080p"
             },
             {
               "episode": 39,
-              "release_date": "2026-10-24",
+              "release_date": "2026-10-25",
               "quality": "1080p"
             },
             {
               "episode": 40,
-              "release_date": "2026-11-07",
+              "release_date": "2026-11-08",
               "quality": "1080p"
             },
             {
               "episode": 41,
-              "release_date": "2026-11-14",
+              "release_date": "2026-11-15",
               "quality": "1080p"
             },
             {
               "episode": 42,
               "release_date": "2026-11-22",
+              "quality": "1080p"
+            },
+            {
+              "episode": 43,
+              "release_date": "2026-11-28",
               "quality": "1080p"
             }
           ]
@@ -5743,8 +5742,14 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 0,
-          "episodes": [],
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 43,
+              "release_date": "2026-11-28",
+              "in_archive_manifest": true
+            }
+          ],
           "unmatched_episodes": []
         }
       },
@@ -5960,42 +5965,42 @@
           "episodes": [
             {
               "episode": 26,
-              "release_date": "2026-10-02",
+              "release_date": "2026-10-03",
               "quality": "1080p"
             },
             {
               "episode": 27,
-              "release_date": "2026-10-09",
+              "release_date": "2026-10-10",
               "quality": "1080p"
             },
             {
               "episode": 28,
-              "release_date": "2026-10-16",
+              "release_date": "2026-10-17",
               "quality": "1080p"
             },
             {
               "episode": 29,
-              "release_date": "2026-10-23",
+              "release_date": "2026-10-24",
               "quality": "1080p"
             },
             {
               "episode": 30,
-              "release_date": "2026-10-30",
+              "release_date": "2026-10-31",
               "quality": "1080p"
             },
             {
               "episode": 31,
-              "release_date": "2026-11-06",
+              "release_date": "2026-11-07",
               "quality": "1080p"
             },
             {
               "episode": 32,
-              "release_date": "2026-11-13",
+              "release_date": "2026-11-14",
               "quality": "1080p"
             },
             {
               "episode": 33,
-              "release_date": "2026-11-20",
+              "release_date": "2026-11-21",
               "quality": "1080p"
             }
           ]
@@ -6582,7 +6587,7 @@
     },
     {
       "anilist_id": null,
-      "title_english": "Tensei Shitara Ken Deshita S2 - 01 (1080p)",
+      "title_english": "Tensei Shitara Ken Deshita S2 - 02 (1080p)",
       "title_romaji": null,
       "title_native": null,
       "season": null,
@@ -6593,13 +6598,8 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 9,
+          "distinct_episodes": 8,
           "episodes": [
-            {
-              "episode": 1,
-              "release_date": "2026-10-01",
-              "quality": "1080p"
-            },
             {
               "episode": 2,
               "release_date": "2026-10-07",
