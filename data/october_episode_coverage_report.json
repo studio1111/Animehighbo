@@ -1,7 +1,7 @@
 {
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-01",
   "cutoff_date": "2026-10-01",
-  "through_date": "2026-11-30",
+  "through_date": "2026-12-01",
   "sources": {
     "seasonal_titles": "AniList seasonal discovery report",
     "manifest": "archive_manifest.json",
@@ -10,16 +10,16 @@
   },
   "metadata_only": true,
   "summary": {
-    "titles_total": 154,
-    "seasonal_titles": 120,
+    "titles_total": 155,
+    "seasonal_titles": 121,
     "source_only_titles": 34,
     "titles_with_manifest_episodes": 63,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 49,
+    "titles_with_rss_episodes": 48,
     "titles_with_unmatched_rss_episodes": 0,
-    "distinct_manifest_episodes": 479,
+    "distinct_manifest_episodes": 481,
     "distinct_candidate_episodes": 0,
-    "distinct_rss_episodes": 49,
+    "distinct_rss_episodes": 48,
     "distinct_unmatched_rss_episodes": 0,
     "titles_needing_review": 0
   },
@@ -277,6 +277,34 @@
       "format": "TV",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/213658",
+      "source_coverage": {
+        "manifest": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "candidate_report": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "rss": {
+          "distinct_episodes": 0,
+          "episodes": [],
+          "unmatched_episodes": []
+        }
+      },
+      "seasonal_title": true,
+      "review_required": false
+    },
+    {
+      "anilist_id": 215298,
+      "title_english": "Allure of the Warring Goddess",
+      "title_romaji": "Aofeng",
+      "title_native": "傲风",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/215298",
       "source_coverage": {
         "manifest": {
           "distinct_episodes": 0,
@@ -1494,7 +1522,7 @@
       "anilist_url": "https://anilist.co/anime/207191",
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 8,
+          "distinct_episodes": 9,
           "episodes": [
             {
               "episode": 1,
@@ -1535,6 +1563,11 @@
               "episode": 8,
               "release_date": "2026-11-23",
               "quality": "1080p"
+            },
+            {
+              "episode": 9,
+              "release_date": "2026-11-30",
+              "quality": "1080p"
             }
           ]
         },
@@ -1543,8 +1576,14 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 0,
-          "episodes": [],
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 9,
+              "release_date": "2026-11-30",
+              "in_archive_manifest": true
+            }
+          ],
           "unmatched_episodes": []
         }
       },
@@ -3230,7 +3269,7 @@
       "anilist_url": "https://anilist.co/anime/209219",
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 8,
+          "distinct_episodes": 9,
           "episodes": [
             {
               "episode": 1,
@@ -3271,6 +3310,11 @@
               "episode": 8,
               "release_date": "2026-11-23",
               "quality": "1080p"
+            },
+            {
+              "episode": 9,
+              "release_date": "2026-11-30",
+              "quality": "1080p"
             }
           ]
         },
@@ -3279,8 +3323,14 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 0,
-          "episodes": [],
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 9,
+              "release_date": "2026-11-30",
+              "in_archive_manifest": true
+            }
+          ],
           "unmatched_episodes": []
         }
       },
@@ -3407,14 +3457,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 8,
-              "release_date": "2026-11-24",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -3482,14 +3526,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 8,
-              "release_date": "2026-11-24",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -4537,7 +4575,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/168085",
       "source_coverage": {
         "manifest": {
@@ -5061,14 +5099,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 8,
-              "release_date": "2026-11-24",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },

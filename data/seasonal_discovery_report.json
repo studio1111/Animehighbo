@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-01",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 244,
+    "seasonal_titles": 245,
     "matched_in_manifest": 32,
-    "review_required": 212
+    "review_required": 213
   },
   "titles": [
     {
@@ -105,6 +105,20 @@
       "format": "TV",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/213658",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 215298,
+      "title_english": "Allure of the Warring Goddess",
+      "title_romaji": "Aofeng",
+      "title_native": "傲风",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/215298",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -1615,7 +1629,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/168085",
       "in_episode_manifest": false,
       "review_required": true,
