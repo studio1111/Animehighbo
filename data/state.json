@@ -24434,6 +24434,62 @@
       "source_quality": "1080p",
       "published_at": 1796190041,
       "release_date": "2026-11-29"
+    },
+    "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:1080p": {
+      "title": "Chii Fuyo",
+      "episode": "09",
+      "group_id": "ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "poster_identity": "archive:ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "release_date": "2026-12-01",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "495d086d8a5a4094319d2e2efe07543064f51866f9df9728f5f8c54b75b9ee63",
+      "message_id": "2746",
+      "published_at": 1796191285,
+      "bilingual_subtitles": true
+    },
+    "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:720p": {
+      "title": "Chii Fuyo",
+      "episode": "09",
+      "group_id": "ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "poster_identity": "archive:ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "release_date": "2026-12-01",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "85cc2ffcf47f85d7e8021d0170f0a33e50b3794538cb4cae7cde75aea1804b44",
+      "message_id": "2747",
+      "published_at": 1796191290,
+      "bilingual_subtitles": true
+    },
+    "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:480p": {
+      "title": "Chii Fuyo",
+      "episode": "09",
+      "group_id": "ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "poster_identity": "archive:ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "release_date": "2026-12-01",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "4191e40156942219ee1b2dd7a6f49677a0e2dc0ddcbd18de167c927c83a03dbf",
+      "message_id": "2748",
+      "published_at": 1796191295,
+      "bilingual_subtitles": true
+    },
+    "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee": {
+      "title": "Chii Fuyo",
+      "episode": "09",
+      "group_id": "ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "poster_identity": "archive:ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796191295,
+      "release_date": "2026-12-01"
     }
   },
   "seen": {
@@ -26416,7 +26472,10 @@
     "64ba7937dd3943fd070b432ba5aee8667b2d33be1a17b528b76d5b6be0c1b5ff": "ec07435bc381d9f368075f67a0441851395db281be83b0ead6db74472cc1975e:480p",
     "2742de40e242e3c7e04fd82cd0e685849c5ec26dc71f563fbc7ee489ea6b5ce8": "97ab34602ee4c7925a76dbf7da471bb048432e611d80787dcdf8dc4caa49387b:1080p",
     "6eef7fd88eecd863abb6cb98255aef3dbfbe004b3283bd7b2e6feb875f579e21": "97ab34602ee4c7925a76dbf7da471bb048432e611d80787dcdf8dc4caa49387b:720p",
-    "482f877818f6b3f81c81deceeb20e3a4baa3f5f3d0caa89b2c8c844cfc31eb0a": "97ab34602ee4c7925a76dbf7da471bb048432e611d80787dcdf8dc4caa49387b:480p"
+    "482f877818f6b3f81c81deceeb20e3a4baa3f5f3d0caa89b2c8c844cfc31eb0a": "97ab34602ee4c7925a76dbf7da471bb048432e611d80787dcdf8dc4caa49387b:480p",
+    "495d086d8a5a4094319d2e2efe07543064f51866f9df9728f5f8c54b75b9ee63": "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:1080p",
+    "85cc2ffcf47f85d7e8021d0170f0a33e50b3794538cb4cae7cde75aea1804b44": "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:720p",
+    "4191e40156942219ee1b2dd7a6f49677a0e2dc0ddcbd18de167c927c83a03dbf": "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29325,6 +29384,12 @@
       "episode": "10",
       "message_id": "2741",
       "published_at": 1796190019
+    },
+    "archive:ce8fbae26ffa03001fef0dccf83069fafaad6386a9109f2d214e03c71886378f": {
+      "title": "Chii Fuyo",
+      "episode": "09",
+      "message_id": "2745",
+      "published_at": 1796191278
     }
   }
 }
