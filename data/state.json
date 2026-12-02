@@ -24210,6 +24210,62 @@
       "source_quality": "1080p",
       "published_at": 1796108624,
       "release_date": "2026-11-29"
+    },
+    "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:1080p": {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "episode": "34",
+      "group_id": "f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "poster_identity": "archive:f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "release_date": "2026-11-29",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "476e6a2bb70380e65da777c8142b296c5ae11cb9d13094dcb2d134085f67ff5f",
+      "message_id": "2730",
+      "published_at": 1796180302,
+      "bilingual_subtitles": true
+    },
+    "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:720p": {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "episode": "34",
+      "group_id": "f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "poster_identity": "archive:f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "release_date": "2026-11-29",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b6c255ee44e5eb38706481839c1a7a7d2b3eb4d84ea56c96408103c435febc92",
+      "message_id": "2731",
+      "published_at": 1796180307,
+      "bilingual_subtitles": true
+    },
+    "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:480p": {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "episode": "34",
+      "group_id": "f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "poster_identity": "archive:f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "release_date": "2026-11-29",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "afb0d64a97b04250e5da10d6456e5e9f8d9259ac4daaaaa80f9c15769d4dcdf6",
+      "message_id": "2732",
+      "published_at": 1796180311,
+      "bilingual_subtitles": true
+    },
+    "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad": {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "episode": "34",
+      "group_id": "f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "poster_identity": "archive:f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796180311,
+      "release_date": "2026-11-29"
     }
   },
   "seen": {
@@ -26180,7 +26236,10 @@
     "4444dc811cb9ef3671cde492e09b358c0e4c2e2fe654213dcfdf71441b9cdffe": "1ff37c0e1c19d0df7fdfce0e8127838b140f11f384b985f45ae1a562cde3210f:480p",
     "5d62945094c377889d02f0be096378ed75e408696b9557d1a2465e63e00fa00c": "b4042a991711f6daf86485ee40d840e5c5f7d55d3f534b1d324a774c95ae40bc:1080p",
     "eaa5aab6ae8b9e30ea1df2525bd71b9edc0908937f8651c48d07800b2a5689a9": "b4042a991711f6daf86485ee40d840e5c5f7d55d3f534b1d324a774c95ae40bc:720p",
-    "49c4f6b0aea34670daae2524d6a3ab68f9bd48d03da6ab5da5817ba38d4c3e92": "b4042a991711f6daf86485ee40d840e5c5f7d55d3f534b1d324a774c95ae40bc:480p"
+    "49c4f6b0aea34670daae2524d6a3ab68f9bd48d03da6ab5da5817ba38d4c3e92": "b4042a991711f6daf86485ee40d840e5c5f7d55d3f534b1d324a774c95ae40bc:480p",
+    "476e6a2bb70380e65da777c8142b296c5ae11cb9d13094dcb2d134085f67ff5f": "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:1080p",
+    "b6c255ee44e5eb38706481839c1a7a7d2b3eb4d84ea56c96408103c435febc92": "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:720p",
+    "afb0d64a97b04250e5da10d6456e5e9f8d9259ac4daaaaa80f9c15769d4dcdf6": "cd3c6ec2ee411ad855e27faac9404a50d1d4034ff4f8f1ffcfe41d95c27072ad:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29065,6 +29124,12 @@
       "episode": "09",
       "message_id": "2725",
       "published_at": 1796108606
+    },
+    "archive:f27e57b4d86a50ffc18ab534254163e748dc4c6e529a94dae110f700f4276b94": {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
+      "episode": "34",
+      "message_id": "2729",
+      "published_at": 1796180293
     }
   }
 }
