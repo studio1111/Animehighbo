@@ -24602,6 +24602,62 @@
       "source_quality": "1080p",
       "published_at": 1796263096,
       "release_date": "2026-12-01"
+    },
+    "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:1080p": {
+      "title": "Sora wa Akai Kawa no Hotori",
+      "episode": "22",
+      "group_id": "0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "poster_identity": "archive:0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "release_date": "2026-12-01",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c6f8ce95c92b7edd75346682786b5875781689dee427e24211cbcc9fc9332f19",
+      "message_id": "2758",
+      "published_at": 1796271312,
+      "bilingual_subtitles": true
+    },
+    "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:720p": {
+      "title": "Sora wa Akai Kawa no Hotori",
+      "episode": "22",
+      "group_id": "0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "poster_identity": "archive:0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "release_date": "2026-12-01",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "3f485864b958998c07917ee14f5dc318db487615f67acc9365bc13c2fedd6b1a",
+      "message_id": "2759",
+      "published_at": 1796271316,
+      "bilingual_subtitles": true
+    },
+    "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:480p": {
+      "title": "Sora wa Akai Kawa no Hotori",
+      "episode": "22",
+      "group_id": "0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "poster_identity": "archive:0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "release_date": "2026-12-01",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6bdd62fc6f873b80fab0d63175e4d822b87378b36e53b6fba61e4d04ca4000c2",
+      "message_id": "2760",
+      "published_at": 1796271321,
+      "bilingual_subtitles": true
+    },
+    "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf": {
+      "title": "Sora wa Akai Kawa no Hotori",
+      "episode": "22",
+      "group_id": "0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "poster_identity": "archive:0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796271321,
+      "release_date": "2026-12-01"
     }
   },
   "seen": {
@@ -26593,7 +26649,10 @@
     "0d6b3a1a340e4b87678ff07664375a31a618fabeafb470106301edfe69bc3642": "51d1cee459c2fc563dfe458f882bd267b1652424c7f2ea7448511a830d220c00:480p",
     "b82664e7b329ecb7d5c75125e75dac856040b36adaff1d850fcdfb5ee9d7fd71": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:1080p",
     "77bdcc75c00deb0ca57aad7280b36d69bbc2e90116a8fa2c9f7840a9688d98fa": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:720p",
-    "dacc976e335302bd530d791cc344171a33f307dd20311fc3e9851dbf43ec4e70": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:480p"
+    "dacc976e335302bd530d791cc344171a33f307dd20311fc3e9851dbf43ec4e70": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:480p",
+    "c6f8ce95c92b7edd75346682786b5875781689dee427e24211cbcc9fc9332f19": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:1080p",
+    "3f485864b958998c07917ee14f5dc318db487615f67acc9365bc13c2fedd6b1a": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:720p",
+    "6bdd62fc6f873b80fab0d63175e4d822b87378b36e53b6fba61e4d04ca4000c2": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29520,6 +29579,12 @@
       "episode": "08",
       "message_id": "2753",
       "published_at": 1796263076
+    },
+    "archive:0c029f0f1e9921d80c37da7ef26c24e7ed524a3ecb886c13bd603ec2ff7bf62b": {
+      "title": "Sora wa Akai Kawa no Hotori",
+      "episode": "22",
+      "message_id": "2757",
+      "published_at": 1796271304
     }
   }
 }
