@@ -24658,6 +24658,62 @@
       "source_quality": "1080p",
       "published_at": 1796271321,
       "release_date": "2026-12-01"
+    },
+    "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:1080p": {
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "09",
+      "group_id": "3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "poster_identity": "archive:3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "release_date": "2026-12-02",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b50dfc9b9bd5744670be82de46da1e258cd4ec9c78946bb54650c9c4f3324513",
+      "message_id": "2762",
+      "published_at": 1796273903,
+      "bilingual_subtitles": true
+    },
+    "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:720p": {
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "09",
+      "group_id": "3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "poster_identity": "archive:3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "release_date": "2026-12-02",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "771034d0e7535910c498982604fbabb5f69e8986b20e0851720e2306253f9e80",
+      "message_id": "2763",
+      "published_at": 1796273909,
+      "bilingual_subtitles": true
+    },
+    "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:480p": {
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "09",
+      "group_id": "3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "poster_identity": "archive:3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "release_date": "2026-12-02",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8277e98904fad88106e50d9d4436e02ea59dc1a5d7e3f1a53733c288f18d6b51",
+      "message_id": "2764",
+      "published_at": 1796273913,
+      "bilingual_subtitles": true
+    },
+    "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c": {
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "09",
+      "group_id": "3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "poster_identity": "archive:3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796273913,
+      "release_date": "2026-12-02"
     }
   },
   "seen": {
@@ -26652,7 +26708,10 @@
     "dacc976e335302bd530d791cc344171a33f307dd20311fc3e9851dbf43ec4e70": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:480p",
     "c6f8ce95c92b7edd75346682786b5875781689dee427e24211cbcc9fc9332f19": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:1080p",
     "3f485864b958998c07917ee14f5dc318db487615f67acc9365bc13c2fedd6b1a": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:720p",
-    "6bdd62fc6f873b80fab0d63175e4d822b87378b36e53b6fba61e4d04ca4000c2": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:480p"
+    "6bdd62fc6f873b80fab0d63175e4d822b87378b36e53b6fba61e4d04ca4000c2": "468ac76c3b811d881d6f2681a3bbf78ba07297d7810f62d17dc55e4e9e25cbcf:480p",
+    "b50dfc9b9bd5744670be82de46da1e258cd4ec9c78946bb54650c9c4f3324513": "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:1080p",
+    "771034d0e7535910c498982604fbabb5f69e8986b20e0851720e2306253f9e80": "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:720p",
+    "8277e98904fad88106e50d9d4436e02ea59dc1a5d7e3f1a53733c288f18d6b51": "f003b2f59d5fd95141273c43a33623e2c606d03a68e5d546ba8ca684ffc2d07c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29585,6 +29644,12 @@
       "episode": "22",
       "message_id": "2757",
       "published_at": 1796271304
+    },
+    "archive:3860269cf776b4b42b7ee88a066fa1d64e7819e9158a342711c556eb6a5045c2": {
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "09",
+      "message_id": "2761",
+      "published_at": 1796273891
     }
   }
 }
