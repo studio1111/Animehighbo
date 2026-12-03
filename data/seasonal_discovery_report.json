@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-02",
+  "generated_on": "2026-12-03",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 245,
+    "seasonal_titles": 248,
     "matched_in_manifest": 32,
-    "review_required": 213
+    "review_required": 216
   },
   "titles": [
     {
@@ -105,6 +105,20 @@
       "format": "TV",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/213658",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 218493,
+      "title_english": "All Saints Street Special: The Secret of the Old Castle",
+      "title_romaji": "Wan Sheng Jie Specials: Gubao de Mimi",
+      "title_native": "万圣街特别篇 古堡的秘密",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "SPECIAL",
+      "status": "FINISHED",
+      "anilist_url": "https://anilist.co/anime/218493",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -1580,20 +1594,6 @@
       "note": "Metadata match found; verify episode-level coverage."
     },
     {
-      "anilist_id": 218493,
-      "title_english": null,
-      "title_romaji": "Wan Sheng Jie Specials: Gubao de Mimi",
-      "title_native": "万圣街特别篇 古堡的秘密",
-      "season": "FALL",
-      "season_year": 2026,
-      "format": "SPECIAL",
-      "status": "FINISHED",
-      "anilist_url": "https://anilist.co/anime/218493",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 217628,
       "title_english": null,
       "title_romaji": "Wanmei Shijie 7",
@@ -2916,7 +2916,7 @@
       "title_native": "THE ONE PIECE",
       "season": "WINTER",
       "season_year": 2027,
-      "format": null,
+      "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/171630",
       "in_episode_manifest": false,
@@ -3162,6 +3162,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214368,
+      "title_english": null,
+      "title_romaji": "Kusunoki-san wa Koukou Debut ni Shippaishiteiru",
+      "title_native": "楠木さんは高校デビューに失敗している",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214368",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 200927,
       "title_english": null,
       "title_romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
@@ -3358,6 +3372,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214246,
+      "title_english": null,
+      "title_romaji": "Yura Yura Q",
+      "title_native": "ゆらゆらＱ",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214246",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 184072,
       "title_english": null,
       "title_romaji": "Yuru Camp△ SEASON 4",
@@ -3367,6 +3395,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/184072",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220558,
+      "title_english": null,
+      "title_romaji": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+      "title_native": "高度に発達した医学は魔法と区別がつかない",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220558",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
