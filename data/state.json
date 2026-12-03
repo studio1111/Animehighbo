@@ -24546,6 +24546,62 @@
       "source_quality": "1080p",
       "published_at": 1796262406,
       "release_date": "2026-12-01"
+    },
+    "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:1080p": {
+      "title": "Dark Machine - The Animation",
+      "episode": "08",
+      "group_id": "ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "poster_identity": "archive:ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "release_date": "2026-12-01",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b82664e7b329ecb7d5c75125e75dac856040b36adaff1d850fcdfb5ee9d7fd71",
+      "message_id": "2754",
+      "published_at": 1796263084,
+      "bilingual_subtitles": true
+    },
+    "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:720p": {
+      "title": "Dark Machine - The Animation",
+      "episode": "08",
+      "group_id": "ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "poster_identity": "archive:ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "release_date": "2026-12-01",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "77bdcc75c00deb0ca57aad7280b36d69bbc2e90116a8fa2c9f7840a9688d98fa",
+      "message_id": "2755",
+      "published_at": 1796263091,
+      "bilingual_subtitles": true
+    },
+    "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:480p": {
+      "title": "Dark Machine - The Animation",
+      "episode": "08",
+      "group_id": "ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "poster_identity": "archive:ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "release_date": "2026-12-01",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "dacc976e335302bd530d791cc344171a33f307dd20311fc3e9851dbf43ec4e70",
+      "message_id": "2756",
+      "published_at": 1796263096,
+      "bilingual_subtitles": true
+    },
+    "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5": {
+      "title": "Dark Machine - The Animation",
+      "episode": "08",
+      "group_id": "ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "poster_identity": "archive:ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796263096,
+      "release_date": "2026-12-01"
     }
   },
   "seen": {
@@ -26534,7 +26590,10 @@
     "4191e40156942219ee1b2dd7a6f49677a0e2dc0ddcbd18de167c927c83a03dbf": "7cafce16d88563e2b4eab688ef80d01199e9609f2617c55ee165832cd439b9ee:480p",
     "55928886b1abaa394782ab8e17744632734cfd6978ed2ac4bbf42c268a8020cf": "51d1cee459c2fc563dfe458f882bd267b1652424c7f2ea7448511a830d220c00:1080p",
     "bdc51b993db47d9978231245cc32a51d8738ab44626499c07430c79bd4e3ee98": "51d1cee459c2fc563dfe458f882bd267b1652424c7f2ea7448511a830d220c00:720p",
-    "0d6b3a1a340e4b87678ff07664375a31a618fabeafb470106301edfe69bc3642": "51d1cee459c2fc563dfe458f882bd267b1652424c7f2ea7448511a830d220c00:480p"
+    "0d6b3a1a340e4b87678ff07664375a31a618fabeafb470106301edfe69bc3642": "51d1cee459c2fc563dfe458f882bd267b1652424c7f2ea7448511a830d220c00:480p",
+    "b82664e7b329ecb7d5c75125e75dac856040b36adaff1d850fcdfb5ee9d7fd71": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:1080p",
+    "77bdcc75c00deb0ca57aad7280b36d69bbc2e90116a8fa2c9f7840a9688d98fa": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:720p",
+    "dacc976e335302bd530d791cc344171a33f307dd20311fc3e9851dbf43ec4e70": "7452f44a621a257582ebbeb8f053f7109917771d519bce8fdb23af90932670e5:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29455,6 +29514,12 @@
       "episode": "09",
       "message_id": "2749",
       "published_at": 1796262391
+    },
+    "archive:ec775dd1063afb5f077eb832d0525d1fd674467237b49d03bbbed60683d2611c": {
+      "title": "Dark Machine - The Animation",
+      "episode": "08",
+      "message_id": "2753",
+      "published_at": 1796263076
     }
   }
 }
