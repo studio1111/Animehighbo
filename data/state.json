@@ -24994,6 +24994,62 @@
       "source_quality": "1080p",
       "published_at": 1796279845,
       "release_date": "2026-12-01"
+    },
+    "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:1080p": {
+      "title": "Sasaki to Pii-chan S2",
+      "episode": "09",
+      "group_id": "1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "poster_identity": "archive:1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "release_date": "2026-12-02",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6ba4c96a01077f21d4c2b6047d40e3c2fb511ec330a4d89e3ed864709ee4f259",
+      "message_id": "2786",
+      "published_at": 1796350253,
+      "bilingual_subtitles": true
+    },
+    "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:720p": {
+      "title": "Sasaki to Pii-chan S2",
+      "episode": "09",
+      "group_id": "1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "poster_identity": "archive:1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "release_date": "2026-12-02",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "0c0d95e16606bffcae40c1dc6fb00991f5f252dff1f7715b2fe4179827fc83b1",
+      "message_id": "2787",
+      "published_at": 1796350258,
+      "bilingual_subtitles": true
+    },
+    "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:480p": {
+      "title": "Sasaki to Pii-chan S2",
+      "episode": "09",
+      "group_id": "1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "poster_identity": "archive:1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "release_date": "2026-12-02",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a0d4be57671c9e2ffd7c21333e9d4cb121d9a90ec299afb3f0d9be75b8b3896f",
+      "message_id": "2788",
+      "published_at": 1796350263,
+      "bilingual_subtitles": true
+    },
+    "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0": {
+      "title": "Sasaki to Pii-chan S2",
+      "episode": "09",
+      "group_id": "1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "poster_identity": "archive:1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796350263,
+      "release_date": "2026-12-02"
     }
   },
   "seen": {
@@ -27006,7 +27062,10 @@
     "6d4f1c6e94cb1e7a3ac6515667606365390dd4903e9bbb440357e36ef8e7b4f5": "13d668200f4d35ae9e96e91bb9c355b02773f525d2dc11f6191cd417d64cf163:480p",
     "ed72c35fdb374aa03e9e156a3d4647410d5ec4a49d06612d4f31bc047e694015": "731e212bfc20848aef33c081430bb3cb41895848291c83189a8fa15f2efcc3e1:1080p",
     "3f2456fedef36dc65c9e11c804b9dfe342c7009b6eefcbb79956f35e66100c64": "731e212bfc20848aef33c081430bb3cb41895848291c83189a8fa15f2efcc3e1:720p",
-    "c581362444c8cc6d287c155cef421b319a73903066f304d279cdb9a13b1c6c7d": "731e212bfc20848aef33c081430bb3cb41895848291c83189a8fa15f2efcc3e1:480p"
+    "c581362444c8cc6d287c155cef421b319a73903066f304d279cdb9a13b1c6c7d": "731e212bfc20848aef33c081430bb3cb41895848291c83189a8fa15f2efcc3e1:480p",
+    "6ba4c96a01077f21d4c2b6047d40e3c2fb511ec330a4d89e3ed864709ee4f259": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:1080p",
+    "0c0d95e16606bffcae40c1dc6fb00991f5f252dff1f7715b2fe4179827fc83b1": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:720p",
+    "a0d4be57671c9e2ffd7c21333e9d4cb121d9a90ec299afb3f0d9be75b8b3896f": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -29975,6 +30034,12 @@
       "episode": "09",
       "message_id": "2781",
       "published_at": 1796279826
+    },
+    "archive:1643373a49efb1dcda0a0e25f6c92e7f94209646645f4e027a51d500b30ed0ed": {
+      "title": "Sasaki to Pii-chan S2",
+      "episode": "09",
+      "message_id": "2785",
+      "published_at": 1796350244
     }
   }
 }
