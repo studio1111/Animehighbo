@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-03",
+  "generated_on": "2026-12-04",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 248,
+    "seasonal_titles": 251,
     "matched_in_manifest": 32,
-    "review_required": 216
+    "review_required": 219
   },
   "titles": [
     {
@@ -1251,7 +1251,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/210482",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1735,7 +1735,7 @@
     },
     {
       "anilist_id": 213360,
-      "title_english": null,
+      "title_english": "Akane-banashi Season 2",
       "title_romaji": "Akane-banashi 2nd Season",
       "title_native": "あかね噺 第2期",
       "season": "WINTER",
@@ -1855,6 +1855,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/208766",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 219621,
+      "title_english": "Booty Royale: Never Go Down Without a Fight!",
+      "title_romaji": "Hagure Idol: Jigoku-hen",
+      "title_native": "はぐれアイドル 地獄変",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/219621",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2093,20 +2107,6 @@
       "format": null,
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/210073",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 219621,
-      "title_english": null,
-      "title_romaji": "Hagure Idol: Jigoku-hen",
-      "title_native": "はぐれアイドル 地獄変",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/219621",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3036,6 +3036,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 220599,
+      "title_english": "Detective Conan: The Two Great Detectives",
+      "title_romaji": "Meitantei Conan: Futari no Sherlock",
+      "title_native": "名探偵コナン ふたりの名探偵",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220599",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 216623,
       "title_english": null,
       "title_romaji": "Doraemon: Nobita no Jouki Jikansha",
@@ -3274,6 +3288,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214484,
+      "title_english": null,
+      "title_romaji": "Senren＊Banka",
+      "title_native": "千恋＊万花",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214484",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 218439,
       "title_english": null,
       "title_romaji": "Shiawase Kanako no Koroshiya Seikatsu",
@@ -3465,6 +3493,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219265",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220622,
+      "title_english": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+      "title_romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 4th-6th STAGE",
+      "title_native": "スティール・ボール・ラン ジョジョの奇妙な冒険 4th-6th STAGE",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220622",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
