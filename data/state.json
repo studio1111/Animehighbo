@@ -25050,6 +25050,62 @@
       "source_quality": "1080p",
       "published_at": 1796350263,
       "release_date": "2026-12-02"
+    },
+    "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:1080p": {
+      "title": "Paw and Palaces",
+      "episode": "12",
+      "group_id": "806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "poster_identity": "archive:806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "release_date": "2026-12-02",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "95b75856ffa564af2acffb1fb48928deecc63e90ae3fc10480fff2791bc77998",
+      "message_id": "2790",
+      "published_at": 1796350579,
+      "bilingual_subtitles": true
+    },
+    "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:720p": {
+      "title": "Paw and Palaces",
+      "episode": "12",
+      "group_id": "806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "poster_identity": "archive:806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "release_date": "2026-12-02",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "65d152c628d9ea0394e4d70b36adfb07ce17a079bdb417ee04fed28f121836ea",
+      "message_id": "2791",
+      "published_at": 1796350583,
+      "bilingual_subtitles": true
+    },
+    "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:480p": {
+      "title": "Paw and Palaces",
+      "episode": "12",
+      "group_id": "806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "poster_identity": "archive:806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "release_date": "2026-12-02",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "11558648a8247ceeda04e1f69881638012c09dddb6756ddbc51b1739a0b97b7b",
+      "message_id": "2792",
+      "published_at": 1796350587,
+      "bilingual_subtitles": true
+    },
+    "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555": {
+      "title": "Paw and Palaces",
+      "episode": "12",
+      "group_id": "806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "poster_identity": "archive:806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796350587,
+      "release_date": "2026-12-02"
     }
   },
   "seen": {
@@ -27065,7 +27121,10 @@
     "c581362444c8cc6d287c155cef421b319a73903066f304d279cdb9a13b1c6c7d": "731e212bfc20848aef33c081430bb3cb41895848291c83189a8fa15f2efcc3e1:480p",
     "6ba4c96a01077f21d4c2b6047d40e3c2fb511ec330a4d89e3ed864709ee4f259": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:1080p",
     "0c0d95e16606bffcae40c1dc6fb00991f5f252dff1f7715b2fe4179827fc83b1": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:720p",
-    "a0d4be57671c9e2ffd7c21333e9d4cb121d9a90ec299afb3f0d9be75b8b3896f": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:480p"
+    "a0d4be57671c9e2ffd7c21333e9d4cb121d9a90ec299afb3f0d9be75b8b3896f": "3ab5b4e8a8e438a2b4ba269efb143f8aa6c123fc4ea78c0d21d5575618369ca0:480p",
+    "95b75856ffa564af2acffb1fb48928deecc63e90ae3fc10480fff2791bc77998": "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:1080p",
+    "65d152c628d9ea0394e4d70b36adfb07ce17a079bdb417ee04fed28f121836ea": "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:720p",
+    "11558648a8247ceeda04e1f69881638012c09dddb6756ddbc51b1739a0b97b7b": "7d1d25494dd3cc7ab5f0d26f45a28eafe3a2801962e03347c041cd977cc17555:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -30040,6 +30099,12 @@
       "episode": "09",
       "message_id": "2785",
       "published_at": 1796350244
+    },
+    "archive:806dac60f6d4ec40db188106839a4acc87d8d24ff092b4849b19d45fb160c726": {
+      "title": "Paw and Palaces",
+      "episode": "12",
+      "message_id": "2789",
+      "published_at": 1796350571
     }
   }
 }
