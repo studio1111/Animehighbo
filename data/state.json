@@ -25330,6 +25330,62 @@
       "source_quality": "1080p",
       "published_at": 1796422598,
       "release_date": "2026-12-04"
+    },
+    "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:1080p": {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": "10",
+      "group_id": "f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "poster_identity": "archive:f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "release_date": "2026-12-04",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e17a7ea4aa41b0edfd15827684ec65bffbb872ef633e9a0f8154b31e4a545c9a",
+      "message_id": "2810",
+      "published_at": 1796423159,
+      "bilingual_subtitles": true
+    },
+    "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:720p": {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": "10",
+      "group_id": "f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "poster_identity": "archive:f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "release_date": "2026-12-04",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "29e6b2c3648838ce886851bf127c8fcf9f71beb6e2283dcc1feaefe4a739715b",
+      "message_id": "2811",
+      "published_at": 1796423164,
+      "bilingual_subtitles": true
+    },
+    "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:480p": {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": "10",
+      "group_id": "f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "poster_identity": "archive:f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "release_date": "2026-12-04",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "adfc53116999bd58c9136209523fa76256c5860f9cfbeebdb709ca57148d7224",
+      "message_id": "2812",
+      "published_at": 1796423170,
+      "bilingual_subtitles": true
+    },
+    "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23": {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": "10",
+      "group_id": "f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "poster_identity": "archive:f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796423170,
+      "release_date": "2026-12-04"
     }
   },
   "seen": {
@@ -27360,7 +27416,10 @@
     "212a7e5b3e2fafb87e034e1e9f21e8f2099a580ec21394ff40395d1c7005fae4": "6a4c1a015c9accafce6615f1fc2efc8f97b13b5fdfbc74ecd06625f3b55667fd:480p",
     "66b597804ba62c136fa386e55f1f775840bb3a455823ff78c96ebb20d2f68d04": "7fa794a606576af7dd7de845321a48ea2abcb70dc1961acc4a6a982b5ff7ce17:1080p",
     "f636896c7f054687c3299a0ab2c018d08a059cc7fd5c9d6ad1329bf54339798b": "7fa794a606576af7dd7de845321a48ea2abcb70dc1961acc4a6a982b5ff7ce17:720p",
-    "ca84eb0af3f6986b98070b33b1061d9765454f21236be7ade795d6cecd718d66": "7fa794a606576af7dd7de845321a48ea2abcb70dc1961acc4a6a982b5ff7ce17:480p"
+    "ca84eb0af3f6986b98070b33b1061d9765454f21236be7ade795d6cecd718d66": "7fa794a606576af7dd7de845321a48ea2abcb70dc1961acc4a6a982b5ff7ce17:480p",
+    "e17a7ea4aa41b0edfd15827684ec65bffbb872ef633e9a0f8154b31e4a545c9a": "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:1080p",
+    "29e6b2c3648838ce886851bf127c8fcf9f71beb6e2283dcc1feaefe4a739715b": "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:720p",
+    "adfc53116999bd58c9136209523fa76256c5860f9cfbeebdb709ca57148d7224": "5baae2c80f7ee7b352f20f2a059e846f34e4b53fd164a60e84dc0610a9f12c23:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -30365,6 +30424,12 @@
       "episode": "09",
       "message_id": "2805",
       "published_at": 1796422581
+    },
+    "archive:f8ced9b5a3c143ccb1b1de3c3826c5423e0331568c014888eeca44f7b9b7d3af": {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": "10",
+      "message_id": "2809",
+      "published_at": 1796423150
     }
   }
 }
