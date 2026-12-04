@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-03",
+  "generated_on": "2026-12-04",
   "source": "SubsPlease RSS metadata (1080p and 720p feeds)",
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
@@ -50,33 +50,6 @@
     {
       "title": "Meitantei Precure!",
       "episode": 43,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Romelia Senki",
-      "episode": 9,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Shuiro no Kamen",
-      "episode": 8,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "episode": 10,
       "release_date": "2026-11-28",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -401,6 +374,33 @@
     {
       "title": "FX Senshi Kurumi-chan",
       "episode": 10,
+      "release_date": "2026-12-03",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": 9,
+      "release_date": "2026-12-03",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": 9,
+      "release_date": "2026-12-03",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": 23,
       "release_date": "2026-12-03",
       "feed_quality": "720p",
       "in_archive_manifest": true,
