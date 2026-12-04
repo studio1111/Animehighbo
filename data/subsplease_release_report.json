@@ -5,69 +5,15 @@
   "metadata_only": true,
   "summary": {
     "feed_releases": 44,
-    "matched_in_archive_manifest": 44,
+    "matched_in_archive_manifest": 38,
     "found_in_candidate_report": 0,
-    "missing_from_manifest": 0
+    "missing_from_manifest": 6
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
     {
-      "title": "Black Clover",
-      "episode": 179,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
-      "episode": 9,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Kyoufu Collector",
-      "episode": 8,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Magical Explorer",
-      "episode": 10,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Meitantei Precure!",
       "episode": 43,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "VERTEX FORCE",
-      "episode": 9,
-      "release_date": "2026-11-28",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Zombie Sagashitemasu",
-      "episode": 8,
       "release_date": "2026-11-28",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -406,6 +352,60 @@
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
+    },
+    {
+      "title": "Dark Summoner to Dekiteiru - Omake Shorts",
+      "episode": 5,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Hotaru no Yomeiri",
+      "episode": 9,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": 58,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Toaru Anbu no Item",
+      "episode": 9,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
+      "episode": 10,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": 22,
+      "release_date": "2026-12-04",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
     }
   ]
 }
