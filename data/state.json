@@ -25834,6 +25834,62 @@
       "source_quality": "1080p",
       "published_at": 1796443059,
       "release_date": "2026-12-04"
+    },
+    "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:1080p": {
+      "title": "Keroro Gunsou (2026)",
+      "episode": "10",
+      "group_id": "470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "poster_identity": "archive:470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "release_date": "2026-12-04",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b4f30b350d052244332346098f695a3fa545d25fe3f75e8b427890ea22083d59",
+      "message_id": "2846",
+      "published_at": 1796478444,
+      "bilingual_subtitles": true
+    },
+    "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:720p": {
+      "title": "Keroro Gunsou (2026)",
+      "episode": "10",
+      "group_id": "470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "poster_identity": "archive:470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "release_date": "2026-12-04",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "89d5337663b7cc23666824c1326bcdc12a2c8d116ceddec69d06c5b2a390e88f",
+      "message_id": "2847",
+      "published_at": 1796478449,
+      "bilingual_subtitles": true
+    },
+    "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:480p": {
+      "title": "Keroro Gunsou (2026)",
+      "episode": "10",
+      "group_id": "470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "poster_identity": "archive:470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "release_date": "2026-12-04",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "5ed599b126cb1be085cd6a37c48f6fe1bcb2aaa375ae241706aaa3000c48aecd",
+      "message_id": "2848",
+      "published_at": 1796478454,
+      "bilingual_subtitles": true
+    },
+    "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b": {
+      "title": "Keroro Gunsou (2026)",
+      "episode": "10",
+      "group_id": "470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "poster_identity": "archive:470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796478454,
+      "release_date": "2026-12-04"
     }
   },
   "seen": {
@@ -27891,7 +27947,10 @@
     "d484dd51c4a9f6d01f5d88fe4b4169429eb264b9bdc13b18e51458c9927fe137": "d4eab23424ed232a3944d50cf1fd1aa89831895ab7b3f97073ee974597fda2e4:480p",
     "e7c0d733569e343c44a014b6e8db0963b4aba083f70a1d9c67c221591502e0ca": "7d5775c9635018f0700bd8a3a15bac68a75e204e41e51a30929ad96372d3a69e:1080p",
     "61f93d25df7f51b6e3087fc3c6fcb04effc1005f712cb302bdea63d84bbab6f6": "7d5775c9635018f0700bd8a3a15bac68a75e204e41e51a30929ad96372d3a69e:720p",
-    "af0b560bd1e9100cd783f5b1952721eae34b33c37356a5b85432470ab601fe9c": "7d5775c9635018f0700bd8a3a15bac68a75e204e41e51a30929ad96372d3a69e:480p"
+    "af0b560bd1e9100cd783f5b1952721eae34b33c37356a5b85432470ab601fe9c": "7d5775c9635018f0700bd8a3a15bac68a75e204e41e51a30929ad96372d3a69e:480p",
+    "b4f30b350d052244332346098f695a3fa545d25fe3f75e8b427890ea22083d59": "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:1080p",
+    "89d5337663b7cc23666824c1326bcdc12a2c8d116ceddec69d06c5b2a390e88f": "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:720p",
+    "5ed599b126cb1be085cd6a37c48f6fe1bcb2aaa375ae241706aaa3000c48aecd": "cedd5936893bab6e8c99fd55c7cc1b913d59c3a2e1cf56c13b243fff1898817b:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -30950,6 +31009,12 @@
       "episode": "22",
       "message_id": "2841",
       "published_at": 1796443038
+    },
+    "archive:470e6ad58260abfca76fa1acd0322bf9bf81f7f3cb7b8b5d144616138454f2ac": {
+      "title": "Keroro Gunsou (2026)",
+      "episode": "10",
+      "message_id": "2845",
+      "published_at": 1796478435
     }
   }
 }
