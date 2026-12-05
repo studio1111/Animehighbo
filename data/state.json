@@ -26114,6 +26114,62 @@
       "source_quality": "1080p",
       "published_at": 1796506415,
       "release_date": "2026-12-05"
+    },
+    "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:1080p": {
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "episode": "11",
+      "group_id": "a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "poster_identity": "archive:a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "release_date": "2026-12-05",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "77c0f671f9835db13e3052cc1548a1303be9ca730c2d7453ec40c2523213f2c7",
+      "message_id": "2866",
+      "published_at": 1796506563,
+      "bilingual_subtitles": true
+    },
+    "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:720p": {
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "episode": "11",
+      "group_id": "a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "poster_identity": "archive:a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "release_date": "2026-12-05",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "20c1a4e34283bdd22bd1b7b74da263e1bef40b9d12cbeaa4961225d8d38e6f53",
+      "message_id": "2867",
+      "published_at": 1796506569,
+      "bilingual_subtitles": true
+    },
+    "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:480p": {
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "episode": "11",
+      "group_id": "a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "poster_identity": "archive:a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "release_date": "2026-12-05",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "afb807551594b9d1834fd11e583c1b52b2608e83a34fc161232beea425e5dd42",
+      "message_id": "2868",
+      "published_at": 1796506574,
+      "bilingual_subtitles": true
+    },
+    "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67": {
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "episode": "11",
+      "group_id": "a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "poster_identity": "archive:a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796506574,
+      "release_date": "2026-12-05"
     }
   },
   "seen": {
@@ -28186,7 +28242,10 @@
     "bb9d68d9dcde281c863ff37fe9f9025d10819c6211828611830d69842570e611": "671a021e4c14954a3ebddbae18f1812c577ba2cec304ab8e76507c1285e30d8b:480p",
     "96e0f973071e51087f5d7cb39032400ef7ce5787e9b6f84cba656942c30df3a5": "5c5c45be9eff9db83a75ed2595b9860a081f3a0d6dcea14e470112bfc41703ea:1080p",
     "826ce4ca4e7874f8a54d5768e972cb9bb8d5c1e7916e34bc13ff1420747560f1": "5c5c45be9eff9db83a75ed2595b9860a081f3a0d6dcea14e470112bfc41703ea:720p",
-    "5874ee798b6e1624be176be0bfbeb8cc9757159ba49732e5242254272110b904": "5c5c45be9eff9db83a75ed2595b9860a081f3a0d6dcea14e470112bfc41703ea:480p"
+    "5874ee798b6e1624be176be0bfbeb8cc9757159ba49732e5242254272110b904": "5c5c45be9eff9db83a75ed2595b9860a081f3a0d6dcea14e470112bfc41703ea:480p",
+    "77c0f671f9835db13e3052cc1548a1303be9ca730c2d7453ec40c2523213f2c7": "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:1080p",
+    "20c1a4e34283bdd22bd1b7b74da263e1bef40b9d12cbeaa4961225d8d38e6f53": "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:720p",
+    "afb807551594b9d1834fd11e583c1b52b2608e83a34fc161232beea425e5dd42": "2bcbda1e75d2125e19e7bad98ca6bcbf49b0d58ee096388be83af3e52b745c67:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -31275,6 +31334,12 @@
       "episode": "09",
       "message_id": "2861",
       "published_at": 1796506395
+    },
+    "archive:a8c0768e5848a76d697b4a84888287c851392d1864f073bd23fcf2c1b41598d6": {
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "episode": "11",
+      "message_id": "2865",
+      "published_at": 1796506556
     }
   }
 }
