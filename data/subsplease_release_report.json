@@ -5,9 +5,9 @@
   "metadata_only": true,
   "summary": {
     "feed_releases": 44,
-    "matched_in_archive_manifest": 44,
+    "matched_in_archive_manifest": 39,
     "found_in_candidate_report": 0,
-    "missing_from_manifest": 0
+    "missing_from_manifest": 5
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
@@ -21,52 +21,7 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Dragon Ball Super - Beerus",
-      "episode": 8,
-      "release_date": "2026-11-29",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Hotel Inhumans S2",
-      "episode": 9,
-      "release_date": "2026-11-29",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Kanata kara",
-      "episode": 9,
-      "release_date": "2026-11-29",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tempal - Item no Chikara",
-      "episode": 10,
-      "release_date": "2026-11-29",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
-      "episode": 34,
-      "release_date": "2026-11-29",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Yowaki Max",
       "episode": 9,
       "release_date": "2026-11-29",
       "feed_quality": "720p",
@@ -372,6 +327,15 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Black Clover",
+      "episode": 180,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
       "title": "Detective Conan",
       "episode": 1222,
       "release_date": "2026-12-05",
@@ -379,6 +343,15 @@
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
+    },
+    {
+      "title": "Magical Explorer",
+      "episode": 11,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
     },
     {
       "title": "Romelia Senki",
@@ -406,6 +379,33 @@
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
+    },
+    {
+      "title": "VERTEX FORCE",
+      "episode": 10,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": 23,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
+      "title": "Zombie Sagashitemasu",
+      "episode": 9,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
     }
   ]
 }
