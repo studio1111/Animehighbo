@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 251,
+    "seasonal_titles": 253,
     "matched_in_manifest": 32,
-    "review_required": 219
+    "review_required": 221
   },
   "titles": [
     {
@@ -348,6 +348,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 218039,
+      "title_english": null,
+      "title_romaji": "DemVAMPS",
+      "title_native": "デヴァンプス",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/218039",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 203275,
       "title_english": "Devils' Crest",
       "title_romaji": "Demons' Crest",
@@ -663,7 +677,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/206244",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1365,6 +1379,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/200929",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220663,
+      "title_english": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+      "title_romaji": "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+      "title_native": "おしゃべりジュエリーと怪盗の群れ パイロット版",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "FINISHED",
+      "anilist_url": "https://anilist.co/anime/220663",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2994,20 +3022,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 209247,
-      "title_english": null,
-      "title_romaji": "Boku no Kokoro no Yabai Yatsu 3rd Season",
-      "title_native": "僕の心のヤバイやつ 第3期",
-      "season": "SPRING",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/209247",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 216312,
       "title_english": null,
       "title_romaji": "Boku no Suki na Hito ga Suki na Hito",
@@ -3367,6 +3381,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/217330",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 209247,
+      "title_english": "The Dangers in My Heart Season 3",
+      "title_romaji": "Boku no Kokoro no Yabai Yatsu 3rd Season",
+      "title_native": "僕の心のヤバイやつ 第3期",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/209247",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
