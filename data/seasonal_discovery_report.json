@@ -320,20 +320,6 @@
       "note": "Metadata match found; verify episode-level coverage."
     },
     {
-      "anilist_id": 199353,
-      "title_english": null,
-      "title_romaji": "Dawang Raoming 3",
-      "title_native": "大王饶命 第三季",
-      "season": "FALL",
-      "season_year": 2026,
-      "format": "ONA",
-      "status": "FINISHED",
-      "anilist_url": "https://anilist.co/anime/199353",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 207217,
       "title_english": "Delivery Kitten Unyan (2026)",
       "title_romaji": "Koneko no Haitatsuin Uunyan (2026)",
@@ -791,6 +777,20 @@
       "format": "ONA",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/218532",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 199353,
+      "title_english": "Master's Mercy 3",
+      "title_romaji": "Dawang Raoming 3",
+      "title_native": "大王饶命 第三季",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "FINISHED",
+      "anilist_url": "https://anilist.co/anime/199353",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2742,20 +2742,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 220211,
-      "title_english": null,
-      "title_romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
-      "title_native": "三体短篇集: 平行之境",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/220211",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 169579,
       "title_english": null,
       "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
@@ -2947,6 +2933,20 @@
       "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/171630",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220211,
+      "title_english": "Three-Body Animated Anthology: Parallel Realms",
+      "title_romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+      "title_native": "三体短篇集: 平行之境",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220211",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
