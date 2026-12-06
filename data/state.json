@@ -26618,6 +26618,62 @@
       "source_quality": "1080p",
       "published_at": 1796560132,
       "release_date": "2026-12-06"
+    },
+    "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:1080p": {
+      "title": "Ao Ashi S2",
+      "episode": "10",
+      "group_id": "c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "poster_identity": "archive:c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "release_date": "2026-12-06",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7edf127ccc8f4ae4af053f3b5b380edaf79dd04691666f7b41988e86d0fd10d3",
+      "message_id": "2902",
+      "published_at": 1796574979,
+      "bilingual_subtitles": true
+    },
+    "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:720p": {
+      "title": "Ao Ashi S2",
+      "episode": "10",
+      "group_id": "c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "poster_identity": "archive:c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "release_date": "2026-12-06",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7c4610dceefeca4c4240a0fe70f8ee586190531450e509ab89d52a487fecbc0e",
+      "message_id": "2903",
+      "published_at": 1796574986,
+      "bilingual_subtitles": true
+    },
+    "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:480p": {
+      "title": "Ao Ashi S2",
+      "episode": "10",
+      "group_id": "c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "poster_identity": "archive:c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "release_date": "2026-12-06",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "fd2b970ca09ab9995795a2129d3c8a12a8b97b94312dcb0dc243df575555c20c",
+      "message_id": "2904",
+      "published_at": 1796574990,
+      "bilingual_subtitles": true
+    },
+    "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081": {
+      "title": "Ao Ashi S2",
+      "episode": "10",
+      "group_id": "c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "poster_identity": "archive:c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796574990,
+      "release_date": "2026-12-06"
     }
   },
   "seen": {
@@ -28717,7 +28773,10 @@
     "0f4322cef2acbd09ee080050ec9ca9a435c3729d63a4b44563f7aa601dcc843e": "8ff260e05d6ef1a1ca31bfa2d8e9669c1b9fe2551e6bd5f49b7545712c9215bd:480p",
     "66abea05fb55ae199123846d0491eab6ae0bfa056b30da22fdeb2fbb44796958": "4790a2638ee0f04468e54ae632697624d3a66c6cb0d5e01f868628189cb24807:1080p",
     "88366fea4da821043bd6318a00a6b1224518933ac5f06077614015fbd1dbaa17": "4790a2638ee0f04468e54ae632697624d3a66c6cb0d5e01f868628189cb24807:720p",
-    "b57a56910c2dc2d5660fcb3f0260332f999dc31b6ac986095c87d85fc6ae2d04": "4790a2638ee0f04468e54ae632697624d3a66c6cb0d5e01f868628189cb24807:480p"
+    "b57a56910c2dc2d5660fcb3f0260332f999dc31b6ac986095c87d85fc6ae2d04": "4790a2638ee0f04468e54ae632697624d3a66c6cb0d5e01f868628189cb24807:480p",
+    "7edf127ccc8f4ae4af053f3b5b380edaf79dd04691666f7b41988e86d0fd10d3": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:1080p",
+    "7c4610dceefeca4c4240a0fe70f8ee586190531450e509ab89d52a487fecbc0e": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:720p",
+    "fd2b970ca09ab9995795a2129d3c8a12a8b97b94312dcb0dc243df575555c20c": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -31860,6 +31919,12 @@
       "episode": "22",
       "message_id": "2897",
       "published_at": 1796560112
+    },
+    "archive:c36ea93f9e67e5fd904a5eeb40252d8376b6e95387ee36413514848ce151c4c2": {
+      "title": "Ao Ashi S2",
+      "episode": "10",
+      "message_id": "2901",
+      "published_at": 1796574971
     }
   }
 }
