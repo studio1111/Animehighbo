@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-05",
+  "generated_on": "2026-12-06",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 253,
+    "seasonal_titles": 254,
     "matched_in_manifest": 32,
-    "review_required": 221
+    "review_required": 222
   },
   "titles": [
     {
@@ -2547,7 +2547,7 @@
     },
     {
       "anilist_id": 213877,
-      "title_english": null,
+      "title_english": "MURCIÉLAGO",
       "title_romaji": "MURCIÉLAGO",
       "title_native": "ムルシエラゴ",
       "season": "WINTER",
@@ -3227,6 +3227,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/213655",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 215791,
+      "title_english": null,
+      "title_romaji": "Maiden Blood",
+      "title_native": "Maiden Blood",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/215791",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
