@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-05",
+  "generated_on": "2026-12-06",
   "source": "SubsPlease RSS metadata (1080p and 720p feeds)",
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
@@ -11,15 +11,6 @@
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
-    {
-      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "episode": 9,
-      "release_date": "2026-11-30",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
     {
       "title": "Tensei Goblin dakedo Shitsumon Aru",
       "episode": 9,
@@ -347,6 +338,15 @@
     {
       "title": "Magical Explorer",
       "episode": 11,
+      "release_date": "2026-12-05",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Meitantei Precure!",
+      "episode": 44,
       "release_date": "2026-12-05",
       "feed_quality": "720p",
       "in_archive_manifest": true,
