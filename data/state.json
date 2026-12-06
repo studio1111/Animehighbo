@@ -26674,6 +26674,62 @@
       "source_quality": "1080p",
       "published_at": 1796574990,
       "release_date": "2026-12-06"
+    },
+    "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:1080p": {
+      "title": "Dark Summoner to Dekiteiru",
+      "episode": "10",
+      "group_id": "33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "poster_identity": "archive:33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "release_date": "2026-12-06",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "eee5cad7cf54cb9a77f8c04d363ba7687bd870589fc8d0cc44314d651ff87f5b",
+      "message_id": "2906",
+      "published_at": 1796589211,
+      "bilingual_subtitles": true
+    },
+    "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:720p": {
+      "title": "Dark Summoner to Dekiteiru",
+      "episode": "10",
+      "group_id": "33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "poster_identity": "archive:33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "release_date": "2026-12-06",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "38c8f2881fef82308e4b3203cf6c41398b2a473012b64f886501618b5b8803e4",
+      "message_id": "2907",
+      "published_at": 1796589216,
+      "bilingual_subtitles": true
+    },
+    "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:480p": {
+      "title": "Dark Summoner to Dekiteiru",
+      "episode": "10",
+      "group_id": "33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "poster_identity": "archive:33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "release_date": "2026-12-06",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "03414235b75ece1f7437a98c70b0db8764e1bad388a804300332985765404797",
+      "message_id": "2908",
+      "published_at": 1796589218,
+      "bilingual_subtitles": true
+    },
+    "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9": {
+      "title": "Dark Summoner to Dekiteiru",
+      "episode": "10",
+      "group_id": "33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "poster_identity": "archive:33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796589218,
+      "release_date": "2026-12-06"
     }
   },
   "seen": {
@@ -28776,7 +28832,10 @@
     "b57a56910c2dc2d5660fcb3f0260332f999dc31b6ac986095c87d85fc6ae2d04": "4790a2638ee0f04468e54ae632697624d3a66c6cb0d5e01f868628189cb24807:480p",
     "7edf127ccc8f4ae4af053f3b5b380edaf79dd04691666f7b41988e86d0fd10d3": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:1080p",
     "7c4610dceefeca4c4240a0fe70f8ee586190531450e509ab89d52a487fecbc0e": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:720p",
-    "fd2b970ca09ab9995795a2129d3c8a12a8b97b94312dcb0dc243df575555c20c": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:480p"
+    "fd2b970ca09ab9995795a2129d3c8a12a8b97b94312dcb0dc243df575555c20c": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:480p",
+    "eee5cad7cf54cb9a77f8c04d363ba7687bd870589fc8d0cc44314d651ff87f5b": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:1080p",
+    "38c8f2881fef82308e4b3203cf6c41398b2a473012b64f886501618b5b8803e4": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:720p",
+    "03414235b75ece1f7437a98c70b0db8764e1bad388a804300332985765404797": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -31925,6 +31984,12 @@
       "episode": "10",
       "message_id": "2901",
       "published_at": 1796574971
+    },
+    "archive:33ff51e5097fad0f6ffcc7b17dd10b3e07e7c49b48829410486c2bed125cf0b2": {
+      "title": "Dark Summoner to Dekiteiru",
+      "episode": "10",
+      "message_id": "2905",
+      "published_at": 1796589207
     }
   }
 }
