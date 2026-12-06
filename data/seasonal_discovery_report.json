@@ -950,20 +950,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 206774,
-      "title_english": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
-      "title_romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
-      "title_native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-      "season": "FALL",
-      "season_year": 2026,
-      "format": "TV_SHORT",
-      "status": "RELEASING",
-      "anilist_url": "https://anilist.co/anime/206774",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 219507,
       "title_english": null,
       "title_romaji": "Ocha-ken: Chobitto Monogatari",
@@ -2135,6 +2121,20 @@
       "format": null,
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/210073",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 206874,
+      "title_english": null,
+      "title_romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "title_native": "诡秘之主 无面人篇​",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/206874",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
