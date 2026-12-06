@@ -26730,6 +26730,62 @@
       "source_quality": "1080p",
       "published_at": 1796589218,
       "release_date": "2026-12-06"
+    },
+    "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:1080p": {
+      "title": "Dragon Ball Super - Beerus",
+      "episode": "09",
+      "group_id": "eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "poster_identity": "archive:eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "release_date": "2026-12-06",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "cc456315051bc1f05afb19d341a19d1d7db81ae2302e572fcf7c9e47c07577a8",
+      "message_id": "2910",
+      "published_at": 1796591032,
+      "bilingual_subtitles": true
+    },
+    "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:720p": {
+      "title": "Dragon Ball Super - Beerus",
+      "episode": "09",
+      "group_id": "eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "poster_identity": "archive:eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "release_date": "2026-12-06",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a678d19e6852c49e5bd3e11559c1dafb43393f6a17b031c8cf3edaf183813fe8",
+      "message_id": "2911",
+      "published_at": 1796591042,
+      "bilingual_subtitles": true
+    },
+    "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:480p": {
+      "title": "Dragon Ball Super - Beerus",
+      "episode": "09",
+      "group_id": "eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "poster_identity": "archive:eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "release_date": "2026-12-06",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8195992927d4dad6c3623e11653f8a0b3843b974a1483e301ea4236c80f4f1f8",
+      "message_id": "2912",
+      "published_at": 1796591047,
+      "bilingual_subtitles": true
+    },
+    "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717": {
+      "title": "Dragon Ball Super - Beerus",
+      "episode": "09",
+      "group_id": "eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "poster_identity": "archive:eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796591047,
+      "release_date": "2026-12-06"
     }
   },
   "seen": {
@@ -28835,7 +28891,10 @@
     "fd2b970ca09ab9995795a2129d3c8a12a8b97b94312dcb0dc243df575555c20c": "5143d9afb633eab2a47825642ef8bd3e128431c4205d295d214f98805e8fa081:480p",
     "eee5cad7cf54cb9a77f8c04d363ba7687bd870589fc8d0cc44314d651ff87f5b": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:1080p",
     "38c8f2881fef82308e4b3203cf6c41398b2a473012b64f886501618b5b8803e4": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:720p",
-    "03414235b75ece1f7437a98c70b0db8764e1bad388a804300332985765404797": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:480p"
+    "03414235b75ece1f7437a98c70b0db8764e1bad388a804300332985765404797": "88b4c804cc32b6058d92a5e2af5b164e9d4035a321b1468e3d335cdd13afc8e9:480p",
+    "cc456315051bc1f05afb19d341a19d1d7db81ae2302e572fcf7c9e47c07577a8": "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:1080p",
+    "a678d19e6852c49e5bd3e11559c1dafb43393f6a17b031c8cf3edaf183813fe8": "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:720p",
+    "8195992927d4dad6c3623e11653f8a0b3843b974a1483e301ea4236c80f4f1f8": "8a9eab9f623bc0f8560a8cacffc53a2e1853f8903e2d2aa0ec5c2203dd8ad717:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -31990,6 +32049,12 @@
       "episode": "10",
       "message_id": "2905",
       "published_at": 1796589207
+    },
+    "archive:eeb4690b1c0186b0d18f23a43faee8c1d223da802aff2afd550e3f692f8b00a7": {
+      "title": "Dragon Ball Super - Beerus",
+      "episode": "09",
+      "message_id": "2909",
+      "published_at": 1796591018
     }
   }
 }
