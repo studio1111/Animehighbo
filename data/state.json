@@ -27290,6 +27290,62 @@
       "source_quality": "1080p",
       "published_at": 1796662115,
       "release_date": "2026-12-07"
+    },
+    "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:1080p": {
+      "title": "Tempal - Item no Chikara",
+      "episode": "11",
+      "group_id": "3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "poster_identity": "archive:3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "release_date": "2026-12-06",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "16b6a7a69aecb5307684520e86f1968274c26896e5f83b4c690b3438582934c2",
+      "message_id": "2950",
+      "published_at": 1796664362,
+      "bilingual_subtitles": true
+    },
+    "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:720p": {
+      "title": "Tempal - Item no Chikara",
+      "episode": "11",
+      "group_id": "3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "poster_identity": "archive:3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "release_date": "2026-12-06",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "39b34849950dc880d284caa9112d05b4d8aa84162def22ecbc5047fc471bb7ae",
+      "message_id": "2951",
+      "published_at": 1796664367,
+      "bilingual_subtitles": true
+    },
+    "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:480p": {
+      "title": "Tempal - Item no Chikara",
+      "episode": "11",
+      "group_id": "3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "poster_identity": "archive:3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "release_date": "2026-12-06",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "60dcfae1d8e1d5ffe782bdc036bb70e514f24e7ddd4753310826e206b52fe54c",
+      "message_id": "2952",
+      "published_at": 1796664372,
+      "bilingual_subtitles": true
+    },
+    "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09": {
+      "title": "Tempal - Item no Chikara",
+      "episode": "11",
+      "group_id": "3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "poster_identity": "archive:3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796664372,
+      "release_date": "2026-12-06"
     }
   },
   "seen": {
@@ -29425,7 +29481,10 @@
     "88cdb4a8dabc4290ebe946eebadc18432533615d3d809963d112fc0166fad678": "34179cbd06cda6871d23d90c69b16349a43ac9fcf1fb33b749ac641bebaed394:480p",
     "bd539a2aab3658203f516af16726e98a00c7ff3bfaeb0b6818ed023316a3b3d7": "2c96e052459b8e44218b94b01d2ba060166e150f98a5b758927c707476eeb746:1080p",
     "337b4ea1a80ec141d7c5f97f53a2325e00154edf0a10d72d368884842c1a177b": "2c96e052459b8e44218b94b01d2ba060166e150f98a5b758927c707476eeb746:720p",
-    "48786b00b04f8eb108c858f660e3630a7672082ccaaca3de3821d09ae53bcca2": "2c96e052459b8e44218b94b01d2ba060166e150f98a5b758927c707476eeb746:480p"
+    "48786b00b04f8eb108c858f660e3630a7672082ccaaca3de3821d09ae53bcca2": "2c96e052459b8e44218b94b01d2ba060166e150f98a5b758927c707476eeb746:480p",
+    "16b6a7a69aecb5307684520e86f1968274c26896e5f83b4c690b3438582934c2": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:1080p",
+    "39b34849950dc880d284caa9112d05b4d8aa84162def22ecbc5047fc471bb7ae": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:720p",
+    "60dcfae1d8e1d5ffe782bdc036bb70e514f24e7ddd4753310826e206b52fe54c": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -32640,6 +32699,12 @@
       "episode": "10",
       "message_id": "2945",
       "published_at": 1796662098
+    },
+    "archive:3db7a86455c9044c56c0c68dde9bfb69f4b85066fe60e12b5cbd150975400327": {
+      "title": "Tempal - Item no Chikara",
+      "episode": "11",
+      "message_id": "2949",
+      "published_at": 1796664350
     }
   }
 }
