@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-06",
+  "generated_on": "2026-12-07",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 254,
+    "seasonal_titles": 255,
     "matched_in_manifest": 32,
-    "review_required": 222
+    "review_required": 223
   },
   "titles": [
     {
@@ -2211,7 +2211,7 @@
     },
     {
       "anilist_id": 209980,
-      "title_english": null,
+      "title_english": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "title_romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
       "title_native": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
       "season": "WINTER",
@@ -3190,6 +3190,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 220722,
+      "title_english": null,
+      "title_romaji": "Kuru Hi mo Neko Me~waku",
+      "title_native": "来る日もねこめ～わく",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220722",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 214368,
       "title_english": null,
       "title_romaji": "Kusunoki-san wa Koukou Debut ni Shippaishiteiru",
@@ -3373,7 +3387,7 @@
     },
     {
       "anilist_id": 193296,
-      "title_english": null,
+      "title_english": "Tenkaichi: The Greatest Warrior Under the Rising Sun",
       "title_romaji": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
       "title_native": "テンカイチ　日本最強武芸者決定戦",
       "season": "SPRING",
