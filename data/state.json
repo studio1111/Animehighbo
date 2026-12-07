@@ -26898,6 +26898,62 @@
       "source_quality": "1080p",
       "published_at": 1796593425,
       "release_date": "2026-12-06"
+    },
+    "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:1080p": {
+      "title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "episode": "10",
+      "group_id": "8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "poster_identity": "archive:8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "release_date": "2026-12-06",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7f7df33a348542337c91cb7f4b2009b09f9ade00352461680ac251064b135ec6",
+      "message_id": "2922",
+      "published_at": 1796602575,
+      "bilingual_subtitles": true
+    },
+    "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:720p": {
+      "title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "episode": "10",
+      "group_id": "8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "poster_identity": "archive:8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "release_date": "2026-12-06",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "14c13f9dcf9bc85ca7cf024971aee1c5765bd8e4aa854afd0da9cd2454ce2106",
+      "message_id": "2923",
+      "published_at": 1796602580,
+      "bilingual_subtitles": true
+    },
+    "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:480p": {
+      "title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "episode": "10",
+      "group_id": "8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "poster_identity": "archive:8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "release_date": "2026-12-06",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "522c2f33a675bb2110956483631d77292abe0a7cc86dca2721de130720863773",
+      "message_id": "2924",
+      "published_at": 1796602584,
+      "bilingual_subtitles": true
+    },
+    "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030": {
+      "title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "episode": "10",
+      "group_id": "8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "poster_identity": "archive:8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796602584,
+      "release_date": "2026-12-06"
     }
   },
   "seen": {
@@ -29012,7 +29068,10 @@
     "38d6df2b36800a805fda42f090cdfd8e57c323599e0202fac3f266e3d0093ab8": "482ee67753cd63d2d1de9fb5a0ffa402f339f46779656bfdd93c864a2ceaf59a:480p",
     "403df57369ffc205f694d3264ae7e40f87b21e4c3aa1648ff0abf9d93114d553": "bf1510fddf20455ce174c8ff327837956fc3cea67a53f8c606656c858d2e2686:1080p",
     "024ccadf2ffb2e93805055147a02130d00530a527964b9e2a9483459974551f9": "bf1510fddf20455ce174c8ff327837956fc3cea67a53f8c606656c858d2e2686:720p",
-    "15dd6cdbdbe487ffcaff3f87a1e6ef19fd708f74395cb268aede990db9bf9d90": "bf1510fddf20455ce174c8ff327837956fc3cea67a53f8c606656c858d2e2686:480p"
+    "15dd6cdbdbe487ffcaff3f87a1e6ef19fd708f74395cb268aede990db9bf9d90": "bf1510fddf20455ce174c8ff327837956fc3cea67a53f8c606656c858d2e2686:480p",
+    "7f7df33a348542337c91cb7f4b2009b09f9ade00352461680ac251064b135ec6": "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:1080p",
+    "14c13f9dcf9bc85ca7cf024971aee1c5765bd8e4aa854afd0da9cd2454ce2106": "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:720p",
+    "522c2f33a675bb2110956483631d77292abe0a7cc86dca2721de130720863773": "30aa549fb03ab619195d289636c08ac0843aed7857b91575bb22b1d8a9f22030:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -32185,6 +32244,12 @@
       "episode": "10",
       "message_id": "2917",
       "published_at": 1796593406
+    },
+    "archive:8f9acf8bf99e7ad71bebab2896f2315eebfbb620b4210b4ed95fb02b0c84b22c": {
+      "title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "episode": "10",
+      "message_id": "2921",
+      "published_at": 1796602568
     }
   }
 }
