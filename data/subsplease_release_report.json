@@ -1,11 +1,11 @@
 {
-  "generated_on": "2026-12-07",
+  "generated_on": "2026-12-08",
   "source": "SubsPlease RSS metadata (1080p and 720p feeds)",
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
   "summary": {
-    "feed_releases": 48,
-    "matched_in_archive_manifest": 48,
+    "feed_releases": 49,
+    "matched_in_archive_manifest": 49,
     "found_in_candidate_report": 0,
     "missing_from_manifest": 0
   },
@@ -428,6 +428,15 @@
     {
       "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
       "episode": 10,
+      "release_date": "2026-12-07",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "PSYREN",
+      "episode": 7,
       "release_date": "2026-12-07",
       "feed_quality": "720p",
       "in_archive_manifest": true,
