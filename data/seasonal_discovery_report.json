@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 255,
+    "seasonal_titles": 256,
     "matched_in_manifest": 32,
-    "review_required": 223
+    "review_required": 224
   },
   "titles": [
     {
@@ -3535,6 +3535,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/186057",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 216167,
+      "title_english": null,
+      "title_romaji": "Pokémon: Wild Card",
+      "title_native": "ポケモン：ワイルドカード",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/216167",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
