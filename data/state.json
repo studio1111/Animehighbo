@@ -27346,6 +27346,62 @@
       "source_quality": "1080p",
       "published_at": 1796664372,
       "release_date": "2026-12-06"
+    },
+    "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:1080p": {
+      "title": "PSYREN",
+      "episode": "07",
+      "group_id": "478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "poster_identity": "archive:478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "release_date": "2026-12-07",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "57539841542cd4040fc0f2f1d5f4a10b66430c70373fdb21e09034042abd7d4e",
+      "message_id": "2954",
+      "published_at": 1796694199,
+      "bilingual_subtitles": true
+    },
+    "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:720p": {
+      "title": "PSYREN",
+      "episode": "07",
+      "group_id": "478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "poster_identity": "archive:478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "release_date": "2026-12-07",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a3cd273a53c5bf82be40d46b6c63fc9d0b73061c9605604c0007fdd4f167045b",
+      "message_id": "2955",
+      "published_at": 1796694205,
+      "bilingual_subtitles": true
+    },
+    "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:480p": {
+      "title": "PSYREN",
+      "episode": "07",
+      "group_id": "478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "poster_identity": "archive:478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "release_date": "2026-12-07",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7a4d13877b02ddc620e657953e86c55588c19572eda309be808f57b131893a6d",
+      "message_id": "2956",
+      "published_at": 1796694209,
+      "bilingual_subtitles": true
+    },
+    "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1": {
+      "title": "PSYREN",
+      "episode": "07",
+      "group_id": "478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "poster_identity": "archive:478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796694209,
+      "release_date": "2026-12-07"
     }
   },
   "seen": {
@@ -29484,7 +29540,10 @@
     "48786b00b04f8eb108c858f660e3630a7672082ccaaca3de3821d09ae53bcca2": "2c96e052459b8e44218b94b01d2ba060166e150f98a5b758927c707476eeb746:480p",
     "16b6a7a69aecb5307684520e86f1968274c26896e5f83b4c690b3438582934c2": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:1080p",
     "39b34849950dc880d284caa9112d05b4d8aa84162def22ecbc5047fc471bb7ae": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:720p",
-    "60dcfae1d8e1d5ffe782bdc036bb70e514f24e7ddd4753310826e206b52fe54c": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:480p"
+    "60dcfae1d8e1d5ffe782bdc036bb70e514f24e7ddd4753310826e206b52fe54c": "baeaeda2e657869cbb4e5d6a7fe58adb9ea369b366856d7acde79d3fe47bcf09:480p",
+    "57539841542cd4040fc0f2f1d5f4a10b66430c70373fdb21e09034042abd7d4e": "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:1080p",
+    "a3cd273a53c5bf82be40d46b6c63fc9d0b73061c9605604c0007fdd4f167045b": "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:720p",
+    "7a4d13877b02ddc620e657953e86c55588c19572eda309be808f57b131893a6d": "340b6559901378306ba0e8f8d02c0fe0720b53ee24a11f76d85a5ac6982d3ff1:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -32705,6 +32764,12 @@
       "episode": "11",
       "message_id": "2949",
       "published_at": 1796664350
+    },
+    "archive:478c6cefdfde680e780440bd04e081992afca459827357285c87f6c8853599de": {
+      "title": "PSYREN",
+      "episode": "07",
+      "message_id": "2953",
+      "published_at": 1796694192
     }
   }
 }
