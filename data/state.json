@@ -27514,6 +27514,62 @@
       "source_quality": "1080p",
       "published_at": 1796750473,
       "release_date": "2026-12-08"
+    },
+    "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:1080p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "10",
+      "group_id": "ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "poster_identity": "archive:ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "release_date": "2026-12-08",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8d8c150d1e1deae3a99d5a1bcf43bb9357b8247c38016e9f0a0822e2a5a24821",
+      "message_id": "2966",
+      "published_at": 1796774398,
+      "bilingual_subtitles": true
+    },
+    "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:720p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "10",
+      "group_id": "ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "poster_identity": "archive:ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "release_date": "2026-12-08",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6c6f1c5d273f657107a6a778807580e27b9b91ae824a0f29c57f67fe65475ec1",
+      "message_id": "2967",
+      "published_at": 1796774402,
+      "bilingual_subtitles": true
+    },
+    "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:480p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "10",
+      "group_id": "ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "poster_identity": "archive:ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "release_date": "2026-12-08",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "2d4e359a26c9cbfa99d12f890a4789433fecd0aed0a04ed11287e3cce5e69a91",
+      "message_id": "2968",
+      "published_at": 1796774404,
+      "bilingual_subtitles": true
+    },
+    "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "10",
+      "group_id": "ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "poster_identity": "archive:ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796774404,
+      "release_date": "2026-12-08"
     }
   },
   "seen": {
@@ -29661,7 +29717,10 @@
     "b715f25e94f5e14e8e08ae60304f598162d135a580ff701f1d8c864bddc59ed3": "60a7a37bf3f157a726a685108d3f65b221ea311b6a0947043590ee27b9672918:480p",
     "c5fc5c97254d9a1e7806f35dae2253a2efcbce849f01c8da39c1575b2f8213a8": "31e287b8041e0e8fb45c0b6616ae7af9bde82c4bd2ad98a95ddffab2136bb6e1:1080p",
     "84d2ef320bcf60932ea49389b0f93f51cbb957671a071c1e228aa802ebe2fda1": "31e287b8041e0e8fb45c0b6616ae7af9bde82c4bd2ad98a95ddffab2136bb6e1:720p",
-    "0b69afdb1c193a569fcfffe8da5c155853e65652e6c2d9784d57355d52cdceb6": "31e287b8041e0e8fb45c0b6616ae7af9bde82c4bd2ad98a95ddffab2136bb6e1:480p"
+    "0b69afdb1c193a569fcfffe8da5c155853e65652e6c2d9784d57355d52cdceb6": "31e287b8041e0e8fb45c0b6616ae7af9bde82c4bd2ad98a95ddffab2136bb6e1:480p",
+    "8d8c150d1e1deae3a99d5a1bcf43bb9357b8247c38016e9f0a0822e2a5a24821": "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:1080p",
+    "6c6f1c5d273f657107a6a778807580e27b9b91ae824a0f29c57f67fe65475ec1": "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:720p",
+    "2d4e359a26c9cbfa99d12f890a4789433fecd0aed0a04ed11287e3cce5e69a91": "ad79127ebbad2b0f407b166e054e65e2f9a985113e095f956b4dc9976c055bae:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -32900,6 +32959,12 @@
       "episode": "10",
       "message_id": "2961",
       "published_at": 1796750456
+    },
+    "archive:ceb72b9faf3e3c4b76f870b5772ec8b546b0b96e97541cadd061e4d8fe79c454": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "10",
+      "message_id": "2965",
+      "published_at": 1796774392
     }
   }
 }
