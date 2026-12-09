@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-08",
+  "generated_on": "2026-12-09",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 256,
+    "seasonal_titles": 257,
     "matched_in_manifest": 32,
-    "review_required": 224
+    "review_required": 225
   },
   "titles": [
     {
@@ -2205,6 +2205,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/205130",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 205907,
+      "title_english": "Huo Wang",
+      "title_romaji": "Huo Wang",
+      "title_native": "火旺",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/205907",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
