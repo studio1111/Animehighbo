@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-09",
+  "generated_on": "2026-12-10",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -21,8 +21,8 @@
   ],
   "summary": {
     "seasonal_titles": 257,
-    "matched_in_manifest": 32,
-    "review_required": 225
+    "matched_in_manifest": 33,
+    "review_required": 224
   },
   "titles": [
     {
@@ -2219,9 +2219,9 @@
       "format": "ONA",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/205907",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+      "in_episode_manifest": true,
+      "review_required": false,
+      "note": "Metadata match found; verify episode-level coverage."
     },
     {
       "anilist_id": 209980,
