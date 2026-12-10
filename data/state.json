@@ -28410,6 +28410,62 @@
       "source_quality": "1080p",
       "published_at": 1796864928,
       "release_date": "2026-12-09"
+    },
+    "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:1080p": {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": "10",
+      "group_id": "9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "poster_identity": "archive:9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "release_date": "2026-12-10",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b7e37817e69be30428aa3d8d9c762bca65430bea780fc9a170669d4eb9a94b9a",
+      "message_id": "3030",
+      "published_at": 1796938340,
+      "bilingual_subtitles": true
+    },
+    "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:720p": {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": "10",
+      "group_id": "9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "poster_identity": "archive:9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "release_date": "2026-12-10",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "5fa5ca6354066cc0af07a7462e621fdf8089110eddcbe507bb5b698c0d982d8f",
+      "message_id": "3031",
+      "published_at": 1796938346,
+      "bilingual_subtitles": true
+    },
+    "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:480p": {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": "10",
+      "group_id": "9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "poster_identity": "archive:9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "release_date": "2026-12-10",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "49c7f857e9fed0ddbcf496e59183e3d763e3266f6b3439da245b10c1113d89df",
+      "message_id": "3032",
+      "published_at": 1796938350,
+      "bilingual_subtitles": true
+    },
+    "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4": {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": "10",
+      "group_id": "9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "poster_identity": "archive:9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796938350,
+      "release_date": "2026-12-10"
     }
   },
   "seen": {
@@ -30605,7 +30661,10 @@
     "571408e3bdaa677d5d2a548f99dd6d564940b9ee347ca2db2f79a2ce45e01f60": "69a35d55d7ced7198193aa0fee717782c24510d2cbbae66706d6cb1ded848bf2:480p",
     "5ab869f0fd7a11b59ab8808910dacc0958fb84c9547e4d38af33b1075db2eb6c": "6d56e4d657874d8ebf848cbd7adbcf63d3e66b9d531b5249b2ba820fdda5f0f8:1080p",
     "84bd9c47cba2a5af89fa3365458799006fee8ea918d038265782bd219ee967a2": "6d56e4d657874d8ebf848cbd7adbcf63d3e66b9d531b5249b2ba820fdda5f0f8:720p",
-    "854ae4d5079d7b07bf3214e39cea82779959b36270a4f015d3e7e67c77636897": "6d56e4d657874d8ebf848cbd7adbcf63d3e66b9d531b5249b2ba820fdda5f0f8:480p"
+    "854ae4d5079d7b07bf3214e39cea82779959b36270a4f015d3e7e67c77636897": "6d56e4d657874d8ebf848cbd7adbcf63d3e66b9d531b5249b2ba820fdda5f0f8:480p",
+    "b7e37817e69be30428aa3d8d9c762bca65430bea780fc9a170669d4eb9a94b9a": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:1080p",
+    "5fa5ca6354066cc0af07a7462e621fdf8089110eddcbe507bb5b698c0d982d8f": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:720p",
+    "49c7f857e9fed0ddbcf496e59183e3d763e3266f6b3439da245b10c1113d89df": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -33940,6 +33999,12 @@
       "episode": "11",
       "message_id": "3025",
       "published_at": 1796864905
+    },
+    "archive:9a3ce34d3fd85579c2c7ebb4007e9e4ac954928dcb0544572eb4d24a5ccbd3db": {
+      "title": "Tetsuryou! Meet with Tetsudou Musume",
+      "episode": "10",
+      "message_id": "3029",
+      "published_at": 1796938333
     }
   }
 }
