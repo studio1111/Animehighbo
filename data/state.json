@@ -28466,6 +28466,62 @@
       "source_quality": "1080p",
       "published_at": 1796938350,
       "release_date": "2026-12-10"
+    },
+    "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:1080p": {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": "11",
+      "group_id": "563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "poster_identity": "archive:563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "release_date": "2026-12-10",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "d3080988bf334eeffc9670c5b470edd651bbd7b8cc83429aac590f9d24cf7bfc",
+      "message_id": "3034",
+      "published_at": 1796938483,
+      "bilingual_subtitles": true
+    },
+    "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:720p": {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": "11",
+      "group_id": "563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "poster_identity": "archive:563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "release_date": "2026-12-10",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "ddbeafdef8900ae4ca13f6cb0d5ef9b29262fd085f67f3847fea5afeeee626a1",
+      "message_id": "3035",
+      "published_at": 1796938488,
+      "bilingual_subtitles": true
+    },
+    "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:480p": {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": "11",
+      "group_id": "563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "poster_identity": "archive:563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "release_date": "2026-12-10",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c6a1f2496f846b014d7e5c4e958a7613846151530c25d8f2de4d3027da61e96b",
+      "message_id": "3036",
+      "published_at": 1796938491,
+      "bilingual_subtitles": true
+    },
+    "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b": {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": "11",
+      "group_id": "563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "poster_identity": "archive:563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796938491,
+      "release_date": "2026-12-10"
     }
   },
   "seen": {
@@ -30664,7 +30720,10 @@
     "854ae4d5079d7b07bf3214e39cea82779959b36270a4f015d3e7e67c77636897": "6d56e4d657874d8ebf848cbd7adbcf63d3e66b9d531b5249b2ba820fdda5f0f8:480p",
     "b7e37817e69be30428aa3d8d9c762bca65430bea780fc9a170669d4eb9a94b9a": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:1080p",
     "5fa5ca6354066cc0af07a7462e621fdf8089110eddcbe507bb5b698c0d982d8f": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:720p",
-    "49c7f857e9fed0ddbcf496e59183e3d763e3266f6b3439da245b10c1113d89df": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:480p"
+    "49c7f857e9fed0ddbcf496e59183e3d763e3266f6b3439da245b10c1113d89df": "5c80f9da281c59b272b6a6072be78be09f650ccc1115a23c1b0fc281e5a55ff4:480p",
+    "d3080988bf334eeffc9670c5b470edd651bbd7b8cc83429aac590f9d24cf7bfc": "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:1080p",
+    "ddbeafdef8900ae4ca13f6cb0d5ef9b29262fd085f67f3847fea5afeeee626a1": "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:720p",
+    "c6a1f2496f846b014d7e5c4e958a7613846151530c25d8f2de4d3027da61e96b": "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34005,6 +34064,12 @@
       "episode": "10",
       "message_id": "3029",
       "published_at": 1796938333
+    },
+    "archive:563dac5abd34501febda23fb9127ffaf7483d8bf904c15c6ee73a03cf7264b7b": {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": "11",
+      "message_id": "3033",
+      "published_at": 1796938477
     }
   }
 }
