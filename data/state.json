@@ -28578,6 +28578,62 @@
       "source_quality": "1080p",
       "published_at": 1796938900,
       "release_date": "2026-12-10"
+    },
+    "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:1080p": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": "10",
+      "group_id": "6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "poster_identity": "archive:6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "release_date": "2026-12-10",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "655f421a171699d83ddc03d61845a727ee59a4af6171a6aa2ffb70f62ed48fd3",
+      "message_id": "3042",
+      "published_at": 1796964157,
+      "bilingual_subtitles": true
+    },
+    "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:720p": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": "10",
+      "group_id": "6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "poster_identity": "archive:6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "release_date": "2026-12-10",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "18e4b7443b9207d8e7daa268ad291314633c08f2994e78d557fca6a31213f17d",
+      "message_id": "3043",
+      "published_at": 1796964164,
+      "bilingual_subtitles": true
+    },
+    "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:480p": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": "10",
+      "group_id": "6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "poster_identity": "archive:6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "release_date": "2026-12-10",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "bc5783c4274174e05a8227dd37752752a4aec36db026a8f65f960fabef78096f",
+      "message_id": "3044",
+      "published_at": 1796964168,
+      "bilingual_subtitles": true
+    },
+    "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": "10",
+      "group_id": "6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "poster_identity": "archive:6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1796964168,
+      "release_date": "2026-12-10"
     }
   },
   "seen": {
@@ -30782,7 +30838,10 @@
     "c6a1f2496f846b014d7e5c4e958a7613846151530c25d8f2de4d3027da61e96b": "48e9c22fa5747225fa9c1ba81b49de5c565ec97d97b0d2080d4ea90fb1b1809b:480p",
     "e88207f728b80f02ba72fc374782bd7dfb3f6cdb5599e567cc2d1bbbc29d6bcf": "bec2e757c1e011b5ba760460e0a8e18d7870df10147034c25c576c2d341664b5:1080p",
     "e9dca73b5413322144dc2eadaf80b382305fb58d4cc1e0c1a5afb7fc00d5db65": "bec2e757c1e011b5ba760460e0a8e18d7870df10147034c25c576c2d341664b5:720p",
-    "9a44251ef59b877e1a125c63669f13ed86bf4a264db22ed81d322ec2822c973b": "bec2e757c1e011b5ba760460e0a8e18d7870df10147034c25c576c2d341664b5:480p"
+    "9a44251ef59b877e1a125c63669f13ed86bf4a264db22ed81d322ec2822c973b": "bec2e757c1e011b5ba760460e0a8e18d7870df10147034c25c576c2d341664b5:480p",
+    "655f421a171699d83ddc03d61845a727ee59a4af6171a6aa2ffb70f62ed48fd3": "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:1080p",
+    "18e4b7443b9207d8e7daa268ad291314633c08f2994e78d557fca6a31213f17d": "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:720p",
+    "bc5783c4274174e05a8227dd37752752a4aec36db026a8f65f960fabef78096f": "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34135,6 +34194,12 @@
       "episode": "24",
       "message_id": "3037",
       "published_at": 1796938877
+    },
+    "archive:6315b0485bca00f797c860c1f65a224b3376ee5c5dda6af12a8766104af0ddf6": {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
+      "episode": "10",
+      "message_id": "3041",
+      "published_at": 1796964150
     }
   }
 }
