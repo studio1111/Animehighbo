@@ -28690,6 +28690,62 @@
       "source_quality": "1080p",
       "published_at": 1797028007,
       "release_date": "2026-12-11"
+    },
+    "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:1080p": {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": "59",
+      "group_id": "cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "poster_identity": "archive:cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "release_date": "2026-12-11",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "2f4264a77bd39b18e2b786bc1a21ce56fa9a32c55c2c9fa987658fa010f34d6a",
+      "message_id": "3050",
+      "published_at": 1797028212,
+      "bilingual_subtitles": true
+    },
+    "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:720p": {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": "59",
+      "group_id": "cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "poster_identity": "archive:cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "release_date": "2026-12-11",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "20e98a0ce3eeb421e625bd527f04963f81711c3b9726c735e4a464cea8917027",
+      "message_id": "3051",
+      "published_at": 1797028217,
+      "bilingual_subtitles": true
+    },
+    "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:480p": {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": "59",
+      "group_id": "cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "poster_identity": "archive:cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "release_date": "2026-12-11",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "5d11f248d2f18e3088b8f754b92c75588df1e43e541213d72136c74746433ba6",
+      "message_id": "3052",
+      "published_at": 1797028223,
+      "bilingual_subtitles": true
+    },
+    "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734": {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": "59",
+      "group_id": "cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "poster_identity": "archive:cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797028223,
+      "release_date": "2026-12-11"
     }
   },
   "seen": {
@@ -30900,7 +30956,10 @@
     "bc5783c4274174e05a8227dd37752752a4aec36db026a8f65f960fabef78096f": "fe4d19f3efc99f7c97ba60476782d2457d0ecf0c0395fc5a5b77ea9b889d0b24:480p",
     "b3d38e161d7130c47c8d1e34d332ac897f06f6853636014d2bdcc6abb9520263": "de3f34e4892fa9a3ef79cf0e381489fcdf6e7e1ddca1c192c08a0c53942ed469:1080p",
     "37784cd445ad6e56e8d5848bab1006f482c6109c9b116b57251f10097d1211cc": "de3f34e4892fa9a3ef79cf0e381489fcdf6e7e1ddca1c192c08a0c53942ed469:720p",
-    "2911e09f33d0b9fbbdff31bd0d3ab32be3cf4250c0dbd6fa4e2fb7928d15aad8": "de3f34e4892fa9a3ef79cf0e381489fcdf6e7e1ddca1c192c08a0c53942ed469:480p"
+    "2911e09f33d0b9fbbdff31bd0d3ab32be3cf4250c0dbd6fa4e2fb7928d15aad8": "de3f34e4892fa9a3ef79cf0e381489fcdf6e7e1ddca1c192c08a0c53942ed469:480p",
+    "2f4264a77bd39b18e2b786bc1a21ce56fa9a32c55c2c9fa987658fa010f34d6a": "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:1080p",
+    "20e98a0ce3eeb421e625bd527f04963f81711c3b9726c735e4a464cea8917027": "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:720p",
+    "5d11f248d2f18e3088b8f754b92c75588df1e43e541213d72136c74746433ba6": "571516fddd92deba6134fe461aa592c2d40c959a69662d90249f96287cbbc734:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34265,6 +34324,12 @@
       "episode": "10",
       "message_id": "3045",
       "published_at": 1797027987
+    },
+    "archive:cd43c535712e1cc21e64ea501e800b03be31b61e1209805aa873027878ff15bd": {
+      "title": "Kusuriya no Hitorigoto",
+      "episode": "59",
+      "message_id": "3049",
+      "published_at": 1797028203
     }
   }
 }
