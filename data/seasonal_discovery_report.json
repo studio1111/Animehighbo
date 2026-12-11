@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-10",
+  "generated_on": "2026-12-11",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -531,7 +531,7 @@
     },
     {
       "anilist_id": 178972,
-      "title_english": null,
+      "title_english": "GROTESQQQUE",
       "title_romaji": "GROTESQQQUE",
       "title_native": "GROTESQQQUE-グロテスク-",
       "season": "FALL",
@@ -1363,7 +1363,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "MOVIE",
-      "status": "NOT_YET_RELEASED",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/200929",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2721,7 +2721,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/202846",
       "in_episode_manifest": false,
       "review_required": true,
