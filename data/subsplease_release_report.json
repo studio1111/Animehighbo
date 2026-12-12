@@ -30,15 +30,6 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Magical Explorer",
-      "episode": 11,
-      "release_date": "2026-12-05",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Meitantei Precure!",
       "episode": 44,
       "release_date": "2026-12-05",
@@ -438,6 +429,15 @@
       "title": "Uchi no Otouto-domo ga Sumimasen",
       "episode": 23,
       "release_date": "2026-12-11",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Shuiro no Kamen",
+      "episode": 10,
+      "release_date": "2026-12-12",
       "feed_quality": "720p",
       "in_archive_manifest": true,
       "in_candidate_report": false,
