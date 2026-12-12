@@ -29362,6 +29362,62 @@
       "source_quality": "1080p",
       "published_at": 1797108226,
       "release_date": "2026-12-12"
+    },
+    "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:1080p": {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": "24",
+      "group_id": "bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "poster_identity": "archive:bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "release_date": "2026-12-12",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "03b40f982256d66fe47826a4329bcd51ff69e9952bdd113a816e60285a465854",
+      "message_id": "3098",
+      "published_at": 1797108395,
+      "bilingual_subtitles": true
+    },
+    "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:720p": {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": "24",
+      "group_id": "bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "poster_identity": "archive:bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "release_date": "2026-12-12",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9ba3e5ec46367169cc0a37021685c89c5a601f569c2c37826ce7e5d4af0aa2b8",
+      "message_id": "3099",
+      "published_at": 1797108400,
+      "bilingual_subtitles": true
+    },
+    "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:480p": {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": "24",
+      "group_id": "bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "poster_identity": "archive:bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "release_date": "2026-12-12",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "bb99be9d083556a523ef87bd02aa330e8c31fe3223f57dd124506e30db509edd",
+      "message_id": "3100",
+      "published_at": 1797108404,
+      "bilingual_subtitles": true
+    },
+    "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd": {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": "24",
+      "group_id": "bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "poster_identity": "archive:bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797108404,
+      "release_date": "2026-12-12"
     }
   },
   "seen": {
@@ -31608,7 +31664,10 @@
     "9ead3ede6b932e391d3af9acf1f39e93a43ec58b3fe06bf63b12d5355fb31b24": "c9e827daa18ba70eaa584c588e0c123e5905ee3ea24dd08d9a78d086e561005f:480p",
     "9745b5ac5bb4ac50246db6e69bef5a99b5b2ed68601312f1c77a17a30b8e78e1": "850a5cec6cc70fee7a1643df39f4fec29594d407ae330815f0d443b05e784601:1080p",
     "8ed419779f28269076686eee567e136a93d88269c8593f81e97c7b2c38bd8cd1": "850a5cec6cc70fee7a1643df39f4fec29594d407ae330815f0d443b05e784601:720p",
-    "23133066b60a96862e86ffc17c28b75d32f95b8eca563380e3efa0a9c92c2aab": "850a5cec6cc70fee7a1643df39f4fec29594d407ae330815f0d443b05e784601:480p"
+    "23133066b60a96862e86ffc17c28b75d32f95b8eca563380e3efa0a9c92c2aab": "850a5cec6cc70fee7a1643df39f4fec29594d407ae330815f0d443b05e784601:480p",
+    "03b40f982256d66fe47826a4329bcd51ff69e9952bdd113a816e60285a465854": "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:1080p",
+    "9ba3e5ec46367169cc0a37021685c89c5a601f569c2c37826ce7e5d4af0aa2b8": "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:720p",
+    "bb99be9d083556a523ef87bd02aa330e8c31fe3223f57dd124506e30db509edd": "2e8c45c63b4db13e5dbdb37a6f63461793a0233f90f5ce449a6498f5528d4dcd:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -35045,6 +35104,12 @@
       "episode": "11",
       "message_id": "3093",
       "published_at": 1797108201
+    },
+    "archive:bb58725a3afff946d9552b0d72dde6c0efa75da1247398b675c81e1853901edc": {
+      "title": "Yasei no Last Boss ga Arawareta!",
+      "episode": "24",
+      "message_id": "3097",
+      "published_at": 1797108387
     }
   }
 }
