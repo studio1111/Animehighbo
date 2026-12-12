@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-11",
+  "generated_on": "2026-12-12",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 257,
+    "seasonal_titles": 259,
     "matched_in_manifest": 33,
-    "review_required": 224
+    "review_required": 226
   },
   "titles": [
     {
@@ -341,7 +341,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/218039",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2994,6 +2994,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 220875,
+      "title_english": null,
+      "title_romaji": "Yami Shibai 18",
+      "title_native": "闇芝居 十八期",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220875",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 174427,
       "title_english": null,
       "title_romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
@@ -3395,6 +3409,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/185657",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220877,
+      "title_english": null,
+      "title_romaji": "Sumida Penguin Renai Hakusho",
+      "title_native": "すみだペンギン恋愛白書",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220877",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
