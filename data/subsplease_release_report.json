@@ -5,9 +5,9 @@
   "metadata_only": true,
   "summary": {
     "feed_releases": 48,
-    "matched_in_archive_manifest": 39,
+    "matched_in_archive_manifest": 48,
     "found_in_candidate_report": 0,
-    "missing_from_manifest": 9
+    "missing_from_manifest": 0
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
@@ -358,45 +358,45 @@
       "episode": 181,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Detective Conan",
       "episode": 1223,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Kyoufu Collector",
       "episode": 10,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Magical Explorer",
       "episode": 12,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Romelia Senki",
       "episode": 11,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Shuiro no Kamen",
@@ -412,36 +412,36 @@
       "episode": 12,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "VERTEX FORCE",
       "episode": 11,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Yasei no Last Boss ga Arawareta!",
       "episode": 24,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     },
     {
       "title": "Zombie Sagashitemasu",
       "episode": 10,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
-      "in_archive_manifest": false,
+      "in_archive_manifest": true,
       "in_candidate_report": false,
-      "missing_from_manifest": true
+      "missing_from_manifest": false
     }
   ]
 }
