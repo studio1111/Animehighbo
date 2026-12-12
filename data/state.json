@@ -29082,6 +29082,62 @@
       "source_quality": "1080p",
       "published_at": 1797104779,
       "release_date": "2026-12-12"
+    },
+    "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:1080p": {
+      "title": "Magical Explorer",
+      "episode": "12",
+      "group_id": "cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "poster_identity": "archive:cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "release_date": "2026-12-12",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9e5afe96fe7f14a35317c0be9acdc929419b5f4bba1eb7e2f79336eaeee54704",
+      "message_id": "3078",
+      "published_at": 1797105179,
+      "bilingual_subtitles": true
+    },
+    "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:720p": {
+      "title": "Magical Explorer",
+      "episode": "12",
+      "group_id": "cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "poster_identity": "archive:cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "release_date": "2026-12-12",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "5433f7ea745bbf47df6aa0cec81d75f8b6affacceba9b63428a08ad93ca73313",
+      "message_id": "3079",
+      "published_at": 1797105185,
+      "bilingual_subtitles": true
+    },
+    "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:480p": {
+      "title": "Magical Explorer",
+      "episode": "12",
+      "group_id": "cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "poster_identity": "archive:cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "release_date": "2026-12-12",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a145f9e22339af4d3ea1a637e25d023298535ff14a8246b639aa82541626c9a3",
+      "message_id": "3080",
+      "published_at": 1797105190,
+      "bilingual_subtitles": true
+    },
+    "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4": {
+      "title": "Magical Explorer",
+      "episode": "12",
+      "group_id": "cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "poster_identity": "archive:cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797105190,
+      "release_date": "2026-12-12"
     }
   },
   "seen": {
@@ -31313,7 +31369,10 @@
     "a202c9ffc748a56efbc1ea862525e450242ebb26558e26bca6df8c818e87bcb1": "0e771b869430e766bee51475a3c9674778ce87ea1fe6c6053f5a38439ce30e13:480p",
     "d250e7459fd10f4bf91d33310eeae6767af3879961ad89b43f2d6a057900b1eb": "cbb0ee6b12bb02cd78dbb999c45526933b1ee084314df295e43bf8090fc8cb18:1080p",
     "1f6793328749e3599f65a6097fdacfdf34e783ec399c578c0b7d82e2ae22bc75": "cbb0ee6b12bb02cd78dbb999c45526933b1ee084314df295e43bf8090fc8cb18:720p",
-    "0119ae582daf70988af623be00845f3a4c1bbc98d23b1e9dba933fe2fbff346e": "cbb0ee6b12bb02cd78dbb999c45526933b1ee084314df295e43bf8090fc8cb18:480p"
+    "0119ae582daf70988af623be00845f3a4c1bbc98d23b1e9dba933fe2fbff346e": "cbb0ee6b12bb02cd78dbb999c45526933b1ee084314df295e43bf8090fc8cb18:480p",
+    "9e5afe96fe7f14a35317c0be9acdc929419b5f4bba1eb7e2f79336eaeee54704": "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:1080p",
+    "5433f7ea745bbf47df6aa0cec81d75f8b6affacceba9b63428a08ad93ca73313": "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:720p",
+    "a145f9e22339af4d3ea1a637e25d023298535ff14a8246b639aa82541626c9a3": "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34720,6 +34779,12 @@
       "episode": "10",
       "message_id": "3073",
       "published_at": 1797104760
+    },
+    "archive:cb3a2efb20c3d1cd89a93f084b446e08c07b94b8b13e1832861e1c287addd2f6": {
+      "title": "Magical Explorer",
+      "episode": "12",
+      "message_id": "3077",
+      "published_at": 1797105170
     }
   }
 }
