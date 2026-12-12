@@ -29194,6 +29194,62 @@
       "source_quality": "1080p",
       "published_at": 1797106747,
       "release_date": "2026-12-12"
+    },
+    "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:1080p": {
+      "title": "Romelia Senki",
+      "episode": "11",
+      "group_id": "094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "poster_identity": "archive:094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "release_date": "2026-12-12",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "d212c895599d230e8b33eba63ebf799f315435a6b9736e8cc402836aac77a7fa",
+      "message_id": "3086",
+      "published_at": 1797106820,
+      "bilingual_subtitles": true
+    },
+    "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:720p": {
+      "title": "Romelia Senki",
+      "episode": "11",
+      "group_id": "094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "poster_identity": "archive:094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "release_date": "2026-12-12",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c73a750e089643ad08f52010f16400855f7e53aab2d6254ae1125d25731b4317",
+      "message_id": "3087",
+      "published_at": 1797106828,
+      "bilingual_subtitles": true
+    },
+    "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:480p": {
+      "title": "Romelia Senki",
+      "episode": "11",
+      "group_id": "094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "poster_identity": "archive:094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "release_date": "2026-12-12",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "0e1a9878acf4dea97fb4225cdaaf2470a25f99210399f9b54cd3bf9007122aab",
+      "message_id": "3088",
+      "published_at": 1797106831,
+      "bilingual_subtitles": true
+    },
+    "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f": {
+      "title": "Romelia Senki",
+      "episode": "11",
+      "group_id": "094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "poster_identity": "archive:094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797106832,
+      "release_date": "2026-12-12"
     }
   },
   "seen": {
@@ -31431,7 +31487,10 @@
     "a145f9e22339af4d3ea1a637e25d023298535ff14a8246b639aa82541626c9a3": "e923b41c9d9b88a26639d136049aec43f450dfd3f8fefd85a07e159b8bbe11b4:480p",
     "fdaf069bc9da6d6d5e7c1f6f84f6abc0f62c2eb1f803e5ac9c48fd211f73f886": "f40fc6d087ecd83e0f83e949955c4c7043bac84a81f22d52cf5bfb4f57f111c0:1080p",
     "ef8292f19671e65d5df51171d9960a7afa2444c8b791adb49c7455f38b8ff2cf": "f40fc6d087ecd83e0f83e949955c4c7043bac84a81f22d52cf5bfb4f57f111c0:720p",
-    "3d1cba4bb0d1276d10aa4c61dbdf8fbae6fbbe21ac03664571d77005966d07b4": "f40fc6d087ecd83e0f83e949955c4c7043bac84a81f22d52cf5bfb4f57f111c0:480p"
+    "3d1cba4bb0d1276d10aa4c61dbdf8fbae6fbbe21ac03664571d77005966d07b4": "f40fc6d087ecd83e0f83e949955c4c7043bac84a81f22d52cf5bfb4f57f111c0:480p",
+    "d212c895599d230e8b33eba63ebf799f315435a6b9736e8cc402836aac77a7fa": "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:1080p",
+    "c73a750e089643ad08f52010f16400855f7e53aab2d6254ae1125d25731b4317": "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:720p",
+    "0e1a9878acf4dea97fb4225cdaaf2470a25f99210399f9b54cd3bf9007122aab": "0832ae175f7df3ab3df7c65010647c1f2bc745663f699f52ec4c5c5152c54e4f:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34850,6 +34909,12 @@
       "episode": "181",
       "message_id": "3081",
       "published_at": 1797106715
+    },
+    "archive:094d2ae955aa59864ca5b143dfbff670ff8cc8f129d98eb123ac111f6376149e": {
+      "title": "Romelia Senki",
+      "episode": "11",
+      "message_id": "3085",
+      "published_at": 1797106811
     }
   }
 }
