@@ -28914,6 +28914,62 @@
       "source_quality": "1080p",
       "published_at": 1797049509,
       "release_date": "2026-12-11"
+    },
+    "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:1080p": {
+      "title": "Shuiro no Kamen",
+      "episode": "10",
+      "group_id": "fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "poster_identity": "archive:fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "release_date": "2026-12-12",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c867f73d9b5e7d8d2a53bb8ca6933e359c2d14a7728b8ea6797650b16a1d4a63",
+      "message_id": "3066",
+      "published_at": 1797078481,
+      "bilingual_subtitles": true
+    },
+    "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:720p": {
+      "title": "Shuiro no Kamen",
+      "episode": "10",
+      "group_id": "fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "poster_identity": "archive:fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "release_date": "2026-12-12",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "194951aa8d84799dc764b10a1992faf487da213aed0e1013a51f771007820662",
+      "message_id": "3067",
+      "published_at": 1797078490,
+      "bilingual_subtitles": true
+    },
+    "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:480p": {
+      "title": "Shuiro no Kamen",
+      "episode": "10",
+      "group_id": "fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "poster_identity": "archive:fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "release_date": "2026-12-12",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9afdb90a5749fe7e522e8ff70aa722acf6cfe63ca86d36242750e29cba77df7d",
+      "message_id": "3068",
+      "published_at": 1797078493,
+      "bilingual_subtitles": true
+    },
+    "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d": {
+      "title": "Shuiro no Kamen",
+      "episode": "10",
+      "group_id": "fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "poster_identity": "archive:fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797078493,
+      "release_date": "2026-12-12"
     }
   },
   "seen": {
@@ -31136,7 +31192,10 @@
     "9030ea845625e2e4c67ef27fae925fef2e54b10ea78ee7192cfca8939525409b": "a204671d70977004fe400e317ca74afbb2b0115659059dfd55be746cf3288adf:480p",
     "538fc48dfed7bfa2c458a56853de9ad905e1cb23d854f26e3ff6164490f19a8d": "ffeef036f770ae1911894fa935ea085e1a1a78df121f172b65aadef009485520:1080p",
     "8766da877e5460f107c21d6034274002e95e09c104d037fd43f939d7c5c08d49": "ffeef036f770ae1911894fa935ea085e1a1a78df121f172b65aadef009485520:720p",
-    "05dfdbc05fdd001dd66287be9646c04eb83d5ec4dcfc7882f6dbba6b46bd6dfc": "ffeef036f770ae1911894fa935ea085e1a1a78df121f172b65aadef009485520:480p"
+    "05dfdbc05fdd001dd66287be9646c04eb83d5ec4dcfc7882f6dbba6b46bd6dfc": "ffeef036f770ae1911894fa935ea085e1a1a78df121f172b65aadef009485520:480p",
+    "c867f73d9b5e7d8d2a53bb8ca6933e359c2d14a7728b8ea6797650b16a1d4a63": "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:1080p",
+    "194951aa8d84799dc764b10a1992faf487da213aed0e1013a51f771007820662": "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:720p",
+    "9afdb90a5749fe7e522e8ff70aa722acf6cfe63ca86d36242750e29cba77df7d": "7eba2de12b762fc92bead3aa2bafeb242a99e4b2c4895779583c94091fc94e5d:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -34525,6 +34584,12 @@
       "episode": "11",
       "message_id": "3061",
       "published_at": 1797049490
+    },
+    "archive:fb88d1b4893ae98a0fbcedbc4a3c834d341b3c43309caa3794ac22988978fb13": {
+      "title": "Shuiro no Kamen",
+      "episode": "10",
+      "message_id": "3065",
+      "published_at": 1797078472
     }
   }
 }
