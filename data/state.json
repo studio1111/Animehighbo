@@ -29754,6 +29754,62 @@
       "source_quality": "1080p",
       "published_at": 1797192722,
       "release_date": "2026-12-13"
+    },
+    "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:1080p": {
+      "title": "Kanata kara",
+      "episode": "11",
+      "group_id": "daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "poster_identity": "archive:daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "release_date": "2026-12-13",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "234f9769c21825dd944f1e5f78da9a2388572d251e8fb0cd203068f3359ed90c",
+      "message_id": "3126",
+      "published_at": 1797193887,
+      "bilingual_subtitles": true
+    },
+    "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:720p": {
+      "title": "Kanata kara",
+      "episode": "11",
+      "group_id": "daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "poster_identity": "archive:daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "release_date": "2026-12-13",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a94ef1002342e1fa8e984a4d5a9cfe94576756b703cf2fe8e04d9d726337f05a",
+      "message_id": "3127",
+      "published_at": 1797193894,
+      "bilingual_subtitles": true
+    },
+    "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:480p": {
+      "title": "Kanata kara",
+      "episode": "11",
+      "group_id": "daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "poster_identity": "archive:daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "release_date": "2026-12-13",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "ea88c0a4c307cc7a5067f81a1044268d5a13896b3c1e030d720642e6ff97cbd0",
+      "message_id": "3128",
+      "published_at": 1797193898,
+      "bilingual_subtitles": true
+    },
+    "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe": {
+      "title": "Kanata kara",
+      "episode": "11",
+      "group_id": "daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "poster_identity": "archive:daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797193898,
+      "release_date": "2026-12-13"
     }
   },
   "seen": {
@@ -32021,7 +32077,10 @@
     "f845ad7183cd8344e0e0cb7d72389f505b64b86e5bb0b214bac267cd4a80808e": "db1c40fc3b1f69ce838ecf3aec4870603a72b63332843ea67a7ca22503a8b618:480p",
     "720b5e7f588a7c09c96c46b14b2645c6fed7773a4698e328195f39f4f28b0472": "eb60bd4780fe42d21f70df5442011b274fe633cc923123d647c4ab738054484c:1080p",
     "b566909b99ae5e593983e92e3a80db8962af24ce4583583510a72a5c9724a2ca": "eb60bd4780fe42d21f70df5442011b274fe633cc923123d647c4ab738054484c:720p",
-    "d2d8e1955940ff20f0a683113e2a34c3971671466a99e80adc479afaed9da083": "eb60bd4780fe42d21f70df5442011b274fe633cc923123d647c4ab738054484c:480p"
+    "d2d8e1955940ff20f0a683113e2a34c3971671466a99e80adc479afaed9da083": "eb60bd4780fe42d21f70df5442011b274fe633cc923123d647c4ab738054484c:480p",
+    "234f9769c21825dd944f1e5f78da9a2388572d251e8fb0cd203068f3359ed90c": "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:1080p",
+    "a94ef1002342e1fa8e984a4d5a9cfe94576756b703cf2fe8e04d9d726337f05a": "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:720p",
+    "ea88c0a4c307cc7a5067f81a1044268d5a13896b3c1e030d720642e6ff97cbd0": "6dabd6626235f47ba311f2c3c792732b2894d295b8a885f22160a699b9b0bdfe:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -35500,6 +35559,12 @@
       "episode": "11",
       "message_id": "3121",
       "published_at": 1797192702
+    },
+    "archive:daf815aa5a9696580d515ede3320aed5c6c00543f1c7f297ca71f8687c5ef090": {
+      "title": "Kanata kara",
+      "episode": "11",
+      "message_id": "3125",
+      "published_at": 1797193879
     }
   }
 }
