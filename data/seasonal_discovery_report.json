@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-12",
+  "generated_on": "2026-12-13",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 259,
+    "seasonal_titles": 262,
     "matched_in_manifest": 33,
-    "review_required": 226
+    "review_required": 229
   },
   "titles": [
     {
@@ -89,7 +89,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/204389",
       "in_episode_manifest": false,
       "review_required": true,
@@ -3344,6 +3344,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 185543,
+      "title_english": null,
+      "title_romaji": "Nozomanu Fushi no Boukensha 2nd Season",
+      "title_native": "望まぬ不死の冒険者 第2期",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/185543",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 219243,
       "title_english": null,
       "title_romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita Part II",
@@ -3521,6 +3535,34 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/184072",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220953,
+      "title_english": null,
+      "title_romaji": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
+      "title_native": "映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220953",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 220957,
+      "title_english": null,
+      "title_romaji": "Futsuu no Keionbu",
+      "title_native": "ふつうの軽音部",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/220957",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
