@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-12",
+  "generated_on": "2026-12-13",
   "source": "SubsPlease RSS metadata (1080p and 720p feeds)",
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
@@ -41,24 +41,6 @@
     {
       "title": "Kanata kara",
       "episode": 10,
-      "release_date": "2026-12-06",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tempal - Item no Chikara",
-      "episode": 11,
-      "release_date": "2026-12-06",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tensei Kizoku, Kantei Skill de Nariagaru",
-      "episode": 35,
       "release_date": "2026-12-06",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -372,6 +354,15 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": 11,
+      "release_date": "2026-12-12",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
       "title": "Kyoufu Collector",
       "episode": 10,
       "release_date": "2026-12-12",
@@ -383,6 +374,15 @@
     {
       "title": "Magical Explorer",
       "episode": 12,
+      "release_date": "2026-12-12",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Meitantei Precure!",
+      "episode": 45,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
       "in_archive_manifest": true,
