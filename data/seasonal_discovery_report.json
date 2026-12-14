@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-14",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 262,
+    "seasonal_titles": 263,
     "matched_in_manifest": 33,
-    "review_required": 229
+    "review_required": 230
   },
   "titles": [
     {
@@ -159,7 +159,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/185756",
       "in_episode_manifest": false,
       "review_required": true,
@@ -985,7 +985,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/212888",
       "in_episode_manifest": true,
       "review_required": false,
@@ -3535,6 +3535,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/184072",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 208369,
+      "title_english": null,
+      "title_romaji": "Zeikin de Katta Hon",
+      "title_native": "税金で買った本",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/208369",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
