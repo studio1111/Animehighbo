@@ -30258,6 +30258,62 @@
       "source_quality": "1080p",
       "published_at": 1797208105,
       "release_date": "2026-12-13"
+    },
+    "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:1080p": {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "episode": "11",
+      "group_id": "680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "poster_identity": "archive:680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "release_date": "2026-12-14",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a9cdde65c6efd657d6ed3d6473601947d1a22a7a58b5628c42682d2d830ab757",
+      "message_id": "3162",
+      "published_at": 1797317957,
+      "bilingual_subtitles": true
+    },
+    "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:720p": {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "episode": "11",
+      "group_id": "680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "poster_identity": "archive:680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "release_date": "2026-12-14",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c1871e6384a4e54a93233d86de0bcb3d508a491e380d9d1b51cb91e52a6c0c34",
+      "message_id": "3163",
+      "published_at": 1797317961,
+      "bilingual_subtitles": true
+    },
+    "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:480p": {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "episode": "11",
+      "group_id": "680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "poster_identity": "archive:680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "release_date": "2026-12-14",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "d2b3fb9348071407d813610024970c2fd8cfdb54a8b496847bbd132d3014286c",
+      "message_id": "3164",
+      "published_at": 1797317964,
+      "bilingual_subtitles": true
+    },
+    "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9": {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "episode": "11",
+      "group_id": "680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "poster_identity": "archive:680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797317965,
+      "release_date": "2026-12-14"
     }
   },
   "seen": {
@@ -32552,7 +32608,10 @@
     "3d779fdcecd7d436959b16066c746e87b62b5f01847de7a2bc6382f534146c4a": "bf47d769ac4c1226be0de6bedbd317df006621154473bfe5df2a5bea76409f2c:480p",
     "e442f3b286ac18e989315764750316a0eb9ea405e837c1b5e8c7f9edaa8fd8c1": "6c14952a43903f865974f82ced103f8fb6d1f041c9f9107365780240c550bc1a:1080p",
     "a1321c3dcf73f05ef8522d16f1faf1cb0d62b347d3949f97d5463ef2df7ec5ea": "6c14952a43903f865974f82ced103f8fb6d1f041c9f9107365780240c550bc1a:720p",
-    "ef09d22b6626938de57dc1b20dc3a2739f397d4c53acc47c97a0bb4d217a8e81": "6c14952a43903f865974f82ced103f8fb6d1f041c9f9107365780240c550bc1a:480p"
+    "ef09d22b6626938de57dc1b20dc3a2739f397d4c53acc47c97a0bb4d217a8e81": "6c14952a43903f865974f82ced103f8fb6d1f041c9f9107365780240c550bc1a:480p",
+    "a9cdde65c6efd657d6ed3d6473601947d1a22a7a58b5628c42682d2d830ab757": "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:1080p",
+    "c1871e6384a4e54a93233d86de0bcb3d508a491e380d9d1b51cb91e52a6c0c34": "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:720p",
+    "d2b3fb9348071407d813610024970c2fd8cfdb54a8b496847bbd132d3014286c": "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36085,6 +36144,12 @@
       "episode": "12",
       "message_id": "3157",
       "published_at": 1797208083
+    },
+    "archive:680e8a4f0ad3be83777c07ad90430d8b9eede574915e0946bf016293b750bdb9": {
+      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "episode": "11",
+      "message_id": "3161",
+      "published_at": 1797317951
     }
   }
 }
