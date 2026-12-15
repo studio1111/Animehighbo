@@ -30370,6 +30370,62 @@
       "source_quality": "1080p",
       "published_at": 1797319079,
       "release_date": "2026-12-14"
+    },
+    "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:1080p": {
+      "title": "Tensei Goblin dakedo Shitsumon Aru",
+      "episode": "11",
+      "group_id": "51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "poster_identity": "archive:51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "release_date": "2026-12-14",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c8d4aa46be45f9203627cba1c8f8e0b9a3f33024020fb4697ec96b9318145841",
+      "message_id": "3170",
+      "published_at": 1797319279,
+      "bilingual_subtitles": true
+    },
+    "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:720p": {
+      "title": "Tensei Goblin dakedo Shitsumon Aru",
+      "episode": "11",
+      "group_id": "51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "poster_identity": "archive:51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "release_date": "2026-12-14",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e3b019eecdc6654ec25648253e502425d227200b60081e35d1a3f789c7f9dd54",
+      "message_id": "3171",
+      "published_at": 1797319286,
+      "bilingual_subtitles": true
+    },
+    "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:480p": {
+      "title": "Tensei Goblin dakedo Shitsumon Aru",
+      "episode": "11",
+      "group_id": "51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "poster_identity": "archive:51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "release_date": "2026-12-14",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8a4c82fec8577b17d629edb7f2ca11af235631351fe4567b98da5594c81d26f7",
+      "message_id": "3172",
+      "published_at": 1797319291,
+      "bilingual_subtitles": true
+    },
+    "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff": {
+      "title": "Tensei Goblin dakedo Shitsumon Aru",
+      "episode": "11",
+      "group_id": "51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "poster_identity": "archive:51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797319291,
+      "release_date": "2026-12-14"
     }
   },
   "seen": {
@@ -32670,7 +32726,10 @@
     "d2b3fb9348071407d813610024970c2fd8cfdb54a8b496847bbd132d3014286c": "5c265fb863fc000c6b081fc1e3317cd8171e7881c39f40c15609651e821cdaf9:480p",
     "1e1a59e55b690e07cf76656f34e12b58816ccc555f0e1791eeb78c887e051ae8": "d567f40c3f97a7494aac952d3b9c432a318683149e15a2b9d7b6aea87841945a:1080p",
     "85722291018eb37e267b41d62d52b9d2d4c2dff85c3b48dd3a32a2026f61a169": "d567f40c3f97a7494aac952d3b9c432a318683149e15a2b9d7b6aea87841945a:720p",
-    "995f8e28cc96618fd4a6460b1eb0c36428722a2b21c64144d8d8d5809b5f317d": "d567f40c3f97a7494aac952d3b9c432a318683149e15a2b9d7b6aea87841945a:480p"
+    "995f8e28cc96618fd4a6460b1eb0c36428722a2b21c64144d8d8d5809b5f317d": "d567f40c3f97a7494aac952d3b9c432a318683149e15a2b9d7b6aea87841945a:480p",
+    "c8d4aa46be45f9203627cba1c8f8e0b9a3f33024020fb4697ec96b9318145841": "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:1080p",
+    "e3b019eecdc6654ec25648253e502425d227200b60081e35d1a3f789c7f9dd54": "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:720p",
+    "8a4c82fec8577b17d629edb7f2ca11af235631351fe4567b98da5594c81d26f7": "d99c2974242e352a641bf34c5db134532c4c4617a2984b5de544fab8bad54fff:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36215,6 +36274,12 @@
       "episode": "08",
       "message_id": "3165",
       "published_at": 1797319060
+    },
+    "archive:51391e4116b30c69632a577d56dc46b2f36a8e321aff84f119c0e439bb557d33": {
+      "title": "Tensei Goblin dakedo Shitsumon Aru",
+      "episode": "11",
+      "message_id": "3169",
+      "published_at": 1797319268
     }
   }
 }
