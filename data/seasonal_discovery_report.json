@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 267,
+    "seasonal_titles": 268,
     "matched_in_manifest": 33,
-    "review_required": 234
+    "review_required": 235
   },
   "titles": [
     {
@@ -1139,7 +1139,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/159042",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1805,7 +1805,7 @@
     },
     {
       "anilist_id": 185697,
-      "title_english": null,
+      "title_english": "ARCANADEA",
       "title_romaji": "ARCANADEA",
       "title_native": "アルカナディア",
       "season": "WINTER",
@@ -1813,6 +1813,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/185697",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 204579,
+      "title_english": "Are You a Jirai Girl, Chihara-san?",
+      "title_romaji": "Jirai nan desu ka? Chihara-san",
+      "title_native": "地雷なんですか？地原さん",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/204579",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -1860,6 +1874,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214461,
+      "title_english": "Because I, the True Saint, was Banished, that Country is Done For!",
+      "title_romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "title_native": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214461",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 208766,
       "title_english": null,
       "title_romaji": "Bless",
@@ -1883,20 +1911,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219621",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 205430,
-      "title_english": null,
-      "title_romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
-      "title_native": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/205430",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -1986,20 +2000,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 206798,
-      "title_english": null,
-      "title_romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
-      "title_native": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/206798",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 203141,
       "title_english": null,
       "title_romaji": "Everyday Host (Zoku-hen)",
@@ -2043,7 +2043,7 @@
     },
     {
       "anilist_id": 194030,
-      "title_english": null,
+      "title_english": "Gacha Girl Corps",
       "title_romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "title_native": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
       "season": "WINTER",
@@ -2051,20 +2051,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/194030",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 209224,
-      "title_english": null,
-      "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
-      "title_native": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/209224",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2238,6 +2224,34 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 205430,
+      "title_english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+      "title_romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+      "title_native": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/205430",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 198728,
+      "title_english": "Inherit the Winds",
+      "title_romaji": "Kaze wo Tsugumono",
+      "title_native": "風を継ぐもの",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/198728",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 219866,
       "title_english": null,
       "title_romaji": "Isekai Douraku ni Akitara",
@@ -2267,7 +2281,7 @@
     },
     {
       "anilist_id": 200578,
-      "title_english": null,
+      "title_english": "Isshiki-san Wants to Know Love",
       "title_romaji": "Isshiki-san wa Koi wo Shiritai.",
       "title_native": "一式さんは恋を知りたい。",
       "season": "WINTER",
@@ -2275,20 +2289,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/200578",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 204579,
-      "title_english": null,
-      "title_romaji": "Jirai nan desu ka? Chihara-san",
-      "title_native": "地雷なんですか？地原さん",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/204579",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2336,20 +2336,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 198728,
-      "title_english": null,
-      "title_romaji": "Kaze wo Tsugumono",
-      "title_native": "風を継ぐもの",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/198728",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 212653,
       "title_english": null,
       "title_romaji": "Kidou Keisatsu Patlabor EZY File 3",
@@ -2359,20 +2345,6 @@
       "format": "OVA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/212653",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 214049,
-      "title_english": null,
-      "title_romaji": "Kizuguchi to Houtai",
-      "title_native": "傷口と包帯",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/214049",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2477,7 +2449,7 @@
     },
     {
       "anilist_id": 213752,
-      "title_english": null,
+      "title_english": "MARRIAGETOXIN Season 2",
       "title_romaji": "MARRIAGETOXIN 2nd Season",
       "title_native": "マリッジトキシン 第2期",
       "season": "WINTER",
@@ -2499,20 +2471,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/177704",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 199590,
-      "title_english": null,
-      "title_romaji": "Matsurika Kanriden",
-      "title_native": "茉莉花官吏伝",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/199590",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2583,6 +2541,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/213877",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 206798,
+      "title_english": "My Sword Saint Master Is Too Cute to Live With!",
+      "title_romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+      "title_native": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/206798",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2756,6 +2728,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 209224,
+      "title_english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
+      "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+      "title_native": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/209224",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 204363,
       "title_english": "SAKAMOTO DAYS Season 2",
       "title_romaji": "SAKAMOTO DAYS 2nd Season",
@@ -2807,20 +2793,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/189323",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 214461,
-      "title_english": null,
-      "title_romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
-      "title_native": "真の聖女である私は追放されました。だからこの国はもう終わりです",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/214461",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2905,6 +2877,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/213497",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 199590,
+      "title_english": "Tales of Matsurika: The Girl Who Never Forgets",
+      "title_romaji": "Matsurika Kanriden",
+      "title_native": "茉莉花官吏伝",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/199590",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3017,6 +3003,20 @@
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/173334",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 214049,
+      "title_english": "Wound & Bandage",
+      "title_romaji": "Kizuguchi to Houtai",
+      "title_native": "傷口と包帯",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214049",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3423,6 +3423,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219243",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 213106,
+      "title_english": null,
+      "title_romaji": "Saikyou Mahoushi no Inton Keikaku",
+      "title_native": "最強魔法師の隠遁計画",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213106",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
