@@ -31042,6 +31042,62 @@
       "source_quality": "1080p",
       "published_at": 1797461735,
       "release_date": "2026-12-16"
+    },
+    "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:1080p": {
+      "title": "Juuou Mujin Dandivine",
+      "episode": "11",
+      "group_id": "31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "poster_identity": "archive:31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "release_date": "2026-12-16",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "4b38cdd8fe8d5d40c7e998ccddfe992b4acb84041fc293249f4d273e73e665f1",
+      "message_id": "3220",
+      "published_at": 1797461882,
+      "bilingual_subtitles": true
+    },
+    "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:720p": {
+      "title": "Juuou Mujin Dandivine",
+      "episode": "11",
+      "group_id": "31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "poster_identity": "archive:31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "release_date": "2026-12-16",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "ab1eac8674a8bcd176baa4373aa2d74cc9006bbac6880a2269f3b7cf221e1222",
+      "message_id": "3221",
+      "published_at": 1797461887,
+      "bilingual_subtitles": true
+    },
+    "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:480p": {
+      "title": "Juuou Mujin Dandivine",
+      "episode": "11",
+      "group_id": "31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "poster_identity": "archive:31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "release_date": "2026-12-16",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7f03b5e40f7ae93fe3273474f34568d97a27293943e1c53e7066c2d83654b710",
+      "message_id": "3222",
+      "published_at": 1797461891,
+      "bilingual_subtitles": true
+    },
+    "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df": {
+      "title": "Juuou Mujin Dandivine",
+      "episode": "11",
+      "group_id": "31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "poster_identity": "archive:31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797461891,
+      "release_date": "2026-12-16"
     }
   },
   "seen": {
@@ -33378,7 +33434,10 @@
     "09e33f9a1f1e3376e2a0a019f005d666644ad05ffafe5a5529c2c3e95adda939": "fb895a44af71c676c67f751b71a73ac036943a252af1a252789eee820d07355d:480p",
     "8c0c322677c87e4906118379ecb832abed7c7aedf39195bfe1c9c54129e68655": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:1080p",
     "e8a4e5f6366d1936c60327ecf777099199fd55d5f3876685b712aa472db0fcf1": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:720p",
-    "e18952d248ac8f760e0a07fb53e86a7cfde0e75240c8ea8bb28537c70a09bf52": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:480p"
+    "e18952d248ac8f760e0a07fb53e86a7cfde0e75240c8ea8bb28537c70a09bf52": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:480p",
+    "4b38cdd8fe8d5d40c7e998ccddfe992b4acb84041fc293249f4d273e73e665f1": "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:1080p",
+    "ab1eac8674a8bcd176baa4373aa2d74cc9006bbac6880a2269f3b7cf221e1222": "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:720p",
+    "7f03b5e40f7ae93fe3273474f34568d97a27293943e1c53e7066c2d83654b710": "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36995,6 +37054,12 @@
       "episode": "12",
       "message_id": "3215",
       "published_at": 1797461716
+    },
+    "archive:31299b54ff5ce97aac22201c39d10814881c798ff1878fbdd4cd5925a649660b": {
+      "title": "Juuou Mujin Dandivine",
+      "episode": "11",
+      "message_id": "3219",
+      "published_at": 1797461874
     }
   }
 }
