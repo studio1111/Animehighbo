@@ -31154,6 +31154,62 @@
       "source_quality": "1080p",
       "published_at": 1797462398,
       "release_date": "2026-12-16"
+    },
+    "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:1080p": {
+      "title": "Kikansha no Mahou wa Tokubetsu desu",
+      "episode": "23",
+      "group_id": "b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "poster_identity": "archive:b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "release_date": "2026-12-16",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e3c59edd4ea0a632512a0cb55c66003053418d5bfe055d145c2cdee7faac3beb",
+      "message_id": "3228",
+      "published_at": 1797463117,
+      "bilingual_subtitles": true
+    },
+    "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:720p": {
+      "title": "Kikansha no Mahou wa Tokubetsu desu",
+      "episode": "23",
+      "group_id": "b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "poster_identity": "archive:b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "release_date": "2026-12-16",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7eaac7cb724419917efbc7c3cc8673f9221a989b254755368e674fc89faa674b",
+      "message_id": "3229",
+      "published_at": 1797463123,
+      "bilingual_subtitles": true
+    },
+    "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:480p": {
+      "title": "Kikansha no Mahou wa Tokubetsu desu",
+      "episode": "23",
+      "group_id": "b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "poster_identity": "archive:b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "release_date": "2026-12-16",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "cbe2ce4790ac5edf886aca2b11c1e429601faff2ab9f15a1e181daa690bdb3b8",
+      "message_id": "3230",
+      "published_at": 1797463127,
+      "bilingual_subtitles": true
+    },
+    "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0": {
+      "title": "Kikansha no Mahou wa Tokubetsu desu",
+      "episode": "23",
+      "group_id": "b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "poster_identity": "archive:b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797463127,
+      "release_date": "2026-12-16"
     }
   },
   "seen": {
@@ -33496,7 +33552,10 @@
     "7f03b5e40f7ae93fe3273474f34568d97a27293943e1c53e7066c2d83654b710": "e6d118d5b56e6ed6e13ea32bd6b99466f1bb56e9249c96c10ea5eb5c24d8c0df:480p",
     "03e348e11bd18cac9ab75dbb77d3a5ae88b4e6cc967ff9806863959c849cd3cd": "cfa67f89f2df6fd6da3ca0e87053dddb896136ced02bf2627aabcb6a1e3db7a0:1080p",
     "1e0edd687eb72293d259b1ffff760e870efb4b7a50002ae24b8c33243667a656": "cfa67f89f2df6fd6da3ca0e87053dddb896136ced02bf2627aabcb6a1e3db7a0:720p",
-    "a6fcec06756f818e32504e41517851a7fd197f6555cb578070095d58cd414805": "cfa67f89f2df6fd6da3ca0e87053dddb896136ced02bf2627aabcb6a1e3db7a0:480p"
+    "a6fcec06756f818e32504e41517851a7fd197f6555cb578070095d58cd414805": "cfa67f89f2df6fd6da3ca0e87053dddb896136ced02bf2627aabcb6a1e3db7a0:480p",
+    "e3c59edd4ea0a632512a0cb55c66003053418d5bfe055d145c2cdee7faac3beb": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:1080p",
+    "7eaac7cb724419917efbc7c3cc8673f9221a989b254755368e674fc89faa674b": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:720p",
+    "cbe2ce4790ac5edf886aca2b11c1e429601faff2ab9f15a1e181daa690bdb3b8": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37125,6 +37184,12 @@
       "episode": "12",
       "message_id": "3223",
       "published_at": 1797462376
+    },
+    "archive:b627a36b61d39ae5c8d87537cb8789727f8b25b24b473ad81f9dc3553bf1998b": {
+      "title": "Kikansha no Mahou wa Tokubetsu desu",
+      "episode": "23",
+      "message_id": "3227",
+      "published_at": 1797463107
     }
   }
 }
