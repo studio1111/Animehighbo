@@ -30986,6 +30986,62 @@
       "source_quality": "1080p",
       "published_at": 1797434541,
       "release_date": "2026-12-16"
+    },
+    "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:1080p": {
+      "title": "Tensei Shitara Ken Deshita S2",
+      "episode": "12",
+      "group_id": "1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "poster_identity": "archive:1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "release_date": "2026-12-16",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8c0c322677c87e4906118379ecb832abed7c7aedf39195bfe1c9c54129e68655",
+      "message_id": "3216",
+      "published_at": 1797461724,
+      "bilingual_subtitles": true
+    },
+    "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:720p": {
+      "title": "Tensei Shitara Ken Deshita S2",
+      "episode": "12",
+      "group_id": "1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "poster_identity": "archive:1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "release_date": "2026-12-16",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e8a4e5f6366d1936c60327ecf777099199fd55d5f3876685b712aa472db0fcf1",
+      "message_id": "3217",
+      "published_at": 1797461731,
+      "bilingual_subtitles": true
+    },
+    "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:480p": {
+      "title": "Tensei Shitara Ken Deshita S2",
+      "episode": "12",
+      "group_id": "1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "poster_identity": "archive:1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "release_date": "2026-12-16",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e18952d248ac8f760e0a07fb53e86a7cfde0e75240c8ea8bb28537c70a09bf52",
+      "message_id": "3218",
+      "published_at": 1797461735,
+      "bilingual_subtitles": true
+    },
+    "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9": {
+      "title": "Tensei Shitara Ken Deshita S2",
+      "episode": "12",
+      "group_id": "1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "poster_identity": "archive:1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797461735,
+      "release_date": "2026-12-16"
     }
   },
   "seen": {
@@ -33319,7 +33375,10 @@
     "dbb00c2df3cd2664aaa1da4ca18d7ded9854150a44e8d0998d5a6878641644e7": "77344c1167f766adc3f5d5bcbe803102aaa5b3eae70d305388b3579b9dc8fd34:480p",
     "2b8afc99fb45e7b07ba317b0e0446959af8d7c858201d72ffbf4a948e98caac7": "fb895a44af71c676c67f751b71a73ac036943a252af1a252789eee820d07355d:1080p",
     "e3afd6d2bb496b39f2f8c0b073f4dc1b9bf220ea4bfc5eb61f7e6ae20ce73ea5": "fb895a44af71c676c67f751b71a73ac036943a252af1a252789eee820d07355d:720p",
-    "09e33f9a1f1e3376e2a0a019f005d666644ad05ffafe5a5529c2c3e95adda939": "fb895a44af71c676c67f751b71a73ac036943a252af1a252789eee820d07355d:480p"
+    "09e33f9a1f1e3376e2a0a019f005d666644ad05ffafe5a5529c2c3e95adda939": "fb895a44af71c676c67f751b71a73ac036943a252af1a252789eee820d07355d:480p",
+    "8c0c322677c87e4906118379ecb832abed7c7aedf39195bfe1c9c54129e68655": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:1080p",
+    "e8a4e5f6366d1936c60327ecf777099199fd55d5f3876685b712aa472db0fcf1": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:720p",
+    "e18952d248ac8f760e0a07fb53e86a7cfde0e75240c8ea8bb28537c70a09bf52": "4454ab7a05caa123b117c6f2b7d9f2027c01f7cf7dcf605e2be4faca722cc4f9:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36930,6 +36989,12 @@
       "episode": "11",
       "message_id": "3211",
       "published_at": 1797434524
+    },
+    "archive:1181e4e8697e998e4709de22b2031cf2050d83961e32a7122f9a737663c10a97": {
+      "title": "Tensei Shitara Ken Deshita S2",
+      "episode": "12",
+      "message_id": "3215",
+      "published_at": 1797461716
     }
   }
 }
