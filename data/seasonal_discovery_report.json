@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-15",
+  "generated_on": "2026-12-16",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 263,
+    "seasonal_titles": 267,
     "matched_in_manifest": 33,
-    "review_required": 230
+    "review_required": 234
   },
   "titles": [
     {
@@ -2420,6 +2420,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 186603,
+      "title_english": null,
+      "title_romaji": "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou",
+      "title_native": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/186603",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 209661,
       "title_english": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
       "title_romaji": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
@@ -2868,6 +2882,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 168102,
+      "title_english": "Star Gate",
+      "title_romaji": "Xing Men",
+      "title_native": "星门",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/168102",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 213497,
       "title_english": null,
       "title_romaji": "Sudachi no Maoujou",
@@ -3092,6 +3120,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214725,
+      "title_english": "Digimon Crest Azul",
+      "title_romaji": "Digimon: Ao no Akashi",
+      "title_native": "デジモンアオノアカシ",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214725",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 216623,
       "title_english": null,
       "title_romaji": "Doraemon: Nobita no Jouki Jikansha",
@@ -3199,6 +3241,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/187918",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 213020,
+      "title_english": null,
+      "title_romaji": "Juuheisou-gata Joshikousei",
+      "title_native": "重兵装型女子高生",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213020",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
