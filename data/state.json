@@ -30818,6 +30818,62 @@
       "source_quality": "1080p",
       "published_at": 1797395129,
       "release_date": "2026-12-15"
+    },
+    "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:1080p": {
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "episode": "11",
+      "group_id": "546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "poster_identity": "archive:546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "release_date": "2026-12-16",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "da0f1e3a9277f56f5b58beaeb94102cdc5c694b3cc5b43db8307249e071cdbec",
+      "message_id": "3202",
+      "published_at": 1797432042,
+      "bilingual_subtitles": true
+    },
+    "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:720p": {
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "episode": "11",
+      "group_id": "546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "poster_identity": "archive:546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "release_date": "2026-12-16",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b03673969c4bb7d4375bffb6a3d1fefa3ae9cb9019efb60a23f30bf45b8274a6",
+      "message_id": "3203",
+      "published_at": 1797432048,
+      "bilingual_subtitles": true
+    },
+    "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:480p": {
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "episode": "11",
+      "group_id": "546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "poster_identity": "archive:546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "release_date": "2026-12-16",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "5e8cacd52b41cbc35c0db79e95b898ed2ad17b15fe6c39e34a5aa230cafe3d1f",
+      "message_id": "3204",
+      "published_at": 1797432053,
+      "bilingual_subtitles": true
+    },
+    "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750": {
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "episode": "11",
+      "group_id": "546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "poster_identity": "archive:546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797432053,
+      "release_date": "2026-12-16"
     }
   },
   "seen": {
@@ -33142,7 +33198,10 @@
     "2ae8060fb9d14c7203da1412a2f43b48252ad1e77c760978813195e0ee9e5913": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:480p",
     "f62751657e9d1d057bccd13919666f8280d510bd2f8535e4a71a09efd198c298": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:1080p",
     "bd04221240641cb75b258de28b924ea54522d8d950737917fd55bc4d843f722a": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:720p",
-    "8abc66308b92a655215e1cf28a546d19a7f1f4032d65eec5db80d1374abaf952": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:480p"
+    "8abc66308b92a655215e1cf28a546d19a7f1f4032d65eec5db80d1374abaf952": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:480p",
+    "da0f1e3a9277f56f5b58beaeb94102cdc5c694b3cc5b43db8307249e071cdbec": "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:1080p",
+    "b03673969c4bb7d4375bffb6a3d1fefa3ae9cb9019efb60a23f30bf45b8274a6": "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:720p",
+    "5e8cacd52b41cbc35c0db79e95b898ed2ad17b15fe6c39e34a5aa230cafe3d1f": "346a9ee45da2ec6780646ded71e2853c821bfbf1aacad54d6d1e47711ad36750:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36735,6 +36794,12 @@
       "episode": "10",
       "message_id": "3197",
       "published_at": 1797395109
+    },
+    "archive:546aa1b2fca92a2f989b6afffeb5d8011b699d69be02b3e68c3380cfa1182302": {
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "episode": "11",
+      "message_id": "3201",
+      "published_at": 1797432035
     }
   }
 }
