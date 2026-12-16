@@ -30706,6 +30706,62 @@
       "source_quality": "1080p",
       "published_at": 1797393665,
       "release_date": "2026-12-15"
+    },
+    "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:1080p": {
+      "title": "Kyouran Reijou Nia Liston",
+      "episode": "11",
+      "group_id": "128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "poster_identity": "archive:128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "release_date": "2026-12-15",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c1c8774830c86019b58c5c5e2b49873b8918aa58b040eb161c2dd91a1717b9af",
+      "message_id": "3194",
+      "published_at": 1797394239,
+      "bilingual_subtitles": true
+    },
+    "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:720p": {
+      "title": "Kyouran Reijou Nia Liston",
+      "episode": "11",
+      "group_id": "128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "poster_identity": "archive:128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "release_date": "2026-12-15",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "d068df005d41588021b9907fc00d66a4102d5549fee62ad2c8be3ca6bddf911e",
+      "message_id": "3195",
+      "published_at": 1797394247,
+      "bilingual_subtitles": true
+    },
+    "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:480p": {
+      "title": "Kyouran Reijou Nia Liston",
+      "episode": "11",
+      "group_id": "128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "poster_identity": "archive:128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "release_date": "2026-12-15",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "2ae8060fb9d14c7203da1412a2f43b48252ad1e77c760978813195e0ee9e5913",
+      "message_id": "3196",
+      "published_at": 1797394250,
+      "bilingual_subtitles": true
+    },
+    "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c": {
+      "title": "Kyouran Reijou Nia Liston",
+      "episode": "11",
+      "group_id": "128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "poster_identity": "archive:128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797394250,
+      "release_date": "2026-12-15"
     }
   },
   "seen": {
@@ -33024,7 +33080,10 @@
     "d2dea2a9d241464169ee2625b0db08d00b6f0b17b7b9749c5cd428e3637ecf12": "5736ff3c34dfa360a1ebec7daeef3cc0d47ef3636eb6a3c4d102b0716934cec6:480p",
     "ad25731e03f3e6c2079bfc249f39593ff538701f28b771e0f6db19d081cbb3d4": "bb55657356a5446cb483147a0766f8ecab28464eabba9d10e740f6d3fe19ab82:1080p",
     "07c7d0a9ba74ed736b79e0977911d76b1962cc2215d0fa4e3edf158ff06dfc15": "bb55657356a5446cb483147a0766f8ecab28464eabba9d10e740f6d3fe19ab82:720p",
-    "4e1084b89da55e49c1a60820b40eadad2ada0785cb128e73f10393215b054a27": "bb55657356a5446cb483147a0766f8ecab28464eabba9d10e740f6d3fe19ab82:480p"
+    "4e1084b89da55e49c1a60820b40eadad2ada0785cb128e73f10393215b054a27": "bb55657356a5446cb483147a0766f8ecab28464eabba9d10e740f6d3fe19ab82:480p",
+    "c1c8774830c86019b58c5c5e2b49873b8918aa58b040eb161c2dd91a1717b9af": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:1080p",
+    "d068df005d41588021b9907fc00d66a4102d5549fee62ad2c8be3ca6bddf911e": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:720p",
+    "2ae8060fb9d14c7203da1412a2f43b48252ad1e77c760978813195e0ee9e5913": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36605,6 +36664,12 @@
       "episode": "11",
       "message_id": "3189",
       "published_at": 1797393648
+    },
+    "archive:128cb9662b828f8bd88a45436c82d73cba3983f52d4623971719721e668c9cb0": {
+      "title": "Kyouran Reijou Nia Liston",
+      "episode": "11",
+      "message_id": "3193",
+      "published_at": 1797394230
     }
   }
 }
