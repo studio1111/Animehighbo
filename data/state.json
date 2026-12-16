@@ -30762,6 +30762,62 @@
       "source_quality": "1080p",
       "published_at": 1797394250,
       "release_date": "2026-12-15"
+    },
+    "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:1080p": {
+      "title": "Battle Spirits Re - Zekkai no Kuu",
+      "episode": "10",
+      "group_id": "3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "poster_identity": "archive:3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "release_date": "2026-12-15",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "f62751657e9d1d057bccd13919666f8280d510bd2f8535e4a71a09efd198c298",
+      "message_id": "3198",
+      "published_at": 1797395118,
+      "bilingual_subtitles": true
+    },
+    "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:720p": {
+      "title": "Battle Spirits Re - Zekkai no Kuu",
+      "episode": "10",
+      "group_id": "3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "poster_identity": "archive:3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "release_date": "2026-12-15",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "bd04221240641cb75b258de28b924ea54522d8d950737917fd55bc4d843f722a",
+      "message_id": "3199",
+      "published_at": 1797395125,
+      "bilingual_subtitles": true
+    },
+    "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:480p": {
+      "title": "Battle Spirits Re - Zekkai no Kuu",
+      "episode": "10",
+      "group_id": "3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "poster_identity": "archive:3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "release_date": "2026-12-15",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8abc66308b92a655215e1cf28a546d19a7f1f4032d65eec5db80d1374abaf952",
+      "message_id": "3200",
+      "published_at": 1797395129,
+      "bilingual_subtitles": true
+    },
+    "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c": {
+      "title": "Battle Spirits Re - Zekkai no Kuu",
+      "episode": "10",
+      "group_id": "3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "poster_identity": "archive:3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797395129,
+      "release_date": "2026-12-15"
     }
   },
   "seen": {
@@ -33083,7 +33139,10 @@
     "4e1084b89da55e49c1a60820b40eadad2ada0785cb128e73f10393215b054a27": "bb55657356a5446cb483147a0766f8ecab28464eabba9d10e740f6d3fe19ab82:480p",
     "c1c8774830c86019b58c5c5e2b49873b8918aa58b040eb161c2dd91a1717b9af": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:1080p",
     "d068df005d41588021b9907fc00d66a4102d5549fee62ad2c8be3ca6bddf911e": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:720p",
-    "2ae8060fb9d14c7203da1412a2f43b48252ad1e77c760978813195e0ee9e5913": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:480p"
+    "2ae8060fb9d14c7203da1412a2f43b48252ad1e77c760978813195e0ee9e5913": "2715f7982e060a14ea922ae30eb4896068539a5fb8c92a8e565a8e7adde5166c:480p",
+    "f62751657e9d1d057bccd13919666f8280d510bd2f8535e4a71a09efd198c298": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:1080p",
+    "bd04221240641cb75b258de28b924ea54522d8d950737917fd55bc4d843f722a": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:720p",
+    "8abc66308b92a655215e1cf28a546d19a7f1f4032d65eec5db80d1374abaf952": "909de234ac3e971cfec475ae099c65d563ed5034e1606f82c7ae64085368774c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -36670,6 +36729,12 @@
       "episode": "11",
       "message_id": "3193",
       "published_at": 1797394230
+    },
+    "archive:3be4579973565c7b6e44afd6d4c67b5a581e7ebb9bd23e5c3ac5ef9845e67f51": {
+      "title": "Battle Spirits Re - Zekkai no Kuu",
+      "episode": "10",
+      "message_id": "3197",
+      "published_at": 1797395109
     }
   }
 }
