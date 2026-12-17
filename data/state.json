@@ -31546,6 +31546,62 @@
       "source_quality": "1080p",
       "published_at": 1797527990,
       "release_date": "2026-12-17"
+    },
+    "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:1080p": {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": "25",
+      "group_id": "c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "poster_identity": "archive:c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "release_date": "2026-12-17",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "eb956a1122ed06dc7550493f8102a2eae01cf8f11c472f0d529b2ff73656a8d2",
+      "message_id": "3256",
+      "published_at": 1797537413,
+      "bilingual_subtitles": true
+    },
+    "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:720p": {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": "25",
+      "group_id": "c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "poster_identity": "archive:c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "release_date": "2026-12-17",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "82719bec38c9bd5d7c1c9ac794c2863213118f0c2fdc0e8b945c404f053e9a31",
+      "message_id": "3257",
+      "published_at": 1797537686,
+      "bilingual_subtitles": true
+    },
+    "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:480p": {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": "25",
+      "group_id": "c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "poster_identity": "archive:c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "release_date": "2026-12-17",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "49bf1a3fb7ef4378ecdbe425aa1ca28ae32aa032ad5aa0cdad1a12a74bac46fc",
+      "message_id": "3258",
+      "published_at": 1797537848,
+      "bilingual_subtitles": true
+    },
+    "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6": {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": "25",
+      "group_id": "c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "poster_identity": "archive:c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797537848,
+      "release_date": "2026-12-17"
     }
   },
   "seen": {
@@ -33909,7 +33965,10 @@
     "eca5eb7a00014fd6facc8fbba4fe2506856b11faa9aed71c1ba5d98eb641f560": "320d4fcf65f030476234ce94b3ba3505aaa66f69218bb05a519bfc13f6416255:480p",
     "14a0f8d6cdb3746d5329e4d90e3a33acd0a32b2e2d1a027b9dafb2c4e4f21263": "4fdee7bb38f490d1042fd816e641b86ef0bb114f0c785198cfa8584566017915:1080p",
     "093e2e1e928036df76d8ca45b2f356b0ee294f7c0f232835945edf8972773504": "4fdee7bb38f490d1042fd816e641b86ef0bb114f0c785198cfa8584566017915:720p",
-    "a105c780ad52b3c8ced155367a9b3d484a1b6fab9a94c9d8d958ef724f970b73": "4fdee7bb38f490d1042fd816e641b86ef0bb114f0c785198cfa8584566017915:480p"
+    "a105c780ad52b3c8ced155367a9b3d484a1b6fab9a94c9d8d958ef724f970b73": "4fdee7bb38f490d1042fd816e641b86ef0bb114f0c785198cfa8584566017915:480p",
+    "eb956a1122ed06dc7550493f8102a2eae01cf8f11c472f0d529b2ff73656a8d2": "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:1080p",
+    "82719bec38c9bd5d7c1c9ac794c2863213118f0c2fdc0e8b945c404f053e9a31": "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:720p",
+    "49bf1a3fb7ef4378ecdbe425aa1ca28ae32aa032ad5aa0cdad1a12a74bac46fc": "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37580,6 +37639,12 @@
       "episode": "11",
       "message_id": "3251",
       "published_at": 1797527974
+    },
+    "archive:c6fc157b9a7429a4e49229923aeb1cfb31801635c6904115b04ad4db60649b65": {
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "episode": "25",
+      "message_id": "3255",
+      "published_at": 1797537053
     }
   }
 }
