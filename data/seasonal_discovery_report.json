@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 268,
+    "seasonal_titles": 272,
     "matched_in_manifest": 33,
-    "review_required": 235
+    "review_required": 239
   },
   "titles": [
     {
@@ -481,7 +481,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/206401",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1293,7 +1293,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/218942",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1671,7 +1671,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/212144",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1953,6 +1953,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/203116",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 210309,
+      "title_english": null,
+      "title_romaji": "CHERRY AND VIRGIN",
+      "title_native": "CHERRY AND VIRGIN",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/210309",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2308,34 +2322,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 197095,
-      "title_english": null,
-      "title_romaji": "Kaketa Tsuki no Mercedes",
-      "title_native": "欠けた月のメルセデス",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/197095",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 202564,
-      "title_english": null,
-      "title_romaji": "Kakunaru Ue wa",
-      "title_native": "描くなるうえは",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/202564",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 212653,
       "title_english": null,
       "title_romaji": "Kidou Keisatsu Patlabor EZY File 3",
@@ -2504,6 +2490,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 197095,
+      "title_english": "Mercedes and the Waning Moon",
+      "title_romaji": "Kaketa Tsuki no Mercedes",
+      "title_native": "欠けた月のメルセデス",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/197095",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 220422,
       "title_english": null,
       "title_romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
@@ -2583,6 +2583,20 @@
       "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/217011",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 202564,
+      "title_english": "Now That We Draw",
+      "title_romaji": "Kakunaru Ue wa",
+      "title_native": "描くなるうえは",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/202564",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2911,7 +2925,7 @@
     },
     {
       "anilist_id": 210199,
-      "title_english": null,
+      "title_english": "The Fable Season 2",
       "title_romaji": "The Fable 2nd Season",
       "title_native": "ザ・ファブル 第2期",
       "season": "WINTER",
@@ -3017,6 +3031,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/214049",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 122510,
+      "title_english": null,
+      "title_romaji": "Xue Zhong Han Dao Xíng",
+      "title_native": "雪中悍刀行",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/122510",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3680,6 +3708,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 212456,
+      "title_english": null,
+      "title_romaji": "Omae, Tanuki ni Naranee ka?",
+      "title_native": "お前、タヌキにならねーか？",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/212456",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 215855,
       "title_english": null,
       "title_romaji": "ONE PIECE FILM: GOD VALLEY",
@@ -3759,6 +3801,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/217331",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 179981,
+      "title_english": "The Wrong Way to Use Healing Magic Season 2",
+      "title_romaji": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
+      "title_native": "治癒魔法の間違った使い方 第2期",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/179981",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
