@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-16",
+  "generated_on": "2026-12-17",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -2931,7 +2931,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/206283",
       "in_episode_manifest": false,
       "review_required": true,
