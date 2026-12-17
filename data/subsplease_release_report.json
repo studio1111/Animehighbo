@@ -39,15 +39,6 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Tougen Anki - Nikko Kegon no Taki-hen",
-      "episode": 11,
-      "release_date": "2026-12-11",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Uchi no Otouto-domo ga Sumimasen",
       "episode": 23,
       "release_date": "2026-12-11",
@@ -456,6 +447,15 @@
       "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
       "episode": 12,
       "release_date": "2026-12-16",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "FX Senshi Kurumi-chan",
+      "episode": 12,
+      "release_date": "2026-12-17",
       "feed_quality": "720p",
       "in_archive_manifest": true,
       "in_candidate_report": false,
