@@ -31210,6 +31210,62 @@
       "source_quality": "1080p",
       "published_at": 1797463127,
       "release_date": "2026-12-16"
+    },
+    "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:1080p": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "episode": "11",
+      "group_id": "cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "poster_identity": "archive:cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "release_date": "2026-12-15",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "c5b5e21fccc1392cca9784fbd3128601b5f6b164b50128dfa8446cad82ce9289",
+      "message_id": "3232",
+      "published_at": 1797477915,
+      "bilingual_subtitles": true
+    },
+    "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:720p": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "episode": "11",
+      "group_id": "cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "poster_identity": "archive:cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "release_date": "2026-12-15",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "555aa2224347acdfa3f352cc3483f786ecf98620b534e6ebe5eb57ef61e06831",
+      "message_id": "3233",
+      "published_at": 1797477920,
+      "bilingual_subtitles": true
+    },
+    "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:480p": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "episode": "11",
+      "group_id": "cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "poster_identity": "archive:cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "release_date": "2026-12-15",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "55204c79165743f251f7b75f0fc7ceaf8035698c19439523df40f72024ff3449",
+      "message_id": "3234",
+      "published_at": 1797477925,
+      "bilingual_subtitles": true
+    },
+    "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "episode": "11",
+      "group_id": "cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "poster_identity": "archive:cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797477925,
+      "release_date": "2026-12-15"
     }
   },
   "seen": {
@@ -33555,7 +33611,10 @@
     "a6fcec06756f818e32504e41517851a7fd197f6555cb578070095d58cd414805": "cfa67f89f2df6fd6da3ca0e87053dddb896136ced02bf2627aabcb6a1e3db7a0:480p",
     "e3c59edd4ea0a632512a0cb55c66003053418d5bfe055d145c2cdee7faac3beb": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:1080p",
     "7eaac7cb724419917efbc7c3cc8673f9221a989b254755368e674fc89faa674b": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:720p",
-    "cbe2ce4790ac5edf886aca2b11c1e429601faff2ab9f15a1e181daa690bdb3b8": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:480p"
+    "cbe2ce4790ac5edf886aca2b11c1e429601faff2ab9f15a1e181daa690bdb3b8": "90ca5b5b8e4c85855e48dea5846cedd820a0d9236fbcd7b05452577022e813e0:480p",
+    "c5b5e21fccc1392cca9784fbd3128601b5f6b164b50128dfa8446cad82ce9289": "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:1080p",
+    "555aa2224347acdfa3f352cc3483f786ecf98620b534e6ebe5eb57ef61e06831": "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:720p",
+    "55204c79165743f251f7b75f0fc7ceaf8035698c19439523df40f72024ff3449": "81932de59bb739b61431a88c210deb4b49fe116189e32cc960469840079560da:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37190,6 +37249,12 @@
       "episode": "23",
       "message_id": "3227",
       "published_at": 1797463107
+    },
+    "archive:cfbd6300c24d1b66b991884b33fa692ce31472eeb86f7df32919fc46b2ad085a": {
+      "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "episode": "11",
+      "message_id": "3231",
+      "published_at": 1797477906
     }
   }
 }
