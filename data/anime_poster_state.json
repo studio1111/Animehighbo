@@ -617,7 +617,7 @@
           "Slice of Life"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 67,
         "source": "MANGA",
         "studios": {
@@ -1011,7 +1011,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 74,
+        "averageScore": 73,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -2006,7 +2006,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 58,
+        "averageScore": 59,
         "source": "MANGA",
         "studios": {
           "nodes": [
