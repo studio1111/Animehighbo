@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-17",
+  "generated_on": "2026-12-18",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 272,
+    "seasonal_titles": 273,
     "matched_in_manifest": 33,
-    "review_required": 239
+    "review_required": 240
   },
   "titles": [
     {
@@ -1762,20 +1762,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 214969,
-      "title_english": null,
-      "title_romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-      "title_native": "赤ずきん、旅の途中で死体と出会う。",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/214969",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 216404,
       "title_english": null,
       "title_romaji": "Aoharu Once More",
@@ -1785,20 +1771,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/216404",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 211258,
-      "title_english": null,
-      "title_romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
-      "title_native": "アラフォー賢者の異世界生活日記",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/211258",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2042,20 +2014,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 217070,
-      "title_english": null,
-      "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
-      "title_native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/217070",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 194030,
       "title_english": "Gacha Girl Corps",
       "title_romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
@@ -2168,20 +2126,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 186741,
-      "title_english": null,
-      "title_romaji": "Himekishi-sama no Himo",
-      "title_native": "姫騎士様のヒモ",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/186741",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 196333,
       "title_english": "Hirayasumi",
       "title_romaji": "Hirayasumi",
@@ -2280,20 +2224,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 209221,
-      "title_english": null,
-      "title_romaji": "Isekai Tensei Soudouki",
-      "title_native": "異世界転生騒動記",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/209221",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 200578,
       "title_english": "Isshiki-san Wants to Know Love",
       "title_romaji": "Isshiki-san wa Koi wo Shiritai.",
@@ -2350,20 +2280,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 188892,
-      "title_english": null,
-      "title_romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
-      "title_native": "黒岩メダカに私の可愛いが通じない 第2期",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/188892",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 210157,
       "title_english": null,
       "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
@@ -2406,34 +2322,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 207251,
-      "title_english": null,
-      "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
-      "title_native": "魔入りました！入間くん if Episode of 魔フィア",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/207251",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 202503,
-      "title_english": null,
-      "title_romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "title_native": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/202503",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 213752,
       "title_english": "MARRIAGETOXIN Season 2",
       "title_romaji": "MARRIAGETOXIN 2nd Season",
@@ -2457,6 +2345,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/177704",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 188892,
+      "title_english": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "title_romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+      "title_native": "黒岩メダカに私の可愛いが通じない 第2期",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/188892",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2532,6 +2434,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 209221,
+      "title_english": "Multi-mind Mayhem",
+      "title_romaji": "Isekai Tensei Soudouki",
+      "title_native": "異世界転生騒動記",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/209221",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 213877,
       "title_english": "MURCIÉLAGO",
       "title_romaji": "MURCIÉLAGO",
@@ -2574,20 +2490,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 217011,
-      "title_english": null,
-      "title_romaji": "Neko to Ryuu 2nd Season",
-      "title_native": "猫と竜 第2期",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/217011",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 202564,
       "title_english": "Now That We Draw",
       "title_romaji": "Kakunaru Ue wa",
@@ -2602,20 +2504,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 207782,
-      "title_english": null,
-      "title_romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-      "title_native": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/207782",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 204747,
       "title_english": "One Punch Man Season 3 Part 2",
       "title_romaji": "One Punch Man 3 Part 2",
@@ -2625,20 +2513,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/204747",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 181951,
-      "title_english": null,
-      "title_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
-      "title_native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/181951",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2742,6 +2616,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214969,
+      "title_english": "Red Riding Hood: A Detective Story",
+      "title_romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "title_native": "赤ずきん、旅の途中で死体と出会う。",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214969",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 209224,
       "title_english": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
       "title_romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
@@ -2765,20 +2653,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/204363",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 169579,
-      "title_english": null,
-      "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
-      "title_native": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/169579",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2813,7 +2687,7 @@
     },
     {
       "anilist_id": 217008,
-      "title_english": null,
+      "title_english": "Shin Oishinbo",
       "title_romaji": "Shin Oishinbo",
       "title_native": "新 美味しんぼ",
       "season": "WINTER",
@@ -2835,6 +2709,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/199337",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 181951,
+      "title_english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+      "title_romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+      "title_native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/181951",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2882,20 +2770,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 213497,
-      "title_english": null,
-      "title_romaji": "Sudachi no Maoujou",
-      "title_native": "すだちの魔王城",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/213497",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 199590,
       "title_english": "Tales of Matsurika: The Girl Who Never Forgets",
       "title_romaji": "Matsurika Kanriden",
@@ -2905,6 +2779,34 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/199590",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 217011,
+      "title_english": "The Cat and the Dragon Season 2",
+      "title_romaji": "Neko to Ryuu 2nd Season",
+      "title_native": "猫と竜 第2期",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/217011",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 211258,
+      "title_english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+      "title_romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
+      "title_native": "アラフォー賢者の異世界生活日記",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/211258",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2938,6 +2840,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 207782,
+      "title_english": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "title_romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+      "title_native": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/207782",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 206283,
       "title_english": "The First Order 2",
       "title_romaji": "Diyi Xulie 2",
@@ -2947,6 +2863,20 @@
       "format": "ONA",
       "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/206283",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 213497,
+      "title_english": "The Fledgling Demon Lord's Starter Shop",
+      "title_romaji": "Sudachi no Maoujou",
+      "title_native": "すだちの魔王城",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213497",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2966,6 +2896,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 186741,
+      "title_english": "The Kept Man of the Princess Knight",
+      "title_romaji": "Himekishi-sama no Himo",
+      "title_native": "姫騎士様のヒモ",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/186741",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 171630,
       "title_english": "THE ONE PIECE",
       "title_romaji": "THE ONE PIECE",
@@ -2975,6 +2919,48 @@
       "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/171630",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 202503,
+      "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "title_romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "title_native": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/202503",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 169579,
+      "title_english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+      "title_romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+      "title_native": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/169579",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 217070,
+      "title_english": "Though I Am an Inept Villainess Cour 2",
+      "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "title_native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/217070",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3017,6 +3003,20 @@
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/173334",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 207251,
+      "title_english": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
+      "title_native": "魔入りました！入間くん if Episode of 魔フィア",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/207251",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3395,6 +3395,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/211304",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 221274,
+      "title_english": null,
+      "title_romaji": "Midori no Makibao (2027)",
+      "title_native": "みどりのマキバオー (2027)",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": null,
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221274",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
