@@ -31658,6 +31658,62 @@
       "source_quality": "1080p",
       "published_at": 1797542411,
       "release_date": "2026-12-17"
+    },
+    "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:1080p": {
+      "title": "Hotaru no Yomeiri",
+      "episode": "11",
+      "group_id": "221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "poster_identity": "archive:221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "release_date": "2026-12-18",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "0ce2b2c3b274638aec545cf4dc95709f8bbf2590b89eec5d53bb52c29d95d60f",
+      "message_id": "3264",
+      "published_at": 1797614608,
+      "bilingual_subtitles": true
+    },
+    "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:720p": {
+      "title": "Hotaru no Yomeiri",
+      "episode": "11",
+      "group_id": "221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "poster_identity": "archive:221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "release_date": "2026-12-18",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "4080e139e5ccbed4cbac47f5ad9e11f174447e93d27ebe38236f849a5e3c6978",
+      "message_id": "3265",
+      "published_at": 1797614613,
+      "bilingual_subtitles": true
+    },
+    "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:480p": {
+      "title": "Hotaru no Yomeiri",
+      "episode": "11",
+      "group_id": "221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "poster_identity": "archive:221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "release_date": "2026-12-18",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a4f52abfd40b633b0ecabe1bfa7a43be8e768be2c1cc87c83abfb2ce5de0b4d9",
+      "message_id": "3266",
+      "published_at": 1797614617,
+      "bilingual_subtitles": true
+    },
+    "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197": {
+      "title": "Hotaru no Yomeiri",
+      "episode": "11",
+      "group_id": "221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "poster_identity": "archive:221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797614617,
+      "release_date": "2026-12-18"
     }
   },
   "seen": {
@@ -34027,7 +34083,10 @@
     "49bf1a3fb7ef4378ecdbe425aa1ca28ae32aa032ad5aa0cdad1a12a74bac46fc": "1b9466349bdbc2900331b2b01938fdb947c4e77582cb36deaa40941dc76b94e6:480p",
     "1b068ade2c86a23400fb9e46ee54f54b84da6b9b653cd947f7cbffecca22cd92": "5e989869a97bcabe19722360bf9e8f590313f39a1b34d4cc97951a7727bd3cf4:1080p",
     "abd27cc1591ec76e1c942891861b3015a841a88842b84bc5080635d1cb0a086c": "5e989869a97bcabe19722360bf9e8f590313f39a1b34d4cc97951a7727bd3cf4:720p",
-    "3324269cd67f7044d371f45800898ffda298bbdef016c6cef347b6c5e79540af": "5e989869a97bcabe19722360bf9e8f590313f39a1b34d4cc97951a7727bd3cf4:480p"
+    "3324269cd67f7044d371f45800898ffda298bbdef016c6cef347b6c5e79540af": "5e989869a97bcabe19722360bf9e8f590313f39a1b34d4cc97951a7727bd3cf4:480p",
+    "0ce2b2c3b274638aec545cf4dc95709f8bbf2590b89eec5d53bb52c29d95d60f": "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:1080p",
+    "4080e139e5ccbed4cbac47f5ad9e11f174447e93d27ebe38236f849a5e3c6978": "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:720p",
+    "a4f52abfd40b633b0ecabe1bfa7a43be8e768be2c1cc87c83abfb2ce5de0b4d9": "21d22bbe2ba5f4e650c8a5290140211231dc9e86b9ba9f429a6a604919b0a197:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37710,6 +37769,12 @@
       "episode": "11",
       "message_id": "3259",
       "published_at": 1797542252
+    },
+    "archive:221b98e671e86250a2fec8eb723dbfcc3866e432c7c7b4f1e759bef53a0b187e": {
+      "title": "Hotaru no Yomeiri",
+      "episode": "11",
+      "message_id": "3263",
+      "published_at": 1797614600
     }
   }
 }
