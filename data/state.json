@@ -31826,6 +31826,62 @@
       "source_quality": "1080p",
       "published_at": 1797615119,
       "release_date": "2026-12-18"
+    },
+    "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:1080p": {
+      "title": "Toaru Anbu no Item",
+      "episode": "10",
+      "group_id": "f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "poster_identity": "archive:f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "release_date": "2026-12-18",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "f0227bb8ee8db7e035e6bf890a87d9966a2bb5a9ea9b5ceed4a3c451bd4e1eb0",
+      "message_id": "3276",
+      "published_at": 1797615424,
+      "bilingual_subtitles": true
+    },
+    "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:720p": {
+      "title": "Toaru Anbu no Item",
+      "episode": "10",
+      "group_id": "f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "poster_identity": "archive:f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "release_date": "2026-12-18",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b51eb35fa20de66022cdef0e6d0b799bcbb1113d39475cf09a16d2fe57036325",
+      "message_id": "3277",
+      "published_at": 1797615430,
+      "bilingual_subtitles": true
+    },
+    "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:480p": {
+      "title": "Toaru Anbu no Item",
+      "episode": "10",
+      "group_id": "f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "poster_identity": "archive:f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "release_date": "2026-12-18",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "2fa95907548bb40fe485be3716f979ce39bd3e7d8e8c9f3cde50794f54137870",
+      "message_id": "3278",
+      "published_at": 1797615433,
+      "bilingual_subtitles": true
+    },
+    "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f": {
+      "title": "Toaru Anbu no Item",
+      "episode": "10",
+      "group_id": "f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "poster_identity": "archive:f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797615433,
+      "release_date": "2026-12-18"
     }
   },
   "seen": {
@@ -34204,7 +34260,10 @@
     "2758ce5be5ddd95fd5a3d8b38a09ba0d61643492dad759df6add50febdcf83d9": "0a03b3c77034144ddb7f5a84bc9afc30b210da115c06a28ffb3043b55a968b01:480p",
     "fd6d0bf4092baa55262590d71d28b18b923cc7c1da997fc92f3d8ecc7e72093a": "37716a801a086b7fb2cdff0d41174c3701b74cdd797829c130cd70b963f318d4:1080p",
     "e6e6ad35297a8fde1c204d50a837f4a145b7f68084266ddff7ee682244ec15ba": "37716a801a086b7fb2cdff0d41174c3701b74cdd797829c130cd70b963f318d4:720p",
-    "74205762739445e87fed73d83d29d92fb72d4954f9cfa459aeab757f3dbeb143": "37716a801a086b7fb2cdff0d41174c3701b74cdd797829c130cd70b963f318d4:480p"
+    "74205762739445e87fed73d83d29d92fb72d4954f9cfa459aeab757f3dbeb143": "37716a801a086b7fb2cdff0d41174c3701b74cdd797829c130cd70b963f318d4:480p",
+    "f0227bb8ee8db7e035e6bf890a87d9966a2bb5a9ea9b5ceed4a3c451bd4e1eb0": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:1080p",
+    "b51eb35fa20de66022cdef0e6d0b799bcbb1113d39475cf09a16d2fe57036325": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:720p",
+    "2fa95907548bb40fe485be3716f979ce39bd3e7d8e8c9f3cde50794f54137870": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37905,6 +37964,12 @@
       "episode": "12",
       "message_id": "3271",
       "published_at": 1797615101
+    },
+    "archive:f25e7634dc481cf210dec90c515d62dd392fe10b4b18081b6c3632d037053b6e": {
+      "title": "Toaru Anbu no Item",
+      "episode": "10",
+      "message_id": "3275",
+      "published_at": 1797615416
     }
   }
 }
