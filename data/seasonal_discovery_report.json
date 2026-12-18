@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 273,
+    "seasonal_titles": 274,
     "matched_in_manifest": 33,
-    "review_required": 240
+    "review_required": 241
   },
   "titles": [
     {
@@ -1349,7 +1349,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/195516",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1559,7 +1559,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/204650",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1727,7 +1727,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/206189",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2995,7 +2995,7 @@
     },
     {
       "anilist_id": 173334,
-      "title_english": null,
+      "title_english": "Wanpaku! Touken Ranbu",
       "title_romaji": "Wanpaku! Touken Ranbu",
       "title_native": "わんぱく！刀剣乱舞",
       "season": "WINTER",
@@ -3330,20 +3330,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 200927,
-      "title_english": null,
-      "title_romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
-      "title_native": "薬屋のひとりごと 第3期 第2クール",
-      "season": "SPRING",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/200927",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 213655,
       "title_english": null,
       "title_romaji": "LONA",
@@ -3582,6 +3568,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 200927,
+      "title_english": "The Apothecary Diaries Season 3 Cour 2",
+      "title_romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
+      "title_native": "薬屋のひとりごと 第3期 第2クール",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/200927",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 209247,
       "title_english": "The Dangers in My Heart Season 3",
       "title_romaji": "Boku no Kokoro no Yabai Yatsu 3rd Season",
@@ -3605,6 +3605,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/171952",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 221292,
+      "title_english": null,
+      "title_romaji": "Tougen Anki: Nikko・Kegon no Taki-hen Part 2",
+      "title_native": "桃源暗鬼 日光・華厳の滝編 二クール",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221292",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
