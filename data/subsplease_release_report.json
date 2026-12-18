@@ -66,15 +66,6 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Yasei no Last Boss ga Arawareta!",
-      "episode": 24,
-      "release_date": "2026-12-12",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Zombie Sagashitemasu",
       "episode": 10,
       "release_date": "2026-12-12",
@@ -411,6 +402,15 @@
       "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "episode": 25,
       "release_date": "2026-12-17",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Dark Summoner to Dekiteiru - Omake Shorts",
+      "episode": 7,
+      "release_date": "2026-12-18",
       "feed_quality": "720p",
       "in_archive_manifest": true,
       "in_candidate_report": false,
