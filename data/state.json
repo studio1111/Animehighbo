@@ -31882,6 +31882,62 @@
       "source_quality": "1080p",
       "published_at": 1797615433,
       "release_date": "2026-12-18"
+    },
+    "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:1080p": {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": "24",
+      "group_id": "fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "poster_identity": "archive:fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "release_date": "2026-12-18",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "48b40927152b6e1f61ec8d289eb3155b66363cbaeee89db4660d867b1bee7d92",
+      "message_id": "3280",
+      "published_at": 1797623462,
+      "bilingual_subtitles": true
+    },
+    "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:720p": {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": "24",
+      "group_id": "fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "poster_identity": "archive:fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "release_date": "2026-12-18",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9992e24fd1d1d3e4d3d477007c8e9654224a16d8e6460db28e32199aadd83a47",
+      "message_id": "3281",
+      "published_at": 1797623467,
+      "bilingual_subtitles": true
+    },
+    "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:480p": {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": "24",
+      "group_id": "fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "poster_identity": "archive:fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "release_date": "2026-12-18",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "beed5669b4ffe8c4a336ca07139c5dc8c48a7abfeffa8198fbf55c9864dae10f",
+      "message_id": "3282",
+      "published_at": 1797623471,
+      "bilingual_subtitles": true
+    },
+    "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2": {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": "24",
+      "group_id": "fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "poster_identity": "archive:fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797623471,
+      "release_date": "2026-12-18"
     }
   },
   "seen": {
@@ -34263,7 +34319,10 @@
     "74205762739445e87fed73d83d29d92fb72d4954f9cfa459aeab757f3dbeb143": "37716a801a086b7fb2cdff0d41174c3701b74cdd797829c130cd70b963f318d4:480p",
     "f0227bb8ee8db7e035e6bf890a87d9966a2bb5a9ea9b5ceed4a3c451bd4e1eb0": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:1080p",
     "b51eb35fa20de66022cdef0e6d0b799bcbb1113d39475cf09a16d2fe57036325": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:720p",
-    "2fa95907548bb40fe485be3716f979ce39bd3e7d8e8c9f3cde50794f54137870": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:480p"
+    "2fa95907548bb40fe485be3716f979ce39bd3e7d8e8c9f3cde50794f54137870": "b16281ffe1df220e910e57926d2027c9228c8473197f02ea25bb19dbfbf0201f:480p",
+    "48b40927152b6e1f61ec8d289eb3155b66363cbaeee89db4660d867b1bee7d92": "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:1080p",
+    "9992e24fd1d1d3e4d3d477007c8e9654224a16d8e6460db28e32199aadd83a47": "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:720p",
+    "beed5669b4ffe8c4a336ca07139c5dc8c48a7abfeffa8198fbf55c9864dae10f": "3a0fa64a40178a9541e14aca5b1c07bc89f8cee0e4dd4b9b65201ed0b9f02dc2:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -37970,6 +38029,12 @@
       "episode": "10",
       "message_id": "3275",
       "published_at": 1797615416
+    },
+    "archive:fa504b771a6cccb45dc0609f7c800a31516fd96b7059b3b9baca32d2e7882e9c": {
+      "title": "Uchi no Otouto-domo ga Sumimasen",
+      "episode": "24",
+      "message_id": "3279",
+      "published_at": 1797623455
     }
   }
 }
