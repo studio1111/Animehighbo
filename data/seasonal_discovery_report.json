@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-18",
+  "generated_on": "2026-12-19",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 274,
+    "seasonal_titles": 275,
     "matched_in_manifest": 33,
-    "review_required": 241
+    "review_required": 242
   },
   "titles": [
     {
@@ -1988,11 +1988,11 @@
     {
       "anilist_id": 203141,
       "title_english": null,
-      "title_romaji": "Everyday Host (Zoku-hen)",
-      "title_native": "えぶりでいホスト (続編)",
+      "title_romaji": "Everyday Host Season 2",
+      "title_native": "えぶりでいホスト Season2",
       "season": "WINTER",
       "season_year": 2027,
-      "format": null,
+      "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/203141",
       "in_episode_manifest": false,
@@ -3008,6 +3008,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 122510,
+      "title_english": "Warriors Brisk in Snow",
+      "title_romaji": "Xue Zhong Han Dao Xíng",
+      "title_native": "雪中悍刀行",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "RELEASING",
+      "anilist_url": "https://anilist.co/anime/122510",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 207251,
       "title_english": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
       "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
@@ -3036,20 +3050,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 122510,
-      "title_english": null,
-      "title_romaji": "Xue Zhong Han Dao Xíng",
-      "title_native": "雪中悍刀行",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "status": "RELEASING",
-      "anilist_url": "https://anilist.co/anime/122510",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 220875,
       "title_english": null,
       "title_romaji": "Yami Shibai 18",
@@ -3073,6 +3073,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/174427",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 213929,
+      "title_english": null,
+      "title_romaji": "7-nin no Nemuri Hime",
+      "title_native": "7人の眠り姫",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213929",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3695,7 +3709,7 @@
     },
     {
       "anilist_id": 220957,
-      "title_english": null,
+      "title_english": "Girl meets Rock!",
       "title_romaji": "Futsuu no Keionbu",
       "title_native": "ふつうの軽音部",
       "season": "SUMMER",
