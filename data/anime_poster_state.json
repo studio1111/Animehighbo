@@ -1962,7 +1962,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 60,
+        "averageScore": 61,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -2108,7 +2108,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 73,
+        "averageScore": 72,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -2219,7 +2219,7 @@
           "Mecha"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 54,
         "source": "ORIGINAL",
         "studios": {
