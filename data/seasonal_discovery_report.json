@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 275,
+    "seasonal_titles": 276,
     "matched_in_manifest": 33,
-    "review_required": 242
+    "review_required": 243
   },
   "titles": [
     {
@@ -75,7 +75,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/187402",
       "in_episode_manifest": false,
       "review_required": true,
@@ -719,7 +719,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/202250",
       "in_episode_manifest": true,
       "review_required": false,
@@ -733,7 +733,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/169581",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1097,7 +1097,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/209872",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1167,7 +1167,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/180894",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1601,7 +1601,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/209562",
       "in_episode_manifest": true,
       "review_required": false,
@@ -3507,6 +3507,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/218439",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 204361,
+      "title_english": null,
+      "title_romaji": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+      "title_native": "新こちら葛飾区亀有公園前派出所",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/204361",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
