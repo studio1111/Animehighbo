@@ -12,15 +12,6 @@
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
     {
-      "title": "Black Clover",
-      "episode": 181,
-      "release_date": "2026-12-12",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
       "episode": 11,
       "release_date": "2026-12-12",
@@ -59,15 +50,6 @@
     {
       "title": "VERTEX FORCE",
       "episode": 11,
-      "release_date": "2026-12-12",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Zombie Sagashitemasu",
-      "episode": 10,
       "release_date": "2026-12-12",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -426,8 +408,26 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Keroro Gunsou (2026)",
+      "episode": 12,
+      "release_date": "2026-12-18",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
       "title": "Kusuriya no Hitorigoto",
       "episode": 60,
+      "release_date": "2026-12-18",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Rilakkuma",
+      "episode": 37,
       "release_date": "2026-12-18",
       "feed_quality": "720p",
       "in_archive_manifest": true,
