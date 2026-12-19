@@ -48,28 +48,10 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Ojisan wa Kawaii Mono ga Osuki.",
-      "episode": 11,
-      "release_date": "2026-12-13",
-      "feed_quality": "1080p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Saikyosoubi",
-      "episode": 11,
-      "release_date": "2026-12-13",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "episode": 10,
       "release_date": "2026-12-13",
-      "feed_quality": "720p",
+      "feed_quality": "1080p",
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
@@ -435,6 +417,15 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Magical Explorer",
+      "episode": 13,
+      "release_date": "2026-12-19",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
       "title": "Romelia Senki",
       "episode": 12,
       "release_date": "2026-12-19",
@@ -455,6 +446,15 @@
     {
       "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
       "episode": 13,
+      "release_date": "2026-12-19",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "VERTEX FORCE",
+      "episode": 12,
       "release_date": "2026-12-19",
       "feed_quality": "720p",
       "in_archive_manifest": true,
