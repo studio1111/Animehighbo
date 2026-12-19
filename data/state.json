@@ -32162,6 +32162,62 @@
       "source_quality": "1080p",
       "published_at": 1797701214,
       "release_date": "2026-12-19"
+    },
+    "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:1080p": {
+      "title": "Detective Conan",
+      "episode": "1224",
+      "group_id": "ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "poster_identity": "archive:ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "release_date": "2026-12-19",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "cd85d77edd4a1e0de4b5869d018c7254f794fac3c97f91ae6873a8a59cbe24c3",
+      "message_id": "3300",
+      "published_at": 1797701339,
+      "bilingual_subtitles": true
+    },
+    "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:720p": {
+      "title": "Detective Conan",
+      "episode": "1224",
+      "group_id": "ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "poster_identity": "archive:ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "release_date": "2026-12-19",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e9fc15f51a467374f9e88b0aca8d5cea983f7b25771d50c0b61124a7f8ce5c7a",
+      "message_id": "3301",
+      "published_at": 1797701344,
+      "bilingual_subtitles": true
+    },
+    "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:480p": {
+      "title": "Detective Conan",
+      "episode": "1224",
+      "group_id": "ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "poster_identity": "archive:ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "release_date": "2026-12-19",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "7b58a4871e5ccd3cfeaa36aaa379610640ff65dc70fab692127188fa9df5c5d6",
+      "message_id": "3302",
+      "published_at": 1797701348,
+      "bilingual_subtitles": true
+    },
+    "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c": {
+      "title": "Detective Conan",
+      "episode": "1224",
+      "group_id": "ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "poster_identity": "archive:ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797701348,
+      "release_date": "2026-12-19"
     }
   },
   "seen": {
@@ -34558,7 +34614,10 @@
     "4a14db7720cc90b2e9a12419c772850c231b1f0badb2ad228237b41ab7c9bf5b": "90721c2bb44a318e6b9fe711e2f14b5baf2ca0852f0bf6b08b5834c5edcfa281:480p",
     "087fcce9cc6baa23c9f2e0ff736c3bd615f714138b2c62e2f4b9b20c27cae019": "701b425967f778616c1d9b434891c807b9148c15553dfe00db4c4a7c93b90004:1080p",
     "43c44a8969aa3c45bc69400a53dd48fcd71a4fe6ec4862fa5780052622db60a6": "701b425967f778616c1d9b434891c807b9148c15553dfe00db4c4a7c93b90004:720p",
-    "a3fdce5c82f70517d3734986f8f4d35eb049471889cf0708b6c9573bff08ebcb": "701b425967f778616c1d9b434891c807b9148c15553dfe00db4c4a7c93b90004:480p"
+    "a3fdce5c82f70517d3734986f8f4d35eb049471889cf0708b6c9573bff08ebcb": "701b425967f778616c1d9b434891c807b9148c15553dfe00db4c4a7c93b90004:480p",
+    "cd85d77edd4a1e0de4b5869d018c7254f794fac3c97f91ae6873a8a59cbe24c3": "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:1080p",
+    "e9fc15f51a467374f9e88b0aca8d5cea983f7b25771d50c0b61124a7f8ce5c7a": "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:720p",
+    "7b58a4871e5ccd3cfeaa36aaa379610640ff65dc70fab692127188fa9df5c5d6": "31700252512a04b0af8f1ce1b2d383318a564ca6b51a0bad58450b74041d5e8c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -38295,6 +38354,12 @@
       "episode": "12",
       "message_id": "3295",
       "published_at": 1797701196
+    },
+    "archive:ff121d173055d4172b717ac4c6e6249e04f11911435d2d2fc98574e266d3e549": {
+      "title": "Detective Conan",
+      "episode": "1224",
+      "message_id": "3299",
+      "published_at": 1797701332
     }
   }
 }
