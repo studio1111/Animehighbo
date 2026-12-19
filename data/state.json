@@ -32554,6 +32554,62 @@
       "source_quality": "1080p",
       "published_at": 1797704726,
       "release_date": "2026-12-19"
+    },
+    "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:1080p": {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": "12",
+      "group_id": "240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "poster_identity": "archive:240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "release_date": "2026-12-19",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "12a8ea433f3004575a284da4ba5ad0b301137473295e1f3a543fd547bb841431",
+      "message_id": "3328",
+      "published_at": 1797714006,
+      "bilingual_subtitles": true
+    },
+    "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:720p": {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": "12",
+      "group_id": "240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "poster_identity": "archive:240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "release_date": "2026-12-19",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "86292c502bcb83ed25a867383f2f11d60d4013ba0e3e117050bd3beb118e6870",
+      "message_id": "3329",
+      "published_at": 1797714012,
+      "bilingual_subtitles": true
+    },
+    "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:480p": {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": "12",
+      "group_id": "240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "poster_identity": "archive:240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "release_date": "2026-12-19",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6ec0143bfe34366d129305e159db28c328bffa133406934125490c53931f48a4",
+      "message_id": "3330",
+      "published_at": 1797714017,
+      "bilingual_subtitles": true
+    },
+    "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4": {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": "12",
+      "group_id": "240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "poster_identity": "archive:240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797714017,
+      "release_date": "2026-12-19"
     }
   },
   "seen": {
@@ -34971,7 +35027,10 @@
     "4e2bcbe813afafd9707345b4786fcdefeec8af383453e8000a627687c4450c13": "4c84b349c87729955e450061678b3a126846a74f1633c69ed840750345893a6a:480p",
     "d5eb3b14d5422a51c87413fb0267171f9c21964a5d006aba93d0f38a643a6d01": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:1080p",
     "6b527effc5c8e0dfc1998a137504a7b3949412aa8e4a011d658977da35c3ee17": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:720p",
-    "80fceb718be2f19bd29fe97e4019610391bc7a1e7134eb96e681314fd860905a": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:480p"
+    "80fceb718be2f19bd29fe97e4019610391bc7a1e7134eb96e681314fd860905a": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:480p",
+    "12a8ea433f3004575a284da4ba5ad0b301137473295e1f3a543fd547bb841431": "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:1080p",
+    "86292c502bcb83ed25a867383f2f11d60d4013ba0e3e117050bd3beb118e6870": "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:720p",
+    "6ec0143bfe34366d129305e159db28c328bffa133406934125490c53931f48a4": "f689799b2315ace885f75ccd9d30d54c484d58b12a1edd76fc6346413af17cd4:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -38750,6 +38809,12 @@
       "episode": "12",
       "message_id": "3323",
       "published_at": 1797704691
+    },
+    "archive:240c53c72f2ff4cc7912117358de0c32adf0015559691f6a5b9c5d2b676aac63": {
+      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+      "episode": "12",
+      "message_id": "3327",
+      "published_at": 1797713997
     }
   }
 }
