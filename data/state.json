@@ -32498,6 +32498,62 @@
       "source_quality": "1080p",
       "published_at": 1797704227,
       "release_date": "2026-12-19"
+    },
+    "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:1080p": {
+      "title": "VERTEX FORCE",
+      "episode": "12",
+      "group_id": "76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "poster_identity": "archive:76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "release_date": "2026-12-19",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "d5eb3b14d5422a51c87413fb0267171f9c21964a5d006aba93d0f38a643a6d01",
+      "message_id": "3324",
+      "published_at": 1797704709,
+      "bilingual_subtitles": true
+    },
+    "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:720p": {
+      "title": "VERTEX FORCE",
+      "episode": "12",
+      "group_id": "76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "poster_identity": "archive:76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "release_date": "2026-12-19",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6b527effc5c8e0dfc1998a137504a7b3949412aa8e4a011d658977da35c3ee17",
+      "message_id": "3325",
+      "published_at": 1797704720,
+      "bilingual_subtitles": true
+    },
+    "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:480p": {
+      "title": "VERTEX FORCE",
+      "episode": "12",
+      "group_id": "76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "poster_identity": "archive:76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "release_date": "2026-12-19",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "80fceb718be2f19bd29fe97e4019610391bc7a1e7134eb96e681314fd860905a",
+      "message_id": "3326",
+      "published_at": 1797704726,
+      "bilingual_subtitles": true
+    },
+    "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2": {
+      "title": "VERTEX FORCE",
+      "episode": "12",
+      "group_id": "76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "poster_identity": "archive:76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797704726,
+      "release_date": "2026-12-19"
     }
   },
   "seen": {
@@ -34912,7 +34968,10 @@
     "a47289a3d53f9e0a588d538e2a57b5cf2c89dbf0192ae06f2ffa0a2607e8e19d": "568c9f47bedc3f459b63591cb13f6ff72ce8d3f5a1c29896592980e73a4c512a:480p",
     "3245680807b16c13c030c080d5475c8ba0279154d4df82c38d4b9cd1e9ee24c7": "4c84b349c87729955e450061678b3a126846a74f1633c69ed840750345893a6a:1080p",
     "84451abe6c4eb693c7a1f083ec3627d35580810a62050527b196b9ac0773a6f6": "4c84b349c87729955e450061678b3a126846a74f1633c69ed840750345893a6a:720p",
-    "4e2bcbe813afafd9707345b4786fcdefeec8af383453e8000a627687c4450c13": "4c84b349c87729955e450061678b3a126846a74f1633c69ed840750345893a6a:480p"
+    "4e2bcbe813afafd9707345b4786fcdefeec8af383453e8000a627687c4450c13": "4c84b349c87729955e450061678b3a126846a74f1633c69ed840750345893a6a:480p",
+    "d5eb3b14d5422a51c87413fb0267171f9c21964a5d006aba93d0f38a643a6d01": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:1080p",
+    "6b527effc5c8e0dfc1998a137504a7b3949412aa8e4a011d658977da35c3ee17": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:720p",
+    "80fceb718be2f19bd29fe97e4019610391bc7a1e7134eb96e681314fd860905a": "45b396c19b1e8c4227a6355d9b063d5ed10a2fd25a2f817f8adcc0f418d294d2:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -38685,6 +38744,12 @@
       "episode": "11",
       "message_id": "3319",
       "published_at": 1797704209
+    },
+    "archive:76ab7b92ca123ac1aa142a0edcc6f828e29351455c8e1301ef1f315fb6f31eea": {
+      "title": "VERTEX FORCE",
+      "episode": "12",
+      "message_id": "3323",
+      "published_at": 1797704691
     }
   }
 }
