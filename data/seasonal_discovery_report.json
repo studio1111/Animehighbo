@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-19",
+  "generated_on": "2026-12-20",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 276,
+    "seasonal_titles": 280,
     "matched_in_manifest": 33,
-    "review_required": 243
+    "review_required": 247
   },
   "titles": [
     {
@@ -3036,6 +3036,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 214872,
+      "title_english": "Wonder Drug",
+      "title_romaji": "Liangyao",
+      "title_native": "良药",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214872",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 214049,
       "title_english": "Wound & Bandage",
       "title_romaji": "Kizuguchi to Houtai",
@@ -3255,6 +3269,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/199152",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 174871,
+      "title_english": null,
+      "title_romaji": "Haikyuu!!: VS Chiisana Kyojin",
+      "title_native": "ハイキュー!! VS 小さな巨人",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/174871",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3708,6 +3736,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 204429,
+      "title_english": null,
+      "title_romaji": "Chainsaw Man: Shikaku-hen",
+      "title_native": "チェンソーマン 刺客篇",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/204429",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 220953,
       "title_english": null,
       "title_romaji": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
@@ -3717,6 +3759,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/220953",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 198966,
+      "title_english": null,
+      "title_romaji": "Dandadan 3rd Season",
+      "title_native": "ダンダダン 第3期",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/198966",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
