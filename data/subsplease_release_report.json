@@ -12,26 +12,8 @@
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
     {
-      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "episode": 11,
-      "release_date": "2026-12-14",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "PSYREN",
       "episode": 8,
-      "release_date": "2026-12-14",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Tensei Goblin dakedo Shitsumon Aru",
-      "episode": 11,
       "release_date": "2026-12-14",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -454,6 +436,24 @@
     },
     {
       "title": "Saikyosoubi",
+      "episode": 12,
+      "release_date": "2026-12-20",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": 11,
+      "release_date": "2026-12-20",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Yowaki Max",
       "episode": 12,
       "release_date": "2026-12-20",
       "feed_quality": "720p",
