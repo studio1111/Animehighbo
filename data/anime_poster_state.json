@@ -965,7 +965,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 51,
+        "averageScore": 52,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -1138,7 +1138,7 @@
         ],
         "format": "ONA",
         "status": "FINISHED",
-        "averageScore": 69,
+        "averageScore": 70,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -1351,7 +1351,7 @@
         ],
         "format": "ONA",
         "status": "FINISHED",
-        "averageScore": 74,
+        "averageScore": 75,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -2220,7 +2220,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 54,
+        "averageScore": 55,
         "source": "ORIGINAL",
         "studios": {
           "nodes": [
