@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 280,
+    "seasonal_titles": 282,
     "matched_in_manifest": 33,
-    "review_required": 247
+    "review_required": 249
   },
   "titles": [
     {
@@ -145,7 +145,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/191788",
       "in_episode_manifest": false,
       "review_required": true,
@@ -607,7 +607,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/208025",
       "in_episode_manifest": true,
       "review_required": false,
@@ -761,7 +761,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/209032",
       "in_episode_manifest": false,
       "review_required": true,
@@ -859,7 +859,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/211877",
       "in_episode_manifest": false,
       "review_required": true,
@@ -873,7 +873,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/217782",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1321,7 +1321,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/209499",
       "in_episode_manifest": false,
       "review_required": true,
@@ -3106,6 +3106,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 221350,
+      "title_english": null,
+      "title_romaji": "Aoashi 2nd Season Part 2",
+      "title_native": "アオアシ 第2期第2クール",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221350",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 211495,
       "title_english": "Berserk of Gluttony Season 2",
       "title_romaji": "Boushoku no Berserk 2nd Season",
@@ -3765,7 +3779,7 @@
     },
     {
       "anilist_id": 198966,
-      "title_english": null,
+      "title_english": "DAN DA DAN Season 3",
       "title_romaji": "Dandadan 3rd Season",
       "title_native": "ダンダダン 第3期",
       "season": "SUMMER",
@@ -3773,6 +3787,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/198966",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 201388,
+      "title_english": null,
+      "title_romaji": "Dark Gathering 2nd Season",
+      "title_native": "ダークギャザリング 第2期",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/201388",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
