@@ -32946,6 +32946,62 @@
       "source_quality": "1080p",
       "published_at": 1797780964,
       "release_date": "2026-12-20"
+    },
+    "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:1080p": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": "11",
+      "group_id": "6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "poster_identity": "archive:6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "release_date": "2026-12-20",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e5460f8e6b44bca39b3d64850aa0118a23db24dcffb1e0ca221ecd5e3bf84cd1",
+      "message_id": "3356",
+      "published_at": 1797792740,
+      "bilingual_subtitles": true
+    },
+    "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:720p": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": "11",
+      "group_id": "6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "poster_identity": "archive:6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "release_date": "2026-12-20",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "25368ccd2f0c1bbc1075e40e78b2fb56269c3dc417285a7ed928fbddde377f4b",
+      "message_id": "3357",
+      "published_at": 1797792745,
+      "bilingual_subtitles": true
+    },
+    "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:480p": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": "11",
+      "group_id": "6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "poster_identity": "archive:6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "release_date": "2026-12-20",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a3825ce718f85055cae1d023832ccb2c65e100fbbd9390b75c648ae009743dc9",
+      "message_id": "3358",
+      "published_at": 1797792750,
+      "bilingual_subtitles": true
+    },
+    "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": "11",
+      "group_id": "6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "poster_identity": "archive:6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797792750,
+      "release_date": "2026-12-20"
     }
   },
   "seen": {
@@ -35384,7 +35440,10 @@
     "545116f7e320c2064af98bebb81ed4491fe79e36761111564aff1bdbd3f8d26b": "4496af4966d8d7c5a368d71acb158e9a80aa1dd0114ed10e0217f576e8bd0134:480p",
     "fb427479c860983eb8c907aec1576795fc1eb5a495ba0f6c26ab085f2cd02c79": "965614312b627a3a9f49263a32a74190dcd1388cdda0fe442701e94724bc7fb8:1080p",
     "aa5bfc09555fc63087ff1fe070df3bcc7cface38c01e9eda0cb4690a4efb5b95": "965614312b627a3a9f49263a32a74190dcd1388cdda0fe442701e94724bc7fb8:720p",
-    "4182e1875a87f225b550f68fc05b4ecc5d4829787ab6a53ff00bbcb3f63e7d5f": "965614312b627a3a9f49263a32a74190dcd1388cdda0fe442701e94724bc7fb8:480p"
+    "4182e1875a87f225b550f68fc05b4ecc5d4829787ab6a53ff00bbcb3f63e7d5f": "965614312b627a3a9f49263a32a74190dcd1388cdda0fe442701e94724bc7fb8:480p",
+    "e5460f8e6b44bca39b3d64850aa0118a23db24dcffb1e0ca221ecd5e3bf84cd1": "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:1080p",
+    "25368ccd2f0c1bbc1075e40e78b2fb56269c3dc417285a7ed928fbddde377f4b": "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:720p",
+    "a3825ce718f85055cae1d023832ccb2c65e100fbbd9390b75c648ae009743dc9": "ef9692a265b83aba684833117ecf09d35ef953e204d8b380252f568e0b96832c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -39205,6 +39264,12 @@
       "episode": "24",
       "message_id": "3351",
       "published_at": 1797780941
+    },
+    "archive:6694e18d05afe8e1e28eb9a259959ff89d3214111cf9a153a73526ab747c565a": {
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "episode": "11",
+      "message_id": "3355",
+      "published_at": 1797792731
     }
   }
 }
