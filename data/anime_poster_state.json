@@ -369,7 +369,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 52,
+        "averageScore": 53,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -512,7 +512,7 @@
           "Romance"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 77,
         "source": "LIGHT_NOVEL",
         "studios": {
@@ -1859,7 +1859,7 @@
           "Romance"
         ],
         "format": "ONA",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 64,
         "source": "MANGA",
         "studios": {
@@ -2036,9 +2036,9 @@
           ]
         },
         "isAdult": false,
-        "description": "Old rivalries reignite as Team Japan players face off to earn spots in the lineup for the World Cup final.\n<br><br>\n(Source: Crunchyroll News)",
+        "description": "Sequel to Shin Tennis no Ouji-sama: U-17 WORLD CUP SEMIFINAL.",
         "anilist_id": 199068,
-        "episodes": 13
+        "episodes": 12
       }
     },
     "toaru anbu no item": {
@@ -2220,7 +2220,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 55,
+        "averageScore": 54,
         "source": "ORIGINAL",
         "studios": {
           "nodes": [
@@ -2354,7 +2354,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 66,
+        "averageScore": 67,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
