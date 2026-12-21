@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-20",
+  "generated_on": "2026-12-21",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -411,7 +411,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/200455",
       "in_episode_manifest": false,
       "review_required": true,
@@ -616,8 +616,8 @@
     {
       "anilist_id": 218217,
       "title_english": "I’m Dating a Dark Summoner Omake Shorts",
-      "title_romaji": "JK Dark Summoner to Deki......Dei Nai!?",
-      "title_native": "JKダークサモナーとデキ。。。。。。でいない!?",
+      "title_romaji": "JK Dark Summoner to Deki......Teinai!?",
+      "title_native": "JKダークサモナーとデキ……ていない!?",
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
@@ -1587,7 +1587,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/202079",
       "in_episode_manifest": false,
       "review_required": true,
