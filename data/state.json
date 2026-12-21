@@ -33226,6 +33226,62 @@
       "source_quality": "1080p",
       "published_at": 1797807129,
       "release_date": "2026-12-20"
+    },
+    "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:1080p": {
+      "title": "Yowaki Max",
+      "episode": "12",
+      "group_id": "f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "poster_identity": "archive:f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "release_date": "2026-12-20",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6bc08a1973b967b0341393c4cb0a3ceb035ab81a23da04f84a33b88a49a96f24",
+      "message_id": "3376",
+      "published_at": 1797818253,
+      "bilingual_subtitles": true
+    },
+    "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:720p": {
+      "title": "Yowaki Max",
+      "episode": "12",
+      "group_id": "f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "poster_identity": "archive:f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "release_date": "2026-12-20",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "e41db0b3dc96b5ce6fc95c762762fe20380f66468c12ec63059b20b343bfdde1",
+      "message_id": "3377",
+      "published_at": 1797818258,
+      "bilingual_subtitles": true
+    },
+    "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:480p": {
+      "title": "Yowaki Max",
+      "episode": "12",
+      "group_id": "f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "poster_identity": "archive:f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "release_date": "2026-12-20",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "44b8ee6178a1e5604372e03ca2e62ce510b8f1e4140f1102149a8650d1bdbcf5",
+      "message_id": "3378",
+      "published_at": 1797818262,
+      "bilingual_subtitles": true
+    },
+    "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9": {
+      "title": "Yowaki Max",
+      "episode": "12",
+      "group_id": "f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "poster_identity": "archive:f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797818262,
+      "release_date": "2026-12-20"
     }
   },
   "seen": {
@@ -35679,7 +35735,10 @@
     "95a4b159ca9f237ff19c8fb13fe2606b3ea945464cdd24948075e92eb971b57f": "4752b99b5595ad6d604bca6aa3d91543acde498b633b485ec9d029e824f624bb:480p",
     "d85141058e827d3fad914134a7956cc226b3b1a066cc68fd8b50eb676d6e2ebc": "5c970999a38ba7166f67f0060edaf7c894b0806b17b9decd516c740d5b2cd745:1080p",
     "3170b9f066fe6c66ac78bb467c7009986e5e8741d0e71567c1592127415c6c75": "5c970999a38ba7166f67f0060edaf7c894b0806b17b9decd516c740d5b2cd745:720p",
-    "5dc20604c4986a370273ca3425cb989f70a96f623e9b2103964b3d4a002e4e28": "5c970999a38ba7166f67f0060edaf7c894b0806b17b9decd516c740d5b2cd745:480p"
+    "5dc20604c4986a370273ca3425cb989f70a96f623e9b2103964b3d4a002e4e28": "5c970999a38ba7166f67f0060edaf7c894b0806b17b9decd516c740d5b2cd745:480p",
+    "6bc08a1973b967b0341393c4cb0a3ceb035ab81a23da04f84a33b88a49a96f24": "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:1080p",
+    "e41db0b3dc96b5ce6fc95c762762fe20380f66468c12ec63059b20b343bfdde1": "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:720p",
+    "44b8ee6178a1e5604372e03ca2e62ce510b8f1e4140f1102149a8650d1bdbcf5": "6a5604e8e6f7f5005ef8df9428fc6d34d23d904507c23d61248d874c430946f9:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -39530,6 +39589,12 @@
       "episode": "12",
       "message_id": "3371",
       "published_at": 1797807109
+    },
+    "archive:f826b942141d718e51319e7ef5f1ca6803a9da41a05ab57b61b7663e7ff9d7f3": {
+      "title": "Yowaki Max",
+      "episode": "12",
+      "message_id": "3375",
+      "published_at": 1797818246
     }
   }
 }
