@@ -30,15 +30,6 @@
       "missing_from_manifest": false
     },
     {
-      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
-      "episode": 12,
-      "release_date": "2026-12-16",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "FX Senshi Kurumi-chan",
       "episode": 12,
       "release_date": "2026-12-17",
@@ -383,6 +374,15 @@
     {
       "title": "Battle Spirits Re - Zekkai no Kuu",
       "episode": 11,
+      "release_date": "2026-12-22",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Chii Fuyo",
+      "episode": 12,
       "release_date": "2026-12-22",
       "feed_quality": "720p",
       "in_archive_manifest": true,
