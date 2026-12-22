@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-22",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 282,
+    "seasonal_titles": 283,
     "matched_in_manifest": 33,
-    "review_required": 249
+    "review_required": 250
   },
   "titles": [
     {
@@ -2583,6 +2583,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219237",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 214973,
+      "title_english": null,
+      "title_romaji": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
+      "title_native": "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "SPECIAL",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214973",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
