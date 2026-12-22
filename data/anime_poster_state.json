@@ -178,7 +178,7 @@
           "Slice of Life"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 73,
         "source": "MANGA",
         "studios": {
@@ -307,7 +307,7 @@
           "Slice of Life"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 65,
         "source": "MANGA",
         "studios": {
@@ -513,7 +513,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 77,
+        "averageScore": 78,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -792,7 +792,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 62,
+        "averageScore": 63,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -1138,7 +1138,7 @@
         ],
         "format": "ONA",
         "status": "FINISHED",
-        "averageScore": 70,
+        "averageScore": 71,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -1632,7 +1632,7 @@
           "Romance"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 65,
         "source": "LIGHT_NOVEL",
         "studios": {
@@ -1861,7 +1861,7 @@
         ],
         "format": "ONA",
         "status": "FINISHED",
-        "averageScore": 64,
+        "averageScore": 65,
         "source": "MANGA",
         "studios": {
           "nodes": [
