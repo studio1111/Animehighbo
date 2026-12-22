@@ -33618,6 +33618,62 @@
       "source_quality": "1080p",
       "published_at": 1797976917,
       "release_date": "2026-12-22"
+    },
+    "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:1080p": {
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "episode": "24",
+      "group_id": "9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "poster_identity": "archive:9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "release_date": "2026-12-22",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b615f468a84b37b758cb0764568c113c6c03dbf19ab2043b40b1f14c1a926d20",
+      "message_id": "3404",
+      "published_at": 1797977015,
+      "bilingual_subtitles": true
+    },
+    "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:720p": {
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "episode": "24",
+      "group_id": "9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "poster_identity": "archive:9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "release_date": "2026-12-22",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "658a86ceae4494e650134027bedf17da061614344feedaa36fbccadbd24b7860",
+      "message_id": "3405",
+      "published_at": 1797977020,
+      "bilingual_subtitles": true
+    },
+    "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:480p": {
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "episode": "24",
+      "group_id": "9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "poster_identity": "archive:9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "release_date": "2026-12-22",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "0c1653d8e3ac91848ba736e20944c9ea9d9f7ce0d6213b45140a9758a11fddcf",
+      "message_id": "3406",
+      "published_at": 1797977023,
+      "bilingual_subtitles": true
+    },
+    "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836": {
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "episode": "24",
+      "group_id": "9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "poster_identity": "archive:9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797977023,
+      "release_date": "2026-12-22"
     }
   },
   "seen": {
@@ -36092,7 +36148,10 @@
     "c306025ddf51e5b73c9e53cfd165b2ac1a034834f5c55f7b71a6cedf325e4857": "cf2e6912bc7916981dfc3d893f1c7e46df11bc5f242cd5212fce6fafb8b6e6ac:480p",
     "6b8dae325d24b64bb9f0718ddaa0b551e7e0159c78488ab00336b7cb8afbe5dd": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:1080p",
     "235be1dd574be9ae9b5d394cf068410fa4c708e339af2a400d735af0cff84091": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:720p",
-    "38a05cf238c6326b1e76db325fb5c658635f6330d2abbaf967d78ed6746d6d8b": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:480p"
+    "38a05cf238c6326b1e76db325fb5c658635f6330d2abbaf967d78ed6746d6d8b": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:480p",
+    "b615f468a84b37b758cb0764568c113c6c03dbf19ab2043b40b1f14c1a926d20": "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:1080p",
+    "658a86ceae4494e650134027bedf17da061614344feedaa36fbccadbd24b7860": "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:720p",
+    "0c1653d8e3ac91848ba736e20944c9ea9d9f7ce0d6213b45140a9758a11fddcf": "a7bdd6fb022d517875b24b94e59d0cdd42b41e61c70c7d5b62c8897d4e44d836:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -39985,6 +40044,12 @@
       "episode": "12",
       "message_id": "3399",
       "published_at": 1797976899
+    },
+    "archive:9f9dc48fa1203d5f1397d97e1f6f9c0e3da4012c027f890c5c81c727361537ad": {
+      "title": "Chitose-kun wa Ramune Bin no Naka",
+      "episode": "24",
+      "message_id": "3403",
+      "published_at": 1797977008
     }
   }
 }
