@@ -33562,6 +33562,62 @@
       "source_quality": "1080p",
       "published_at": 1797976351,
       "release_date": "2026-12-22"
+    },
+    "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:1080p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "12",
+      "group_id": "d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "poster_identity": "archive:d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "release_date": "2026-12-22",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "6b8dae325d24b64bb9f0718ddaa0b551e7e0159c78488ab00336b7cb8afbe5dd",
+      "message_id": "3400",
+      "published_at": 1797976906,
+      "bilingual_subtitles": true
+    },
+    "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:720p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "12",
+      "group_id": "d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "poster_identity": "archive:d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "release_date": "2026-12-22",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "235be1dd574be9ae9b5d394cf068410fa4c708e339af2a400d735af0cff84091",
+      "message_id": "3401",
+      "published_at": 1797976912,
+      "bilingual_subtitles": true
+    },
+    "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:480p": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "12",
+      "group_id": "d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "poster_identity": "archive:d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "release_date": "2026-12-22",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "38a05cf238c6326b1e76db325fb5c658635f6330d2abbaf967d78ed6746d6d8b",
+      "message_id": "3402",
+      "published_at": 1797976917,
+      "bilingual_subtitles": true
+    },
+    "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "12",
+      "group_id": "d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "poster_identity": "archive:d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1797976917,
+      "release_date": "2026-12-22"
     }
   },
   "seen": {
@@ -36033,7 +36089,10 @@
     "fc642676639ecff00c476df683a8f6ebe8f7cdbac4a8e1a76e399d6f02b06fbe": "6b0adb6714e0cb72530cfedd288f29efcf13fae0f5c02c4f7142449bd567a380:480p",
     "1dd2a685aa6d4927d68326468c27dd29ddafab0f373a9a8df0b88833914dbadf": "cf2e6912bc7916981dfc3d893f1c7e46df11bc5f242cd5212fce6fafb8b6e6ac:1080p",
     "89ad17c317e529b50bdc86943b7f22904c6d9242defa1303b5ed37dd13a0686d": "cf2e6912bc7916981dfc3d893f1c7e46df11bc5f242cd5212fce6fafb8b6e6ac:720p",
-    "c306025ddf51e5b73c9e53cfd165b2ac1a034834f5c55f7b71a6cedf325e4857": "cf2e6912bc7916981dfc3d893f1c7e46df11bc5f242cd5212fce6fafb8b6e6ac:480p"
+    "c306025ddf51e5b73c9e53cfd165b2ac1a034834f5c55f7b71a6cedf325e4857": "cf2e6912bc7916981dfc3d893f1c7e46df11bc5f242cd5212fce6fafb8b6e6ac:480p",
+    "6b8dae325d24b64bb9f0718ddaa0b551e7e0159c78488ab00336b7cb8afbe5dd": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:1080p",
+    "235be1dd574be9ae9b5d394cf068410fa4c708e339af2a400d735af0cff84091": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:720p",
+    "38a05cf238c6326b1e76db325fb5c658635f6330d2abbaf967d78ed6746d6d8b": "c4309775a21db65469c89fb42974b4a4b11c6b640443a7b13f242505a220d629:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -39920,6 +39979,12 @@
       "episode": "12",
       "message_id": "3395",
       "published_at": 1797976329
+    },
+    "archive:d0af63dbb85dd6bedd77e848531c0f81c91ec01974a5676aa82650095c7af818": {
+      "title": "Choujun! Choujou-senpai",
+      "episode": "12",
+      "message_id": "3399",
+      "published_at": 1797976899
     }
   }
 }
