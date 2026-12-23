@@ -34122,6 +34122,62 @@
       "source_quality": "1080p",
       "published_at": 1798047640,
       "release_date": "2026-12-22"
+    },
+    "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:1080p": {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": "13",
+      "group_id": "fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "poster_identity": "archive:fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "release_date": "2026-12-23",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "fe4ba62c5c8134f7f04776fcbc28a8ae2bbeec11614259a286cb26cc6069458c",
+      "message_id": "3440",
+      "published_at": 1798061354,
+      "bilingual_subtitles": true
+    },
+    "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:720p": {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": "13",
+      "group_id": "fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "poster_identity": "archive:fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "release_date": "2026-12-23",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "49e5a520cd54475f8044fc35728bff9aaa1572958d33f7ee41c01e6beaa09ebd",
+      "message_id": "3441",
+      "published_at": 1798061359,
+      "bilingual_subtitles": true
+    },
+    "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:480p": {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": "13",
+      "group_id": "fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "poster_identity": "archive:fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "release_date": "2026-12-23",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "db4b909e1a43cf8cca3145132b88bf1465f135de4e0f572dd32a6f3ade457bcb",
+      "message_id": "3442",
+      "published_at": 1798061363,
+      "bilingual_subtitles": true
+    },
+    "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273": {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": "13",
+      "group_id": "fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "poster_identity": "archive:fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798061363,
+      "release_date": "2026-12-23"
     }
   },
   "seen": {
@@ -36623,7 +36679,10 @@
     "139c84a9e1367850438f957068a030b1a17341cb706ed4d6d0d49032a9153679": "9845ff5b80f5d6b699de74136c6e516320f41fddc630f3066aeb86f86bf7b108:480p",
     "623d8201f9ba882da1df8278ff714084a1f69f2239af56304e5cab3d5eacf894": "f5ed9729631833eba642a170415333323df2369d2a1dc0322bd9c26cb2691208:1080p",
     "9507b5dd9723a5b2e015902ede14f042c95b424a9ed62dc1d02d19faac3cac90": "f5ed9729631833eba642a170415333323df2369d2a1dc0322bd9c26cb2691208:720p",
-    "6916509d9ea8793bd18e16e9ac926e347bd6945971d1a3da464fe862d4a41d4a": "f5ed9729631833eba642a170415333323df2369d2a1dc0322bd9c26cb2691208:480p"
+    "6916509d9ea8793bd18e16e9ac926e347bd6945971d1a3da464fe862d4a41d4a": "f5ed9729631833eba642a170415333323df2369d2a1dc0322bd9c26cb2691208:480p",
+    "fe4ba62c5c8134f7f04776fcbc28a8ae2bbeec11614259a286cb26cc6069458c": "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:1080p",
+    "49e5a520cd54475f8044fc35728bff9aaa1572958d33f7ee41c01e6beaa09ebd": "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:720p",
+    "db4b909e1a43cf8cca3145132b88bf1465f135de4e0f572dd32a6f3ade457bcb": "f0b1136fd5ab65149a74aa77ea17d631045841325db7f13def315dc5af11c273:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -40570,6 +40629,12 @@
       "episode": "12",
       "message_id": "3435",
       "published_at": 1798047479
+    },
+    "archive:fe770cd91d8cd1d6ba7838b8d1be1a9ffc060de26f026fdbe40c5e468fa1ede5": {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": "13",
+      "message_id": "3439",
+      "published_at": 1798061346
     }
   }
 }
