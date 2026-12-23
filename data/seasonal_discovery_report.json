@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-22",
+  "generated_on": "2026-12-23",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -313,7 +313,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/179876",
       "in_episode_manifest": true,
       "review_required": false,
@@ -931,20 +931,6 @@
       "format": "ONA",
       "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/177636",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 205289,
-      "title_english": null,
-      "title_romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
-      "title_native": "ノーマン・ザ・スノーマン ~こどもたちのひとつ星~",
-      "season": "FALL",
-      "season_year": 2026,
-      "format": "MOVIE",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/205289",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -2490,6 +2476,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 205289,
+      "title_english": null,
+      "title_romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
+      "title_native": "ノーマン・ザ・スノーマン ~こどもたちのひとつ星~",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "MOVIE",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/205289",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 202564,
       "title_english": "Now That We Draw",
       "title_romaji": "Kakunaru Ue wa",
@@ -2566,7 +2566,7 @@
       "title_native": "ペロペロ★スパ～クルズ",
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219505",
       "in_episode_manifest": false,
@@ -3962,8 +3962,8 @@
     {
       "anilist_id": 217331,
       "title_english": null,
-      "title_romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 3",
-      "title_native": "転生したらスライムだった件 第4期 第3クール",
+      "title_romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4",
+      "title_native": "転生したらスライムだった件 第4期 第3・4クール",
       "season": "SUMMER",
       "season_year": 2027,
       "format": "TV",
