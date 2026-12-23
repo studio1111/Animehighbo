@@ -42,7 +42,8 @@
         },
         "isAdult": false,
         "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu’s journey—and sets history in motion.<br><br>\n(Source: Crunchyroll)",
-        "anilist_id": 187990
+        "anilist_id": 187990,
+        "episodes": 12
       }
     },
     "black clover": {
@@ -368,7 +369,7 @@
           "Sci-Fi"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 53,
         "source": "OTHER",
         "studios": {
