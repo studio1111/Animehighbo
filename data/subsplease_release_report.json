@@ -39,15 +39,6 @@
       "missing_from_manifest": false
     },
     {
-      "title": "Kusuriya no Hitorigoto",
-      "episode": 60,
-      "release_date": "2026-12-18",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Rilakkuma",
       "episode": 37,
       "release_date": "2026-12-18",
@@ -419,6 +410,15 @@
     {
       "title": "Tantei wa Mou, Shindeiru. S2",
       "episode": 12,
+      "release_date": "2026-12-23",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "The Prince of Tennis II - U-17 World Cup Final Member Selection Match",
+      "episode": 13,
       "release_date": "2026-12-23",
       "feed_quality": "720p",
       "in_archive_manifest": true,
