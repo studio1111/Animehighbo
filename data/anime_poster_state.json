@@ -966,7 +966,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 51,
+        "averageScore": 52,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -1963,7 +1963,7 @@
           "Slice of Life"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 61,
         "source": "OTHER",
         "studios": {
@@ -2010,7 +2010,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 59,
+        "averageScore": 60,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -2164,7 +2164,7 @@
           "Fantasy"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 68,
         "source": "MANGA",
         "studios": {
