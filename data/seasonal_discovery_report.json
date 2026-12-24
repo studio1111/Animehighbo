@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-23",
+  "generated_on": "2026-12-24",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 285,
+    "seasonal_titles": 286,
     "matched_in_manifest": 33,
-    "review_required": 252
+    "review_required": 253
   },
   "titles": [
     {
@@ -299,7 +299,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/213068",
       "in_episode_manifest": true,
       "review_required": false,
@@ -3367,6 +3367,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/211496",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 213131,
+      "title_english": null,
+      "title_romaji": "Koiseyo Mayakashi Tenshi-domo",
+      "title_native": "恋せよまやかし天使ども",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213131",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
