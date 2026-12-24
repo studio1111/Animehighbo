@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 286,
+    "seasonal_titles": 287,
     "matched_in_manifest": 33,
-    "review_required": 253
+    "review_required": 254
   },
   "titles": [
     {
@@ -509,7 +509,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/188034",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1321,7 +1321,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/199594",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1419,7 +1419,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/212503",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1461,7 +1461,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/213805",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2896,6 +2896,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 221557,
+      "title_english": "The Great Ruler 3",
+      "title_romaji": "Da Zhuzai 3",
+      "title_native": "大主宰 年番3",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221557",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 186822,
       "title_english": "The Guy She Was Interested In Wasn't a Guy At All",
       "title_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
@@ -3246,6 +3260,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 213131,
+      "title_english": "Fall in Love, You False Angels",
+      "title_romaji": "Koiseyo Mayakashi Tenshi-domo",
+      "title_native": "恋せよまやかし天使ども",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/213131",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 195881,
       "title_english": null,
       "title_romaji": "Fanren Xiu Xian Zhuan Movie",
@@ -3367,20 +3395,6 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/211496",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
-      "anilist_id": 213131,
-      "title_english": null,
-      "title_romaji": "Koiseyo Mayakashi Tenshi-domo",
-      "title_native": "恋せよまやかし天使ども",
-      "season": "SPRING",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/213131",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
