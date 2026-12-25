@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-24",
+  "generated_on": "2026-12-25",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -2258,7 +2258,7 @@
       "title_native": "こまどり モフモフパレード",
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/215695",
       "in_episode_manifest": false,
