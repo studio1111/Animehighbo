@@ -309,7 +309,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 67,
+        "averageScore": 68,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -370,7 +370,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 54,
+        "averageScore": 55,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -575,7 +575,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 80,
+        "averageScore": 79,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -682,7 +682,7 @@
           "Romance"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 77,
         "source": "MANGA",
         "studios": {
@@ -1715,7 +1715,8 @@
         },
         "isAdult": false,
         "description": "\"The Mask” gives power to anyone who wears it.<br><br>\n\nAt times, that means endless possibility, or unimaginable tragedy…<br><br>\n\nPeru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master.\n<br><br>\nIn order to prevent this type of tragedy from reoccurring, Peru swears to destroy all of Gaston’s masks that are spread around the world. Confronting the sins that he has committed, he embarks on his voyage. Meeting new friends, then confronting powerful foes. The boy continues on. Until the day he can atone for his sins against his master.\n<br><br>\n(Source: The Vermillion Mask English Site)",
-        "anilist_id": 195571
+        "anilist_id": 195571,
+        "episodes": 12
       }
     },
     "sora wa akai kawa no hotori": {
@@ -1862,7 +1863,7 @@
         ],
         "format": "ONA",
         "status": "FINISHED",
-        "averageScore": 65,
+        "averageScore": 66,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -1964,7 +1965,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 61,
+        "averageScore": 62,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -2010,7 +2011,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 60,
+        "averageScore": 61,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -2067,7 +2068,7 @@
           "Sci-Fi"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 66,
         "source": "LIGHT_NOVEL",
         "studios": {
@@ -2356,7 +2357,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 67,
+        "averageScore": 68,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
