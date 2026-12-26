@@ -4,43 +4,16 @@
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
   "summary": {
-    "feed_releases": 43,
-    "matched_in_archive_manifest": 43,
+    "feed_releases": 42,
+    "matched_in_archive_manifest": 42,
     "found_in_candidate_report": 0,
     "missing_from_manifest": 0
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
     {
-      "title": "Black Clover",
-      "episode": 182,
-      "release_date": "2026-12-19",
-      "feed_quality": "1080p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
       "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
       "episode": 12,
-      "release_date": "2026-12-19",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Kyoufu Collector",
-      "episode": 11,
-      "release_date": "2026-12-19",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Magical Explorer",
-      "episode": 13,
       "release_date": "2026-12-19",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -390,7 +363,25 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Huo Wang",
+      "episode": 6,
+      "release_date": "2026-12-26",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
       "title": "Shuiro no Kamen",
+      "episode": 12,
+      "release_date": "2026-12-26",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Zombie Sagashitemasu",
       "episode": 12,
       "release_date": "2026-12-26",
       "feed_quality": "720p",
