@@ -5,30 +5,12 @@
   "metadata_only": true,
   "summary": {
     "feed_releases": 42,
-    "matched_in_archive_manifest": 42,
+    "matched_in_archive_manifest": 40,
     "found_in_candidate_report": 0,
-    "missing_from_manifest": 0
+    "missing_from_manifest": 2
   },
   "policy": "This report contains metadata only and compares RSS episode records with the automatic archive manifest. No media URLs are stored in the report.",
   "releases": [
-    {
-      "title": "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
-      "episode": 12,
-      "release_date": "2026-12-19",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Meitantei Precure!",
-      "episode": 46,
-      "release_date": "2026-12-19",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
     {
       "title": "Ace of Diamond Act II S2",
       "episode": 24,
@@ -345,6 +327,15 @@
       "missing_from_manifest": false
     },
     {
+      "title": "Black Clover",
+      "episode": 183,
+      "release_date": "2026-12-26",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
+    },
+    {
       "title": "Detective Conan",
       "episode": 1225,
       "release_date": "2026-12-26",
@@ -370,6 +361,15 @@
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
+    },
+    {
+      "title": "Kyoufu Collector",
+      "episode": 12,
+      "release_date": "2026-12-26",
+      "feed_quality": "720p",
+      "in_archive_manifest": false,
+      "in_candidate_report": false,
+      "missing_from_manifest": true
     },
     {
       "title": "Shuiro no Kamen",
