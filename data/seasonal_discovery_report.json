@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 288,
+    "seasonal_titles": 291,
     "matched_in_manifest": 33,
-    "review_required": 255
+    "review_required": 258
   },
   "titles": [
     {
@@ -33,7 +33,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/199007",
       "in_episode_manifest": true,
       "review_required": false,
@@ -229,7 +229,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/195604",
       "in_episode_manifest": false,
       "review_required": true,
@@ -397,7 +397,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/191656",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1489,7 +1489,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/195571",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1925,6 +1925,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/210309",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 221646,
+      "title_english": null,
+      "title_romaji": "Chikyuu no Latair Season 2",
+      "title_native": "地球のラテール Season 2",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221646",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3652,6 +3666,20 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
+      "anilist_id": 221647,
+      "title_english": null,
+      "title_romaji": "Shinigami-san wa Yomei Hantoshi",
+      "title_native": "死神さんは余命半年",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV_SHORT",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221647",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
       "anilist_id": 141922,
       "title_english": null,
       "title_romaji": "Shouzen",
@@ -3661,6 +3689,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/141922",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 221650,
+      "title_english": null,
+      "title_romaji": "Shuiro no Kamen Part 2",
+      "title_native": "朱色の仮面 第2クール",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221650",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
