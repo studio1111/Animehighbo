@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-25",
+  "generated_on": "2026-12-26",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 287,
+    "seasonal_titles": 288,
     "matched_in_manifest": 33,
-    "review_required": 254
+    "review_required": 255
   },
   "titles": [
     {
@@ -2070,20 +2070,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 206874,
-      "title_english": null,
-      "title_romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-      "title_native": "诡秘之主 无面人篇​",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "ONA",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/206874",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 216858,
       "title_english": null,
       "title_romaji": "Haru to Gen: 70-sai, Hajimete Kosodate",
@@ -2174,7 +2160,7 @@
       "title_native": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/205430",
       "in_episode_manifest": false,
@@ -2261,6 +2247,20 @@
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/215695",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 206874,
+      "title_english": "Lord of Mysteries Season 2",
+      "title_romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "title_native": "诡秘之主 无面人篇​",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "ONA",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/206874",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
@@ -3451,6 +3451,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/213655",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 188889,
+      "title_english": null,
+      "title_romaji": "Ma no Monotachi wa Kuwadateru",
+      "title_native": "魔のものたちは企てる",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/188889",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
