@@ -34738,6 +34738,62 @@
       "source_quality": "720p",
       "published_at": 1798303456,
       "release_date": "2026-12-26"
+    },
+    "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:1080p": {
+      "title": "Huo Wang",
+      "episode": "06",
+      "group_id": "b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "poster_identity": "archive:b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "release_date": "2026-12-26",
+      "quality": "1080p",
+      "source_quality": "720p",
+      "feed": "episode archive manifest",
+      "file_sha256": "f7f72b88af7a020bdcdc5354b037eb5c43278e8f0058ddb726cc9e489995382f",
+      "message_id": "3484",
+      "published_at": 1798310029,
+      "bilingual_subtitles": true
+    },
+    "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:720p": {
+      "title": "Huo Wang",
+      "episode": "06",
+      "group_id": "b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "poster_identity": "archive:b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "release_date": "2026-12-26",
+      "quality": "720p",
+      "source_quality": "720p",
+      "feed": "episode archive manifest",
+      "file_sha256": "0abb44e72b19c27ce2cda945f30b920a06753d2191352907eff6517aa52f132c",
+      "message_id": "3485",
+      "published_at": 1798310040,
+      "bilingual_subtitles": true
+    },
+    "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:480p": {
+      "title": "Huo Wang",
+      "episode": "06",
+      "group_id": "b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "poster_identity": "archive:b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "release_date": "2026-12-26",
+      "quality": "480p",
+      "source_quality": "720p",
+      "feed": "episode archive manifest",
+      "file_sha256": "199f27be09a98cccd630666b7893ca0d6d5d1743728c544baa5280c4d537c94c",
+      "message_id": "3486",
+      "published_at": 1798310045,
+      "bilingual_subtitles": true
+    },
+    "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3": {
+      "title": "Huo Wang",
+      "episode": "06",
+      "group_id": "b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "poster_identity": "archive:b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "720p",
+      "published_at": 1798310045,
+      "release_date": "2026-12-26"
     }
   },
   "seen": {
@@ -37272,7 +37328,10 @@
     "975dbbd120984cd381e045ea57927e3907785de34f14b2bb5099d9a345fc3948": "fec4ee28d30d729519115433dbb79a153fbaeaaec727efa00eccc655643fe508:480p",
     "431e1a45460b2562ad2c9e997d5f18cb5d365ca43e7b8278d22954f9556e9b66": "11f2a894156bc955e939b1f81147b5905a0dbcd5c8353586bcfc4eab8911ea79:1080p",
     "68991129044dafe5ff9d87213adf6a744cd51c3035b7087a15b33939cb968fb6": "11f2a894156bc955e939b1f81147b5905a0dbcd5c8353586bcfc4eab8911ea79:720p",
-    "dba187de0162aab18c34e54fa0d1b428505d2be3900e0d8585198ebe3f71a6ec": "11f2a894156bc955e939b1f81147b5905a0dbcd5c8353586bcfc4eab8911ea79:480p"
+    "dba187de0162aab18c34e54fa0d1b428505d2be3900e0d8585198ebe3f71a6ec": "11f2a894156bc955e939b1f81147b5905a0dbcd5c8353586bcfc4eab8911ea79:480p",
+    "f7f72b88af7a020bdcdc5354b037eb5c43278e8f0058ddb726cc9e489995382f": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:1080p",
+    "0abb44e72b19c27ce2cda945f30b920a06753d2191352907eff6517aa52f132c": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:720p",
+    "199f27be09a98cccd630666b7893ca0d6d5d1743728c544baa5280c4d537c94c": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -41285,6 +41344,12 @@
       "episode": "05",
       "message_id": "3479",
       "published_at": 1798303420
+    },
+    "archive:b9dc39f6ef17343a3f7cd5d04198e29e4eea51b1cefc87b5c0066a680c390c67": {
+      "title": "Huo Wang",
+      "episode": "06",
+      "message_id": "3483",
+      "published_at": 1798310010
     }
   }
 }
