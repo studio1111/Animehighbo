@@ -34794,6 +34794,62 @@
       "source_quality": "720p",
       "published_at": 1798310045,
       "release_date": "2026-12-26"
+    },
+    "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:1080p": {
+      "title": "Zombie Sagashitemasu",
+      "episode": "12",
+      "group_id": "7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "poster_identity": "archive:7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "release_date": "2026-12-26",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9cf0d19643705f74801d251003d34899d8d5b56e9773e853ac7ce150b9b2ce83",
+      "message_id": "3488",
+      "published_at": 1798313945,
+      "bilingual_subtitles": true
+    },
+    "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:720p": {
+      "title": "Zombie Sagashitemasu",
+      "episode": "12",
+      "group_id": "7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "poster_identity": "archive:7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "release_date": "2026-12-26",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a82e0872620ec5f6bdc3c4d4e0cb285dfd01833cf764db782d01ced831e1e929",
+      "message_id": "3489",
+      "published_at": 1798313952,
+      "bilingual_subtitles": true
+    },
+    "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:480p": {
+      "title": "Zombie Sagashitemasu",
+      "episode": "12",
+      "group_id": "7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "poster_identity": "archive:7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "release_date": "2026-12-26",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "3d46de27f2a25b9d46283a497823d35b63b1971cf2975f661efe655c02552f02",
+      "message_id": "3490",
+      "published_at": 1798313958,
+      "bilingual_subtitles": true
+    },
+    "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99": {
+      "title": "Zombie Sagashitemasu",
+      "episode": "12",
+      "group_id": "7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "poster_identity": "archive:7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798313958,
+      "release_date": "2026-12-26"
     }
   },
   "seen": {
@@ -37331,7 +37387,10 @@
     "dba187de0162aab18c34e54fa0d1b428505d2be3900e0d8585198ebe3f71a6ec": "11f2a894156bc955e939b1f81147b5905a0dbcd5c8353586bcfc4eab8911ea79:480p",
     "f7f72b88af7a020bdcdc5354b037eb5c43278e8f0058ddb726cc9e489995382f": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:1080p",
     "0abb44e72b19c27ce2cda945f30b920a06753d2191352907eff6517aa52f132c": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:720p",
-    "199f27be09a98cccd630666b7893ca0d6d5d1743728c544baa5280c4d537c94c": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:480p"
+    "199f27be09a98cccd630666b7893ca0d6d5d1743728c544baa5280c4d537c94c": "a5adf84bab94f0653a8376495f52c8edad1f1531c621b540e53d5d56b1cffdf3:480p",
+    "9cf0d19643705f74801d251003d34899d8d5b56e9773e853ac7ce150b9b2ce83": "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:1080p",
+    "a82e0872620ec5f6bdc3c4d4e0cb285dfd01833cf764db782d01ced831e1e929": "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:720p",
+    "3d46de27f2a25b9d46283a497823d35b63b1971cf2975f661efe655c02552f02": "3472f4bf3f27fd050712852a0db0081344adff276d172d5a057dec1b067e1f99:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -41350,6 +41409,12 @@
       "episode": "06",
       "message_id": "3483",
       "published_at": 1798310010
+    },
+    "archive:7b0239f42657d53575edaf04bcff76d69f7407b0a27b9f3a7ea8188911b06a41": {
+      "title": "Zombie Sagashitemasu",
+      "episode": "12",
+      "message_id": "3487",
+      "published_at": 1798313934
     }
   }
 }
