@@ -514,7 +514,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 78,
+        "averageScore": 79,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -1700,8 +1700,8 @@
           "Supernatural"
         ],
         "format": "TV",
-        "status": "RELEASING",
-        "averageScore": 67,
+        "status": "FINISHED",
+        "averageScore": 68,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -1965,7 +1965,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 62,
+        "averageScore": 63,
         "source": "OTHER",
         "studios": {
           "nodes": [
@@ -2069,7 +2069,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 66,
+        "averageScore": 70,
         "source": "LIGHT_NOVEL",
         "studios": {
           "nodes": [
@@ -2166,7 +2166,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 68,
+        "averageScore": 69,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -2430,7 +2430,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 58,
+        "averageScore": 57,
         "source": "MANGA",
         "studios": {
           "nodes": [
