@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-26",
+  "generated_on": "2026-12-27",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 291,
+    "seasonal_titles": 292,
     "matched_in_manifest": 33,
-    "review_required": 258
+    "review_required": 259
   },
   "titles": [
     {
@@ -565,7 +565,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/203473",
       "in_episode_manifest": true,
       "review_required": false,
@@ -1013,7 +1013,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/217787",
       "in_episode_manifest": false,
       "review_required": true,
@@ -3409,6 +3409,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/211496",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 214380,
+      "title_english": null,
+      "title_romaji": "Kidou Senshi Gundam RG XARX-ZERO",
+      "title_native": "機動戦士ガンダムRG XARX-ZERO",
+      "season": "SPRING",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/214380",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
