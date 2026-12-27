@@ -465,7 +465,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 82,
+        "averageScore": 81,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -619,7 +619,7 @@
         ],
         "format": "TV",
         "status": "FINISHED",
-        "averageScore": 69,
+        "averageScore": 68,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -726,7 +726,7 @@
         ],
         "format": "TV",
         "status": "RELEASING",
-        "averageScore": 70,
+        "averageScore": 71,
         "source": "MANGA",
         "studios": {
           "nodes": [
@@ -1417,7 +1417,7 @@
           "Sci-Fi"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 68,
         "source": "LIGHT_NOVEL",
         "studios": {
@@ -1589,7 +1589,7 @@
           "Fantasy"
         ],
         "format": "TV",
-        "status": "RELEASING",
+        "status": "FINISHED",
         "averageScore": 65,
         "source": "LIGHT_NOVEL",
         "studios": {
