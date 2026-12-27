@@ -35186,6 +35186,62 @@
       "source_quality": "1080p",
       "published_at": 1798394685,
       "release_date": "2026-12-27"
+    },
+    "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:1080p": {
+      "title": "Saikyosoubi",
+      "episode": "13",
+      "group_id": "4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "poster_identity": "archive:4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "release_date": "2026-12-27",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "f51cff82f82f88b63975bc3caee1affda32c2336e1e343c56bb15fda9819e534",
+      "message_id": "3516",
+      "published_at": 1798409478,
+      "bilingual_subtitles": true
+    },
+    "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:720p": {
+      "title": "Saikyosoubi",
+      "episode": "13",
+      "group_id": "4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "poster_identity": "archive:4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "release_date": "2026-12-27",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "ab46d78aa1c8f8b136b176494fa069b31f6f528aa093fd90ad524d438b0938d1",
+      "message_id": "3517",
+      "published_at": 1798409483,
+      "bilingual_subtitles": true
+    },
+    "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:480p": {
+      "title": "Saikyosoubi",
+      "episode": "13",
+      "group_id": "4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "poster_identity": "archive:4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "release_date": "2026-12-27",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "faa4bd39a49d9d0c8b34a627e17a03dd23f883a1d335b7a98e1b851158193a3d",
+      "message_id": "3518",
+      "published_at": 1798409487,
+      "bilingual_subtitles": true
+    },
+    "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a": {
+      "title": "Saikyosoubi",
+      "episode": "13",
+      "group_id": "4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "poster_identity": "archive:4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798409487,
+      "release_date": "2026-12-27"
     }
   },
   "seen": {
@@ -37744,7 +37800,10 @@
     "9ec6399a890704bef2c64dec6531577a95a484fde493457f541b9f38dbb822ff": "a02e61da8da22ceccd7dc0fc77e3cd9a70141eeb03a369530ad2c7089c1c9796:480p",
     "90baccd06d4467063fbea03b0246f81bc389cd501bd0b3991cd5b67afa463fb9": "82fa5b9d074f3a786b549b8addf62cae4aa910808c6e4a9710f3c79d8ff9738e:1080p",
     "67fd0cbdf50a1c54a8737c98a36ccfda2f491e23808b9adcabc5ceed8cf001a4": "82fa5b9d074f3a786b549b8addf62cae4aa910808c6e4a9710f3c79d8ff9738e:720p",
-    "a2f0114795f0c9f44b78c1b37c1deea82201a74c23f6c20e87edecf98c95993f": "82fa5b9d074f3a786b549b8addf62cae4aa910808c6e4a9710f3c79d8ff9738e:480p"
+    "a2f0114795f0c9f44b78c1b37c1deea82201a74c23f6c20e87edecf98c95993f": "82fa5b9d074f3a786b549b8addf62cae4aa910808c6e4a9710f3c79d8ff9738e:480p",
+    "f51cff82f82f88b63975bc3caee1affda32c2336e1e343c56bb15fda9819e534": "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:1080p",
+    "ab46d78aa1c8f8b136b176494fa069b31f6f528aa093fd90ad524d438b0938d1": "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:720p",
+    "faa4bd39a49d9d0c8b34a627e17a03dd23f883a1d335b7a98e1b851158193a3d": "fe8d7bbf9bcb32909d0a4ffa6ea225878d5731f08ad5b9dc37feebc1e887036a:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -41805,6 +41864,12 @@
       "episode": "25",
       "message_id": "3511",
       "published_at": 1798394067
+    },
+    "archive:4e0f5523d53a27d2beab61b7de0a9ef233011c6f5e980d4aebf016f5b2f0946a": {
+      "title": "Saikyosoubi",
+      "episode": "13",
+      "message_id": "3515",
+      "published_at": 1798409470
     }
   }
 }
