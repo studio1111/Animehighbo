@@ -35018,6 +35018,62 @@
       "source_quality": "1080p",
       "published_at": 1798349560,
       "release_date": "2026-12-26"
+    },
+    "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:1080p": {
+      "title": "Hotel Inhumans S2",
+      "episode": "13",
+      "group_id": "59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "poster_identity": "archive:59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "release_date": "2026-12-27",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "cdc611c151b161c57b8139bd09829dffaf16d605b827b893186839913b864d12",
+      "message_id": "3504",
+      "published_at": 1798393013,
+      "bilingual_subtitles": true
+    },
+    "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:720p": {
+      "title": "Hotel Inhumans S2",
+      "episode": "13",
+      "group_id": "59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "poster_identity": "archive:59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "release_date": "2026-12-27",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "cba5cf211f40ccbde042b46ea837c3a7fec48d947362ef1ff9324fab6f3e93e6",
+      "message_id": "3505",
+      "published_at": 1798393018,
+      "bilingual_subtitles": true
+    },
+    "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:480p": {
+      "title": "Hotel Inhumans S2",
+      "episode": "13",
+      "group_id": "59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "poster_identity": "archive:59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "release_date": "2026-12-27",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b1e84c8bf45b9589a69390373c6afca3f71bb19d3e296fbddaee04062b5edfb3",
+      "message_id": "3506",
+      "published_at": 1798393022,
+      "bilingual_subtitles": true
+    },
+    "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf": {
+      "title": "Hotel Inhumans S2",
+      "episode": "13",
+      "group_id": "59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "poster_identity": "archive:59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798393022,
+      "release_date": "2026-12-27"
     }
   },
   "seen": {
@@ -37567,7 +37623,10 @@
     "800dd2977e893326706e44544b27da3fba21bf8481052d7cf69f7cfae21d70a7": "e8cbdead7398055f7ffbc43be827b5dd298b45c8b7d40883bb7bbe2d8ba2cd67:480p",
     "21b8fb415888008c8ee38283e168ce15b3fe7b8f48cb283481668cab2388a3e1": "4cb8f9e8cdc43304629c22f8b9cc08670188031b54de825f89ba42110d3489d0:1080p",
     "3d85c24b7ee185031235e93210a3a10accc85582a53a44258222ef8d7c21244c": "4cb8f9e8cdc43304629c22f8b9cc08670188031b54de825f89ba42110d3489d0:720p",
-    "b85e7e096d8d5f9f3a3832ecb166125c4b539facfd757093f831718c86ce46f4": "4cb8f9e8cdc43304629c22f8b9cc08670188031b54de825f89ba42110d3489d0:480p"
+    "b85e7e096d8d5f9f3a3832ecb166125c4b539facfd757093f831718c86ce46f4": "4cb8f9e8cdc43304629c22f8b9cc08670188031b54de825f89ba42110d3489d0:480p",
+    "cdc611c151b161c57b8139bd09829dffaf16d605b827b893186839913b864d12": "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:1080p",
+    "cba5cf211f40ccbde042b46ea837c3a7fec48d947362ef1ff9324fab6f3e93e6": "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:720p",
+    "b1e84c8bf45b9589a69390373c6afca3f71bb19d3e296fbddaee04062b5edfb3": "214ae61000344bdf94f256672b91f78b87fb3b34bf4d1bd9a5f11e59168fb2cf:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -41610,6 +41669,12 @@
       "episode": "47",
       "message_id": "3499",
       "published_at": 1798349537
+    },
+    "archive:59c078cc0b3b6273374a1328b516792a3305d1457c862d71404542b25c170d5b": {
+      "title": "Hotel Inhumans S2",
+      "episode": "13",
+      "message_id": "3503",
+      "published_at": 1798393006
     }
   }
 }
