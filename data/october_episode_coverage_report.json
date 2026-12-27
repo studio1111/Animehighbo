@@ -15,11 +15,11 @@
     "source_only_titles": 35,
     "titles_with_manifest_episodes": 64,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 41,
+    "titles_with_rss_episodes": 38,
     "titles_with_unmatched_rss_episodes": 0,
-    "distinct_manifest_episodes": 681,
+    "distinct_manifest_episodes": 686,
     "distinct_candidate_episodes": 0,
-    "distinct_rss_episodes": 42,
+    "distinct_rss_episodes": 40,
     "distinct_unmatched_rss_episodes": 0,
     "titles_needing_review": 0
   },
@@ -310,7 +310,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/213658",
       "source_coverage": {
         "manifest": {
@@ -652,7 +652,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/189123",
       "source_coverage": {
         "manifest": {
@@ -1037,7 +1037,7 @@
       "anilist_url": "https://anilist.co/anime/206814",
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 11,
+          "distinct_episodes": 12,
           "episodes": [
             {
               "episode": 1,
@@ -1093,6 +1093,11 @@
               "episode": 11,
               "release_date": "2026-12-20",
               "quality": "1080p"
+            },
+            {
+              "episode": 12,
+              "release_date": "2026-12-27",
+              "quality": "1080p"
             }
           ]
         },
@@ -1101,11 +1106,16 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
+          "distinct_episodes": 2,
           "episodes": [
             {
               "episode": 11,
               "release_date": "2026-12-20",
+              "in_archive_manifest": true
+            },
+            {
+              "episode": 12,
+              "release_date": "2026-12-27",
               "in_archive_manifest": true
             }
           ],
@@ -1403,14 +1413,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-20",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -1425,11 +1429,11 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/205896",
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 11,
+          "distinct_episodes": 12,
           "episodes": [
             {
               "episode": 1,
@@ -1485,6 +1489,11 @@
               "episode": 11,
               "release_date": "2026-12-20",
               "quality": "1080p"
+            },
+            {
+              "episode": 12,
+              "release_date": "2026-12-27",
+              "quality": "1080p"
             }
           ]
         },
@@ -1496,8 +1505,8 @@
           "distinct_episodes": 1,
           "episodes": [
             {
-              "episode": 11,
-              "release_date": "2026-12-20",
+              "episode": 12,
+              "release_date": "2026-12-27",
               "in_archive_manifest": true
             }
           ],
@@ -1839,32 +1848,32 @@
             },
             {
               "episode": 5,
-              "release_date": "2026-11-08",
+              "release_date": "2026-11-07",
               "quality": "1080p"
             },
             {
               "episode": 6,
-              "release_date": "2026-11-15",
+              "release_date": "2026-11-14",
               "quality": "1080p"
             },
             {
               "episode": 7,
-              "release_date": "2026-11-22",
+              "release_date": "2026-11-21",
               "quality": "1080p"
             },
             {
               "episode": 8,
-              "release_date": "2026-11-29",
+              "release_date": "2026-11-28",
               "quality": "1080p"
             },
             {
               "episode": 9,
-              "release_date": "2026-12-06",
+              "release_date": "2026-12-05",
               "quality": "1080p"
             },
             {
               "episode": 10,
-              "release_date": "2026-12-13",
+              "release_date": "2026-12-12",
               "quality": "1080p"
             },
             {
@@ -2401,62 +2410,62 @@
           "episodes": [
             {
               "episode": 1,
-              "release_date": "2026-10-04",
+              "release_date": "2026-10-03",
               "quality": "1080p"
             },
             {
               "episode": 2,
-              "release_date": "2026-10-04",
+              "release_date": "2026-10-03",
               "quality": "1080p"
             },
             {
               "episode": 3,
-              "release_date": "2026-10-11",
+              "release_date": "2026-10-10",
               "quality": "1080p"
             },
             {
               "episode": 4,
-              "release_date": "2026-10-18",
+              "release_date": "2026-10-17",
               "quality": "1080p"
             },
             {
               "episode": 5,
-              "release_date": "2026-10-25",
+              "release_date": "2026-10-24",
               "quality": "1080p"
             },
             {
               "episode": 6,
-              "release_date": "2026-11-01",
+              "release_date": "2026-10-31",
               "quality": "1080p"
             },
             {
               "episode": 7,
-              "release_date": "2026-11-08",
+              "release_date": "2026-11-07",
               "quality": "1080p"
             },
             {
               "episode": 8,
-              "release_date": "2026-11-15",
+              "release_date": "2026-11-14",
               "quality": "1080p"
             },
             {
               "episode": 9,
-              "release_date": "2026-11-22",
+              "release_date": "2026-11-21",
               "quality": "1080p"
             },
             {
               "episode": 10,
-              "release_date": "2026-11-29",
+              "release_date": "2026-11-28",
               "quality": "1080p"
             },
             {
               "episode": 11,
-              "release_date": "2026-12-06",
+              "release_date": "2026-12-05",
               "quality": "1080p"
             },
             {
               "episode": 12,
-              "release_date": "2026-12-13",
+              "release_date": "2026-12-12",
               "quality": "1080p"
             },
             {
@@ -2627,7 +2636,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/213657",
       "source_coverage": {
         "manifest": {
@@ -3390,7 +3399,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/186541",
       "source_coverage": {
         "manifest": {
@@ -5260,7 +5269,7 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 11,
+          "distinct_episodes": 12,
           "episodes": [
             {
               "episode": 14,
@@ -5316,6 +5325,11 @@
               "episode": 24,
               "release_date": "2026-12-20",
               "quality": "1080p"
+            },
+            {
+              "episode": 25,
+              "release_date": "2026-12-27",
+              "quality": "1080p"
             }
           ]
         },
@@ -5324,8 +5338,14 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 0,
-          "episodes": [],
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 25,
+              "release_date": "2026-12-27",
+              "in_archive_manifest": true
+            }
+          ],
           "unmatched_episodes": []
         }
       },
@@ -5413,14 +5433,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-20",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -5962,7 +5976,7 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 12,
+          "distinct_episodes": 13,
           "episodes": [
             {
               "episode": 1,
@@ -6011,7 +6025,7 @@
             },
             {
               "episode": 10,
-              "release_date": "2026-12-07",
+              "release_date": "2026-12-06",
               "quality": "1080p"
             },
             {
@@ -6022,6 +6036,11 @@
             {
               "episode": 12,
               "release_date": "2026-12-20",
+              "quality": "1080p"
+            },
+            {
+              "episode": 13,
+              "release_date": "2026-12-27",
               "quality": "1080p"
             }
           ]
@@ -6034,8 +6053,8 @@
           "distinct_episodes": 1,
           "episodes": [
             {
-              "episode": 12,
-              "release_date": "2026-12-20",
+              "episode": 13,
+              "release_date": "2026-12-27",
               "in_archive_manifest": true
             }
           ],
@@ -6315,57 +6334,57 @@
           "episodes": [
             {
               "episode": 13,
-              "release_date": "2026-10-07",
+              "release_date": "2026-10-08",
               "quality": "1080p"
             },
             {
               "episode": 14,
-              "release_date": "2026-10-14",
+              "release_date": "2026-10-15",
               "quality": "1080p"
             },
             {
               "episode": 15,
-              "release_date": "2026-10-21",
+              "release_date": "2026-10-22",
               "quality": "1080p"
             },
             {
               "episode": 16,
-              "release_date": "2026-10-28",
+              "release_date": "2026-10-29",
               "quality": "1080p"
             },
             {
               "episode": 17,
-              "release_date": "2026-11-04",
+              "release_date": "2026-11-05",
               "quality": "1080p"
             },
             {
               "episode": 18,
-              "release_date": "2026-11-11",
+              "release_date": "2026-11-12",
               "quality": "1080p"
             },
             {
               "episode": 19,
-              "release_date": "2026-11-18",
+              "release_date": "2026-11-19",
               "quality": "1080p"
             },
             {
               "episode": 20,
-              "release_date": "2026-11-25",
+              "release_date": "2026-11-26",
               "quality": "1080p"
             },
             {
               "episode": 21,
-              "release_date": "2026-12-02",
+              "release_date": "2026-12-03",
               "quality": "1080p"
             },
             {
               "episode": 22,
-              "release_date": "2026-12-09",
+              "release_date": "2026-12-10",
               "quality": "1080p"
             },
             {
               "episode": 23,
-              "release_date": "2026-12-16",
+              "release_date": "2026-12-17",
               "quality": "1080p"
             },
             {
@@ -6742,14 +6761,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-20",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -7067,7 +7080,7 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 12,
+          "distinct_episodes": 13,
           "episodes": [
             {
               "episode": 1,
@@ -7128,6 +7141,11 @@
               "episode": 12,
               "release_date": "2026-12-20",
               "quality": "1080p"
+            },
+            {
+              "episode": 13,
+              "release_date": "2026-12-27",
+              "quality": "1080p"
             }
           ]
         },
@@ -7139,8 +7157,8 @@
           "distinct_episodes": 1,
           "episodes": [
             {
-              "episode": 12,
-              "release_date": "2026-12-20",
+              "episode": 13,
+              "release_date": "2026-12-27",
               "in_archive_manifest": true
             }
           ],
@@ -8108,14 +8126,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-20",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
