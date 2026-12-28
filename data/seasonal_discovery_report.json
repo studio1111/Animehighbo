@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 294,
+    "seasonal_titles": 295,
     "matched_in_manifest": 33,
-    "review_required": 261
+    "review_required": 262
   },
   "titles": [
     {
@@ -1027,7 +1027,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/204011",
       "in_episode_manifest": true,
       "review_required": false,
@@ -2597,6 +2597,20 @@
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/219237",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 221732,
+      "title_english": null,
+      "title_romaji": "PSYЯEN: Kagetora Dakkan-hen",
+      "title_native": "PSYREN -サイレン-  影虎奪還編",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/221732",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
