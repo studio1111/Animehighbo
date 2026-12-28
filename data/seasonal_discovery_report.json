@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-27",
+  "generated_on": "2026-12-28",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -593,7 +593,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/199426",
       "in_episode_manifest": false,
       "review_required": true,
@@ -621,7 +621,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/218217",
       "in_episode_manifest": false,
       "review_required": true,
