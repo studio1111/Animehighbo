@@ -15,9 +15,9 @@
     "source_only_titles": 35,
     "titles_with_manifest_episodes": 64,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 37,
+    "titles_with_rss_episodes": 36,
     "titles_with_unmatched_rss_episodes": 0,
-    "distinct_manifest_episodes": 687,
+    "distinct_manifest_episodes": 688,
     "distinct_candidate_episodes": 0,
     "distinct_rss_episodes": 39,
     "distinct_unmatched_rss_episodes": 0,
@@ -506,11 +506,11 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/187990",
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 11,
+          "distinct_episodes": 12,
           "episodes": [
             {
               "episode": 1,
@@ -566,6 +566,11 @@
               "episode": 11,
               "release_date": "2026-12-22",
               "quality": "1080p"
+            },
+            {
+              "episode": 12,
+              "release_date": "2026-12-29",
+              "quality": "1080p"
             }
           ]
         },
@@ -574,11 +579,16 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
+          "distinct_episodes": 2,
           "episodes": [
             {
               "episode": 11,
               "release_date": "2026-12-22",
+              "in_archive_manifest": true
+            },
+            {
+              "episode": 12,
+              "release_date": "2026-12-29",
               "in_archive_manifest": true
             }
           ],
@@ -1793,14 +1803,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-21",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
