@@ -1,7 +1,7 @@
 {
-  "generated_on": "2026-12-28",
+  "generated_on": "2026-12-29",
   "cutoff_date": "2026-10-01",
-  "through_date": "2026-12-28",
+  "through_date": "2026-12-29",
   "sources": {
     "seasonal_titles": "AniList seasonal discovery report",
     "manifest": "archive_manifest.json",
@@ -1910,7 +1910,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/218938",
       "source_coverage": {
         "manifest": {
@@ -2648,11 +2648,11 @@
     {
       "anilist_id": 195448,
       "title_english": null,
-      "title_romaji": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+      "title_romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
       "title_native": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
       "season": "FALL",
       "season_year": 2026,
-      "format": null,
+      "format": "SPECIAL",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/195448",
       "source_coverage": {
