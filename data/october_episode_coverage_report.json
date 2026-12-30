@@ -1,7 +1,7 @@
 {
-  "generated_on": "2026-12-29",
+  "generated_on": "2026-12-30",
   "cutoff_date": "2026-10-01",
-  "through_date": "2026-12-29",
+  "through_date": "2026-12-30",
   "sources": {
     "seasonal_titles": "AniList seasonal discovery report",
     "manifest": "archive_manifest.json",
@@ -10,16 +10,16 @@
   },
   "metadata_only": true,
   "summary": {
-    "titles_total": 156,
-    "seasonal_titles": 121,
+    "titles_total": 157,
+    "seasonal_titles": 122,
     "source_only_titles": 35,
     "titles_with_manifest_episodes": 64,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 36,
+    "titles_with_rss_episodes": 35,
     "titles_with_unmatched_rss_episodes": 0,
     "distinct_manifest_episodes": 688,
     "distinct_candidate_episodes": 0,
-    "distinct_rss_episodes": 39,
+    "distinct_rss_episodes": 37,
     "distinct_unmatched_rss_episodes": 0,
     "titles_needing_review": 0
   },
@@ -3235,13 +3235,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 2,
+          "distinct_episodes": 1,
           "episodes": [
-            {
-              "episode": 9,
-              "release_date": "2026-12-21",
-              "in_archive_manifest": true
-            },
             {
               "episode": 10,
               "release_date": "2026-12-28",
@@ -3507,6 +3502,34 @@
       "review_required": false
     },
     {
+      "anilist_id": 221808,
+      "title_english": "SALON de MONDE PILOT",
+      "title_romaji": "SALON de MONDE (Pilot)",
+      "title_native": "SALON de MONDE (パイロット版)",
+      "season": "FALL",
+      "season_year": 2026,
+      "format": "ONA",
+      "status": "FINISHED",
+      "anilist_url": "https://anilist.co/anime/221808",
+      "source_coverage": {
+        "manifest": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "candidate_report": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "rss": {
+          "distinct_episodes": 0,
+          "episodes": [],
+          "unmatched_episodes": []
+        }
+      },
+      "seasonal_title": true,
+      "review_required": false
+    },
+    {
       "anilist_id": 176314,
       "title_english": "Sasaki and Peeps Season 2",
       "title_romaji": "Sasaki to Pii-chan Season 2",
@@ -3643,14 +3666,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-21",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -7495,22 +7512,22 @@
           "episodes": [
             {
               "episode": 26,
-              "release_date": "2026-10-04",
+              "release_date": "2026-10-05",
               "quality": "1080p"
             },
             {
               "episode": 27,
-              "release_date": "2026-10-11",
+              "release_date": "2026-10-12",
               "quality": "1080p"
             },
             {
               "episode": 28,
-              "release_date": "2026-10-18",
+              "release_date": "2026-10-19",
               "quality": "1080p"
             },
             {
               "episode": 29,
-              "release_date": "2026-10-25",
+              "release_date": "2026-10-26",
               "quality": "1080p"
             },
             {
