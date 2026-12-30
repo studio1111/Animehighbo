@@ -35522,6 +35522,62 @@
       "source_quality": "1080p",
       "published_at": 1798671348,
       "release_date": "2026-12-30"
+    },
+    "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:1080p": {
+      "title": "Tantei wa Mou, Shindeiru. S2",
+      "episode": "13",
+      "group_id": "277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "poster_identity": "archive:277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "release_date": "2026-12-30",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "b6cefcbb774d61b62a13c6da7dc9e5cc92d740faefb6195905e2720c59f324bb",
+      "message_id": "3540",
+      "published_at": 1798673356,
+      "bilingual_subtitles": true
+    },
+    "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:720p": {
+      "title": "Tantei wa Mou, Shindeiru. S2",
+      "episode": "13",
+      "group_id": "277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "poster_identity": "archive:277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "release_date": "2026-12-30",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "232dd4fd6b7fb41c7bfca1f35b18d9b6015a8ad0458524402a9863af2145dbd6",
+      "message_id": "3541",
+      "published_at": 1798673366,
+      "bilingual_subtitles": true
+    },
+    "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:480p": {
+      "title": "Tantei wa Mou, Shindeiru. S2",
+      "episode": "13",
+      "group_id": "277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "poster_identity": "archive:277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "release_date": "2026-12-30",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8eddabe72ba1f288eb7880faf54bba46a14df56d782a575499423f22ae54c831",
+      "message_id": "3542",
+      "published_at": 1798673373,
+      "bilingual_subtitles": true
+    },
+    "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc": {
+      "title": "Tantei wa Mou, Shindeiru. S2",
+      "episode": "13",
+      "group_id": "277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "poster_identity": "archive:277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798673373,
+      "release_date": "2026-12-30"
     }
   },
   "seen": {
@@ -38098,7 +38154,10 @@
     "d0594831f703a58d5e695253b96d80627057c9fbf110ff1e58155ceb20ef3797": "1cebc1c09bbc6b38934c665491a144d77af7fda47a9ea4abfac7448da2235fe7:480p",
     "114d280f1182711548e96116374a2152413565199c466a3146f4c9d8651d33d7": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:1080p",
     "a8c74c3db5540ba651c7707d766c2687ac8a55e40b4649d2e63d9148af7876e6": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:720p",
-    "92de0d936a3d62fa9b489e058c5374075bc394c183283b6933de6458bddbc8ff": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:480p"
+    "92de0d936a3d62fa9b489e058c5374075bc394c183283b6933de6458bddbc8ff": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:480p",
+    "b6cefcbb774d61b62a13c6da7dc9e5cc92d740faefb6195905e2720c59f324bb": "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:1080p",
+    "232dd4fd6b7fb41c7bfca1f35b18d9b6015a8ad0458524402a9863af2145dbd6": "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:720p",
+    "8eddabe72ba1f288eb7880faf54bba46a14df56d782a575499423f22ae54c831": "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42195,6 +42254,12 @@
       "episode": "01",
       "message_id": "3535",
       "published_at": 1798671332
+    },
+    "archive:277f66f84762a74981e24d4ae0730a551f5821f60ea35c25f3a968219c11fbc5": {
+      "title": "Tantei wa Mou, Shindeiru. S2",
+      "episode": "13",
+      "message_id": "3539",
+      "published_at": 1798673343
     }
   }
 }
