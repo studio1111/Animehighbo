@@ -35466,6 +35466,62 @@
       "source_quality": "1080p",
       "published_at": 1798648248,
       "release_date": "2026-12-30"
+    },
+    "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:1080p": {
+      "title": "Tensei Elf",
+      "episode": "01",
+      "group_id": "9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "poster_identity": "archive:9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "release_date": "2026-12-30",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "114d280f1182711548e96116374a2152413565199c466a3146f4c9d8651d33d7",
+      "message_id": "3536",
+      "published_at": 1798671339,
+      "bilingual_subtitles": true
+    },
+    "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:720p": {
+      "title": "Tensei Elf",
+      "episode": "01",
+      "group_id": "9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "poster_identity": "archive:9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "release_date": "2026-12-30",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a8c74c3db5540ba651c7707d766c2687ac8a55e40b4649d2e63d9148af7876e6",
+      "message_id": "3537",
+      "published_at": 1798671344,
+      "bilingual_subtitles": true
+    },
+    "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:480p": {
+      "title": "Tensei Elf",
+      "episode": "01",
+      "group_id": "9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "poster_identity": "archive:9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "release_date": "2026-12-30",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "92de0d936a3d62fa9b489e058c5374075bc394c183283b6933de6458bddbc8ff",
+      "message_id": "3538",
+      "published_at": 1798671348,
+      "bilingual_subtitles": true
+    },
+    "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7": {
+      "title": "Tensei Elf",
+      "episode": "01",
+      "group_id": "9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "poster_identity": "archive:9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798671348,
+      "release_date": "2026-12-30"
     }
   },
   "seen": {
@@ -38039,7 +38095,10 @@
     "2d06e4d64e1f63e8ad55097dff9bf2e37c20a20f96057842b5d76d3fb7e946f2": "4fd641fa32309b85b41943d11e31619cc38fdcfac4eaa35307a03d8c2b0f44de:480p",
     "02017b55188c0f121a8aa6ced582790090aa1fabca04e4aeee9eac81aafc0393": "1cebc1c09bbc6b38934c665491a144d77af7fda47a9ea4abfac7448da2235fe7:1080p",
     "62f68d1a8e4ec0906682375d61cb6dbb27cad38c0a7913f31e90d432ade336cf": "1cebc1c09bbc6b38934c665491a144d77af7fda47a9ea4abfac7448da2235fe7:720p",
-    "d0594831f703a58d5e695253b96d80627057c9fbf110ff1e58155ceb20ef3797": "1cebc1c09bbc6b38934c665491a144d77af7fda47a9ea4abfac7448da2235fe7:480p"
+    "d0594831f703a58d5e695253b96d80627057c9fbf110ff1e58155ceb20ef3797": "1cebc1c09bbc6b38934c665491a144d77af7fda47a9ea4abfac7448da2235fe7:480p",
+    "114d280f1182711548e96116374a2152413565199c466a3146f4c9d8651d33d7": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:1080p",
+    "a8c74c3db5540ba651c7707d766c2687ac8a55e40b4649d2e63d9148af7876e6": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:720p",
+    "92de0d936a3d62fa9b489e058c5374075bc394c183283b6933de6458bddbc8ff": "6c64893db759e0378fafac4b4633bfd886e7e0f6b9a4ef099248c370ffd407e7:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42130,6 +42189,12 @@
       "episode": "16",
       "message_id": "3531",
       "published_at": 1798648097
+    },
+    "archive:9e5e62743f6859eef544b7d2adc101ef87c019bb1680eb5ec8e57ee52ccf7469": {
+      "title": "Tensei Elf",
+      "episode": "01",
+      "message_id": "3535",
+      "published_at": 1798671332
     }
   }
 }
