@@ -35690,6 +35690,62 @@
       "source_quality": "1080p",
       "published_at": 1798710838,
       "release_date": "2026-12-30"
+    },
+    "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:1080p": {
+      "title": "Sudachi no Maoujou",
+      "episode": "01",
+      "group_id": "faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "poster_identity": "archive:faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "release_date": "2026-12-31",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "fc9f644304ebafe3f1635dc54c629a58a52e232a6a275f7cb368ecca9dbe080d",
+      "message_id": "3552",
+      "published_at": 1798742292,
+      "bilingual_subtitles": true
+    },
+    "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:720p": {
+      "title": "Sudachi no Maoujou",
+      "episode": "01",
+      "group_id": "faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "poster_identity": "archive:faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "release_date": "2026-12-31",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "908a5d89029118ba13449d07ea5b7e2ec56a797e2d186e3d9967002cf655e262",
+      "message_id": "3553",
+      "published_at": 1798742298,
+      "bilingual_subtitles": true
+    },
+    "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:480p": {
+      "title": "Sudachi no Maoujou",
+      "episode": "01",
+      "group_id": "faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "poster_identity": "archive:faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "release_date": "2026-12-31",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a7ee1a9529459e02be074cd9e0de580182275cff25b98cf9e92a43fd123eb07e",
+      "message_id": "3554",
+      "published_at": 1798742302,
+      "bilingual_subtitles": true
+    },
+    "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e": {
+      "title": "Sudachi no Maoujou",
+      "episode": "01",
+      "group_id": "faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "poster_identity": "archive:faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798742303,
+      "release_date": "2026-12-31"
     }
   },
   "seen": {
@@ -38275,7 +38331,10 @@
     "f08cc2dcc8e99d3575234f810cb9678afa53541473ece1df45267ec76edce446": "1a1f0ebae851eafc4b667a33761e7c143a7bedbe053056f061ebed2d7b651259:480p",
     "645341f4b33ab98bfbe32894c3a37330723f06f6016817708dca801e7f46ea10": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:1080p",
     "77e61ab7b442dd00981df60a16de2affa9db64fa6403a929808812ad4d78dcf4": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:720p",
-    "15fccb7373ec0d78a9b7cf080a1a1f0b09e52ce90131773d36166a7de38f18fd": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:480p"
+    "15fccb7373ec0d78a9b7cf080a1a1f0b09e52ce90131773d36166a7de38f18fd": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:480p",
+    "fc9f644304ebafe3f1635dc54c629a58a52e232a6a275f7cb368ecca9dbe080d": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:1080p",
+    "908a5d89029118ba13449d07ea5b7e2ec56a797e2d186e3d9967002cf655e262": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:720p",
+    "a7ee1a9529459e02be074cd9e0de580182275cff25b98cf9e92a43fd123eb07e": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42390,6 +42449,12 @@
       "episode": "02",
       "message_id": "3547",
       "published_at": 1798710695
+    },
+    "archive:faa5a9d7a0fa0d4d740b4d292a0876f96aca625b9eb5c5a7bfda56ffae135578": {
+      "title": "Sudachi no Maoujou",
+      "episode": "01",
+      "message_id": "3551",
+      "published_at": 1798742285
     }
   }
 }
