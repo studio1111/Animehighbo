@@ -20,8 +20,8 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 298,
-    "matched_in_manifest": 34,
+    "seasonal_titles": 299,
+    "matched_in_manifest": 35,
     "review_required": 264
   },
   "titles": [
@@ -831,7 +831,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "SPECIAL",
-      "status": "NOT_YET_RELEASED",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/195448",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2525,7 +2525,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "MOVIE",
-      "status": "NOT_YET_RELEASED",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/205289",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2931,11 +2931,11 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/213497",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+      "in_episode_manifest": true,
+      "review_required": false,
+      "note": "Metadata match found; verify episode-level coverage."
     },
     {
       "anilist_id": 221557,
@@ -4193,6 +4193,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/179294",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 209670,
+      "title_english": null,
+      "title_romaji": "Yuusha Party wo Oidasareta Kiyou Binbou 2nd Season",
+      "title_native": "勇者パーティを追い出された器用貧乏 2期",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/209670",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."

@@ -10,16 +10,16 @@
   },
   "metadata_only": true,
   "summary": {
-    "titles_total": 159,
+    "titles_total": 161,
     "seasonal_titles": 122,
-    "source_only_titles": 37,
-    "titles_with_manifest_episodes": 66,
+    "source_only_titles": 39,
+    "titles_with_manifest_episodes": 68,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 34,
+    "titles_with_rss_episodes": 33,
     "titles_with_unmatched_rss_episodes": 0,
-    "distinct_manifest_episodes": 693,
+    "distinct_manifest_episodes": 696,
     "distinct_candidate_episodes": 0,
-    "distinct_rss_episodes": 39,
+    "distinct_rss_episodes": 38,
     "distinct_unmatched_rss_episodes": 0,
     "titles_needing_review": 0
   },
@@ -579,13 +579,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 2,
+          "distinct_episodes": 1,
           "episodes": [
-            {
-              "episode": 11,
-              "release_date": "2026-12-22",
-              "in_archive_manifest": true
-            },
             {
               "episode": 12,
               "release_date": "2026-12-29",
@@ -2657,7 +2652,7 @@
       "season": "FALL",
       "season_year": 2026,
       "format": "SPECIAL",
-      "status": "NOT_YET_RELEASED",
+      "status": "FINISHED",
       "anilist_url": "https://anilist.co/anime/195448",
       "source_coverage": {
         "manifest": {
@@ -3799,7 +3794,7 @@
             {
               "episode": 12,
               "release_date": "2026-12-22",
-              "quality": "720p"
+              "quality": "1080p"
             }
           ]
         },
@@ -3808,14 +3803,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-22",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -5663,14 +5652,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-22",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -5753,14 +5736,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 24,
-              "release_date": "2026-12-22",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -7394,6 +7371,46 @@
     },
     {
       "anilist_id": null,
+      "title_english": "Sudachi no Maoujou - 01 (1080p)",
+      "title_romaji": null,
+      "title_native": null,
+      "season": null,
+      "season_year": null,
+      "format": null,
+      "status": null,
+      "anilist_url": null,
+      "seasonal_title": false,
+      "source_coverage": {
+        "manifest": {
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2026-12-31",
+              "quality": "1080p"
+            }
+          ]
+        },
+        "candidate_report": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "rss": {
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2026-12-31",
+              "in_archive_manifest": true
+            }
+          ],
+          "unmatched_episodes": []
+        }
+      },
+      "review_required": false
+    },
+    {
+      "anilist_id": null,
       "title_english": "Tantei wa Mou, Shindeiru. S2 - 01 (1080p)",
       "title_romaji": null,
       "title_native": null,
@@ -8017,6 +8034,56 @@
         "rss": {
           "distinct_episodes": 0,
           "episodes": [],
+          "unmatched_episodes": []
+        }
+      },
+      "review_required": false
+    },
+    {
+      "anilist_id": null,
+      "title_english": "Wazamonogatari - Karen Ogre - 01 (1080p)",
+      "title_romaji": null,
+      "title_native": null,
+      "season": null,
+      "season_year": null,
+      "format": null,
+      "status": null,
+      "anilist_url": null,
+      "seasonal_title": false,
+      "source_coverage": {
+        "manifest": {
+          "distinct_episodes": 2,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2026-12-31",
+              "quality": "1080p"
+            },
+            {
+              "episode": 2,
+              "release_date": "2026-12-31",
+              "quality": "1080p"
+            }
+          ]
+        },
+        "candidate_report": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "rss": {
+          "distinct_episodes": 2,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2026-12-31",
+              "in_archive_manifest": true
+            },
+            {
+              "episode": 2,
+              "release_date": "2026-12-31",
+              "in_archive_manifest": true
+            }
+          ],
           "unmatched_episodes": []
         }
       },
