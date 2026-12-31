@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-30",
+  "generated_on": "2026-12-31",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -21,8 +21,8 @@
   ],
   "summary": {
     "seasonal_titles": 298,
-    "matched_in_manifest": 33,
-    "review_required": 265
+    "matched_in_manifest": 34,
+    "review_required": 264
   },
   "titles": [
     {
@@ -2560,20 +2560,6 @@
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
     },
     {
-      "anilist_id": 188546,
-      "title_english": null,
-      "title_romaji": "Ore to Yuu-nii!",
-      "title_native": "俺と悠兄！",
-      "season": "WINTER",
-      "season_year": 2027,
-      "format": "TV",
-      "status": "NOT_YET_RELEASED",
-      "anilist_url": "https://anilist.co/anime/188546",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
-    },
-    {
       "anilist_id": 183960,
       "title_english": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "title_romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
@@ -2833,11 +2819,11 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/168102",
-      "in_episode_manifest": false,
-      "review_required": true,
-      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+      "in_episode_manifest": true,
+      "review_required": false,
+      "note": "Metadata match found; verify episode-level coverage."
     },
     {
       "anilist_id": 199590,
@@ -3171,6 +3157,20 @@
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/220875",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 188546,
+      "title_english": "Yu-ni and Me!",
+      "title_romaji": "Ore to Yuu-nii!",
+      "title_native": "俺と悠兄！",
+      "season": "WINTER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/188546",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
