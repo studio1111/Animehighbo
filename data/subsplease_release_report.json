@@ -4,8 +4,8 @@
   "cutoff_date": "2026-10-01",
   "metadata_only": true,
   "summary": {
-    "feed_releases": 38,
-    "matched_in_archive_manifest": 38,
+    "feed_releases": 39,
+    "matched_in_archive_manifest": 39,
     "found_in_candidate_report": 0,
     "missing_from_manifest": 0
   },
@@ -15,7 +15,7 @@
       "title": "Battle Spirits Re - Zekkai no Kuu",
       "episode": 11,
       "release_date": "2026-12-22",
-      "feed_quality": "720p",
+      "feed_quality": "1080p",
       "in_archive_manifest": true,
       "in_candidate_report": false,
       "missing_from_manifest": false
@@ -32,15 +32,6 @@
     {
       "title": "Chitose-kun wa Ramune Bin no Naka",
       "episode": 24,
-      "release_date": "2026-12-22",
-      "feed_quality": "720p",
-      "in_archive_manifest": true,
-      "in_candidate_report": false,
-      "missing_from_manifest": false
-    },
-    {
-      "title": "Choujun! Choujou-senpai",
-      "episode": 12,
       "release_date": "2026-12-22",
       "feed_quality": "720p",
       "in_archive_manifest": true,
@@ -347,6 +338,24 @@
     {
       "title": "Tensei Elf",
       "episode": 1,
+      "release_date": "2026-12-30",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Xing Men",
+      "episode": 1,
+      "release_date": "2026-12-30",
+      "feed_quality": "720p",
+      "in_archive_manifest": true,
+      "in_candidate_report": false,
+      "missing_from_manifest": false
+    },
+    {
+      "title": "Xing Men",
+      "episode": 2,
       "release_date": "2026-12-30",
       "feed_quality": "720p",
       "in_archive_manifest": true,
