@@ -35634,6 +35634,62 @@
       "source_quality": "1080p",
       "published_at": 1798687893,
       "release_date": "2026-12-30"
+    },
+    "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:1080p": {
+      "title": "Xing Men",
+      "episode": "02",
+      "group_id": "939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "poster_identity": "archive:939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "release_date": "2026-12-30",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "645341f4b33ab98bfbe32894c3a37330723f06f6016817708dca801e7f46ea10",
+      "message_id": "3548",
+      "published_at": 1798710753,
+      "bilingual_subtitles": true
+    },
+    "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:720p": {
+      "title": "Xing Men",
+      "episode": "02",
+      "group_id": "939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "poster_identity": "archive:939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "release_date": "2026-12-30",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "77e61ab7b442dd00981df60a16de2affa9db64fa6403a929808812ad4d78dcf4",
+      "message_id": "3549",
+      "published_at": 1798710800,
+      "bilingual_subtitles": true
+    },
+    "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:480p": {
+      "title": "Xing Men",
+      "episode": "02",
+      "group_id": "939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "poster_identity": "archive:939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "release_date": "2026-12-30",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "15fccb7373ec0d78a9b7cf080a1a1f0b09e52ce90131773d36166a7de38f18fd",
+      "message_id": "3550",
+      "published_at": 1798710838,
+      "bilingual_subtitles": true
+    },
+    "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7": {
+      "title": "Xing Men",
+      "episode": "02",
+      "group_id": "939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "poster_identity": "archive:939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798710838,
+      "release_date": "2026-12-30"
     }
   },
   "seen": {
@@ -38216,7 +38272,10 @@
     "8eddabe72ba1f288eb7880faf54bba46a14df56d782a575499423f22ae54c831": "e2d18b941293eb67e22173269a74c495df3d88d3d4296de5fda3f54f099676cc:480p",
     "d3ca2360a4dd943331a5bfc0879df24899f06352f9a40d75a46875f3d5e01fcf": "1a1f0ebae851eafc4b667a33761e7c143a7bedbe053056f061ebed2d7b651259:1080p",
     "bf5963e417bead8f3d97c5261c2918b9266638d9ca4f647eff4cb58158e31037": "1a1f0ebae851eafc4b667a33761e7c143a7bedbe053056f061ebed2d7b651259:720p",
-    "f08cc2dcc8e99d3575234f810cb9678afa53541473ece1df45267ec76edce446": "1a1f0ebae851eafc4b667a33761e7c143a7bedbe053056f061ebed2d7b651259:480p"
+    "f08cc2dcc8e99d3575234f810cb9678afa53541473ece1df45267ec76edce446": "1a1f0ebae851eafc4b667a33761e7c143a7bedbe053056f061ebed2d7b651259:480p",
+    "645341f4b33ab98bfbe32894c3a37330723f06f6016817708dca801e7f46ea10": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:1080p",
+    "77e61ab7b442dd00981df60a16de2affa9db64fa6403a929808812ad4d78dcf4": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:720p",
+    "15fccb7373ec0d78a9b7cf080a1a1f0b09e52ce90131773d36166a7de38f18fd": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42325,6 +42384,12 @@
       "episode": "01",
       "message_id": "3543",
       "published_at": 1798687873
+    },
+    "archive:939d3c47199d426136fccbe894e9187510d3594c66a47d248d5376fba2f9d51c": {
+      "title": "Xing Men",
+      "episode": "02",
+      "message_id": "3547",
+      "published_at": 1798710695
     }
   }
 }
