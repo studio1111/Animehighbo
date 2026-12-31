@@ -35746,6 +35746,62 @@
       "source_quality": "1080p",
       "published_at": 1798742303,
       "release_date": "2026-12-31"
+    },
+    "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:1080p": {
+      "title": "Wazamonogatari - Karen Ogre",
+      "episode": "01",
+      "group_id": "76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "poster_identity": "archive:76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "release_date": "2026-12-31",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "2a712b8ff84ceed4931e67f90d78f781441e58479e74ae1c94968f03a6b7d048",
+      "message_id": "3556",
+      "published_at": 1798742905,
+      "bilingual_subtitles": true
+    },
+    "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:720p": {
+      "title": "Wazamonogatari - Karen Ogre",
+      "episode": "01",
+      "group_id": "76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "poster_identity": "archive:76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "release_date": "2026-12-31",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "9fca35826fde8435d858eac3a31824d15eab147ab324d08ace5aa71e631a31cc",
+      "message_id": "3557",
+      "published_at": 1798742915,
+      "bilingual_subtitles": true
+    },
+    "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:480p": {
+      "title": "Wazamonogatari - Karen Ogre",
+      "episode": "01",
+      "group_id": "76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "poster_identity": "archive:76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "release_date": "2026-12-31",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "8d511a5d13e5333bc462a8a88a11f06e1016c8e685b7869b950cf029d0ff6625",
+      "message_id": "3558",
+      "published_at": 1798742920,
+      "bilingual_subtitles": true
+    },
+    "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c": {
+      "title": "Wazamonogatari - Karen Ogre",
+      "episode": "01",
+      "group_id": "76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "poster_identity": "archive:76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798742920,
+      "release_date": "2026-12-31"
     }
   },
   "seen": {
@@ -38334,7 +38390,10 @@
     "15fccb7373ec0d78a9b7cf080a1a1f0b09e52ce90131773d36166a7de38f18fd": "6b695564edaeed46b53213dbb32b6de160666302b3eaba3b5d061bdef9fe11c7:480p",
     "fc9f644304ebafe3f1635dc54c629a58a52e232a6a275f7cb368ecca9dbe080d": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:1080p",
     "908a5d89029118ba13449d07ea5b7e2ec56a797e2d186e3d9967002cf655e262": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:720p",
-    "a7ee1a9529459e02be074cd9e0de580182275cff25b98cf9e92a43fd123eb07e": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:480p"
+    "a7ee1a9529459e02be074cd9e0de580182275cff25b98cf9e92a43fd123eb07e": "08c8f0e01bb5416fb59babe5926518825143e68721f5448d6a1101e7c6fdf48e:480p",
+    "2a712b8ff84ceed4931e67f90d78f781441e58479e74ae1c94968f03a6b7d048": "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:1080p",
+    "9fca35826fde8435d858eac3a31824d15eab147ab324d08ace5aa71e631a31cc": "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:720p",
+    "8d511a5d13e5333bc462a8a88a11f06e1016c8e685b7869b950cf029d0ff6625": "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42455,6 +42514,12 @@
       "episode": "01",
       "message_id": "3551",
       "published_at": 1798742285
+    },
+    "archive:76e644cfefd4d44452038a15a0ad13fb911295ddbb34f6852c5a477113c86870": {
+      "title": "Wazamonogatari - Karen Ogre",
+      "episode": "01",
+      "message_id": "3555",
+      "published_at": 1798742891
     }
   }
 }
