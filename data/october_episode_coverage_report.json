@@ -10,16 +10,16 @@
   },
   "metadata_only": true,
   "summary": {
-    "titles_total": 68,
+    "titles_total": 69,
     "seasonal_titles": 0,
-    "source_only_titles": 68,
-    "titles_with_manifest_episodes": 68,
+    "source_only_titles": 69,
+    "titles_with_manifest_episodes": 69,
     "titles_with_candidate_episodes": 0,
-    "titles_with_rss_episodes": 33,
+    "titles_with_rss_episodes": 30,
     "titles_with_unmatched_rss_episodes": 0,
-    "distinct_manifest_episodes": 696,
+    "distinct_manifest_episodes": 698,
     "distinct_candidate_episodes": 0,
-    "distinct_rss_episodes": 38,
+    "distinct_rss_episodes": 34,
     "distinct_unmatched_rss_episodes": 0,
     "titles_needing_review": 0
   },
@@ -790,14 +790,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 11,
-              "release_date": "2026-12-22",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -905,7 +899,7 @@
       "seasonal_title": false,
       "source_coverage": {
         "manifest": {
-          "distinct_episodes": 8,
+          "distinct_episodes": 9,
           "episodes": [
             {
               "episode": 1,
@@ -946,6 +940,11 @@
               "episode": 8,
               "release_date": "2026-12-25",
               "quality": "1080p"
+            },
+            {
+              "episode": 9,
+              "release_date": "2027-01-01",
+              "quality": "1080p"
             }
           ]
         },
@@ -954,11 +953,16 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
+          "distinct_episodes": 2,
           "episodes": [
             {
               "episode": 8,
               "release_date": "2026-12-25",
+              "in_archive_manifest": true
+            },
+            {
+              "episode": 9,
+              "release_date": "2027-01-01",
               "in_archive_manifest": true
             }
           ],
@@ -2262,27 +2266,27 @@
           "episodes": [
             {
               "episode": 49,
-              "release_date": "2026-10-03",
+              "release_date": "2026-10-02",
               "quality": "1080p"
             },
             {
               "episode": 50,
-              "release_date": "2026-10-10",
+              "release_date": "2026-10-09",
               "quality": "1080p"
             },
             {
               "episode": 51,
-              "release_date": "2026-10-17",
+              "release_date": "2026-10-16",
               "quality": "1080p"
             },
             {
               "episode": 52,
-              "release_date": "2026-10-24",
+              "release_date": "2026-10-23",
               "quality": "1080p"
             },
             {
               "episode": 53,
-              "release_date": "2026-10-31",
+              "release_date": "2026-10-30",
               "quality": "1080p"
             },
             {
@@ -2871,6 +2875,46 @@
     },
     {
       "anilist_id": null,
+      "title_english": "Odebu Akujo ni Tensei Shitara - 01 (1080p)",
+      "title_romaji": null,
+      "title_native": null,
+      "season": null,
+      "season_year": null,
+      "format": null,
+      "status": null,
+      "anilist_url": null,
+      "seasonal_title": false,
+      "source_coverage": {
+        "manifest": {
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2027-01-01",
+              "quality": "1080p"
+            }
+          ]
+        },
+        "candidate_report": {
+          "distinct_episodes": 0,
+          "episodes": []
+        },
+        "rss": {
+          "distinct_episodes": 1,
+          "episodes": [
+            {
+              "episode": 1,
+              "release_date": "2027-01-01",
+              "in_archive_manifest": true
+            }
+          ],
+          "unmatched_episodes": []
+        }
+      },
+      "review_required": false
+    },
+    {
+      "anilist_id": null,
       "title_english": "Ojisan wa Kawaii Mono ga Osuki. - 01 (1080p)",
       "title_romaji": null,
       "title_native": null,
@@ -3060,13 +3104,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 2,
+          "distinct_episodes": 1,
           "episodes": [
-            {
-              "episode": 15,
-              "release_date": "2026-12-23",
-              "in_archive_manifest": true
-            },
             {
               "episode": 16,
               "release_date": "2026-12-30",
@@ -3534,14 +3573,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-23",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -3663,14 +3696,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-23",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -4166,13 +4193,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 2,
+          "distinct_episodes": 1,
           "episodes": [
-            {
-              "episode": 12,
-              "release_date": "2026-12-23",
-              "in_archive_manifest": true
-            },
             {
               "episode": 13,
               "release_date": "2026-12-30",
@@ -4836,14 +4858,8 @@
           "episodes": []
         },
         "rss": {
-          "distinct_episodes": 1,
-          "episodes": [
-            {
-              "episode": 13,
-              "release_date": "2026-12-23",
-              "in_archive_manifest": true
-            }
-          ],
+          "distinct_episodes": 0,
+          "episodes": [],
           "unmatched_episodes": []
         }
       },
@@ -4866,22 +4882,22 @@
           "episodes": [
             {
               "episode": 1,
-              "release_date": "2026-10-10",
+              "release_date": "2026-10-09",
               "quality": "1080p"
             },
             {
               "episode": 2,
-              "release_date": "2026-10-17",
+              "release_date": "2026-10-16",
               "quality": "1080p"
             },
             {
               "episode": 3,
-              "release_date": "2026-10-24",
+              "release_date": "2026-10-23",
               "quality": "1080p"
             },
             {
               "episode": 4,
-              "release_date": "2026-10-31",
+              "release_date": "2026-10-30",
               "quality": "1080p"
             },
             {

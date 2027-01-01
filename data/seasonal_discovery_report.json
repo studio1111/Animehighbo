@@ -20,9 +20,9 @@
     }
   ],
   "summary": {
-    "seasonal_titles": 185,
+    "seasonal_titles": 186,
     "matched_in_manifest": 3,
-    "review_required": 182
+    "review_required": 183
   },
   "titles": [
     {
@@ -103,7 +103,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/219924",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1041,7 +1041,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "ONA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/217008",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1166,7 +1166,7 @@
       "title_native": "悠久の愚者アズリーの、賢者のすゝめ",
       "season": "WINTER",
       "season_year": 2027,
-      "format": "TV",
+      "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/207328",
       "in_episode_manifest": false,
@@ -1195,7 +1195,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "TV",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/207782",
       "in_episode_manifest": false,
       "review_required": true,
@@ -1475,7 +1475,7 @@
       "season": "WINTER",
       "season_year": 2027,
       "format": "TV",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "anilist_url": "https://anilist.co/anime/174427",
       "in_episode_manifest": false,
       "review_required": true,
@@ -2345,6 +2345,20 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "anilist_url": "https://anilist.co/anime/220558",
+      "in_episode_manifest": false,
+      "review_required": true,
+      "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
+    },
+    {
+      "anilist_id": 217434,
+      "title_english": null,
+      "title_romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2",
+      "title_native": "無職転生Ⅲ ～異世界行ったら本気だす～ 第2クール",
+      "season": "SUMMER",
+      "season_year": 2027,
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "anilist_url": "https://anilist.co/anime/217434",
       "in_episode_manifest": false,
       "review_required": true,
       "note": "Seasonal title not matched to the episode manifest. Review source availability and rights."
