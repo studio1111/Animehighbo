@@ -1,5 +1,5 @@
 {
-  "generated_on": "2027-01-01",
+  "generated_on": "2027-01-02",
   "discovery_source": "AniList GraphQL",
   "scope": [
     {
@@ -1344,8 +1344,8 @@
     {
       "anilist_id": 214055,
       "title_english": null,
-      "title_romaji": "Toratsugumi: Tsugumi Project",
-      "title_native": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+      "title_romaji": "Toratsugumi: TSUGUMI PROJECT",
+      "title_native": "虎鶫 -TSUGUMI PROJECT-",
       "season": "WINTER",
       "season_year": 2027,
       "format": "TV",

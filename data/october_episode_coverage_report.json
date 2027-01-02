@@ -1,7 +1,7 @@
 {
-  "generated_on": "2027-01-01",
+  "generated_on": "2027-01-02",
   "cutoff_date": "2026-10-01",
-  "through_date": "2027-01-01",
+  "through_date": "2027-01-02",
   "sources": {
     "seasonal_titles": "AniList seasonal discovery report",
     "manifest": "archive_manifest.json",
@@ -903,37 +903,37 @@
           "episodes": [
             {
               "episode": 1,
-              "release_date": "2026-11-06",
+              "release_date": "2026-11-07",
               "quality": "1080p"
             },
             {
               "episode": 2,
-              "release_date": "2026-11-13",
+              "release_date": "2026-11-14",
               "quality": "1080p"
             },
             {
               "episode": 3,
-              "release_date": "2026-11-20",
+              "release_date": "2026-11-21",
               "quality": "1080p"
             },
             {
               "episode": 4,
-              "release_date": "2026-11-27",
+              "release_date": "2026-11-28",
               "quality": "1080p"
             },
             {
               "episode": 5,
-              "release_date": "2026-12-04",
+              "release_date": "2026-12-05",
               "quality": "1080p"
             },
             {
               "episode": 6,
-              "release_date": "2026-12-11",
+              "release_date": "2026-12-12",
               "quality": "1080p"
             },
             {
               "episode": 7,
-              "release_date": "2026-12-18",
+              "release_date": "2026-12-19",
               "quality": "1080p"
             },
             {
