@@ -35858,6 +35858,62 @@
       "source_quality": "1080p",
       "published_at": 1798759369,
       "release_date": "2026-12-31"
+    },
+    "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:1080p": {
+      "title": "Odebu Akujo ni Tensei Shitara",
+      "episode": "01",
+      "group_id": "7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "poster_identity": "archive:7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "release_date": "2027-01-01",
+      "quality": "1080p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "57af8230544921ee3eeb88e1e8d2378fa7016cbd1344eb351ff9e5f86190bf30",
+      "message_id": "3564",
+      "published_at": 1798878349,
+      "bilingual_subtitles": true
+    },
+    "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:720p": {
+      "title": "Odebu Akujo ni Tensei Shitara",
+      "episode": "01",
+      "group_id": "7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "poster_identity": "archive:7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "release_date": "2027-01-01",
+      "quality": "720p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "1f464610f0dcfcbb436f05226fbd89fa47e41fe48be82084785fdb01b44a45a1",
+      "message_id": "3565",
+      "published_at": 1798878355,
+      "bilingual_subtitles": true
+    },
+    "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:480p": {
+      "title": "Odebu Akujo ni Tensei Shitara",
+      "episode": "01",
+      "group_id": "7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "poster_identity": "archive:7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "release_date": "2027-01-01",
+      "quality": "480p",
+      "source_quality": "1080p",
+      "feed": "episode archive manifest",
+      "file_sha256": "a679e0597b0f6a345af936b7186c14c473aef37c53e391090ea2d666c0fb4202",
+      "message_id": "3566",
+      "published_at": 1798878358,
+      "bilingual_subtitles": true
+    },
+    "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89": {
+      "title": "Odebu Akujo ni Tensei Shitara",
+      "episode": "01",
+      "group_id": "7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "poster_identity": "archive:7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b",
+      "complete_qualities": [
+        "1080p",
+        "720p",
+        "480p"
+      ],
+      "source_quality": "1080p",
+      "published_at": 1798878358,
+      "release_date": "2027-01-01"
     }
   },
   "seen": {
@@ -38452,7 +38508,10 @@
     "8d511a5d13e5333bc462a8a88a11f06e1016c8e685b7869b950cf029d0ff6625": "de83aa0389e08aa15f8f8a1221c59c727083eda29e051019fe7b70f7c487df0c:480p",
     "dd649663182c76fc82ece65cb6c7f5aff2e88f6a49192ea396befc83047973e0": "600b341c16b66f3063480f7c7880b7eb526bafe645cd8f610f18c5c1c29b16d0:1080p",
     "1bec93d5f7e12890cce5f0cd2bc475898036fa9ac7f4ceaace786dcd21a37ee5": "600b341c16b66f3063480f7c7880b7eb526bafe645cd8f610f18c5c1c29b16d0:720p",
-    "21885e145b97bb9caa661e7611c9641d200f78b706c06b52cb7c855bc4068253": "600b341c16b66f3063480f7c7880b7eb526bafe645cd8f610f18c5c1c29b16d0:480p"
+    "21885e145b97bb9caa661e7611c9641d200f78b706c06b52cb7c855bc4068253": "600b341c16b66f3063480f7c7880b7eb526bafe645cd8f610f18c5c1c29b16d0:480p",
+    "57af8230544921ee3eeb88e1e8d2378fa7016cbd1344eb351ff9e5f86190bf30": "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:1080p",
+    "1f464610f0dcfcbb436f05226fbd89fa47e41fe48be82084785fdb01b44a45a1": "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:720p",
+    "a679e0597b0f6a345af936b7186c14c473aef37c53e391090ea2d666c0fb4202": "85902fd4d514915f6a025870fb9804a31412f02f9a27fe0ac66bd4fa35761d89:480p"
   },
   "posters": {
     "archive:581c91943f6f88576d9aab7bb8699cf28519b82afd018f976c9ed0e1c78c7aab": {
@@ -42585,6 +42644,12 @@
       "episode": "02",
       "message_id": "3559",
       "published_at": 1798759342
+    },
+    "archive:7e4a0057eb38dfa906b814a171cb1f7bc680117fafba437dc50e86d21e5b856b": {
+      "title": "Odebu Akujo ni Tensei Shitara",
+      "episode": "01",
+      "message_id": "3563",
+      "published_at": 1798878342
     }
   }
 }
